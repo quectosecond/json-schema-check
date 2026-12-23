@@ -1,7 +1,7 @@
 //! The command line: exit statuses, text and JSON output, JSON lines,
 //! `--ref`, and the metaschema check.
 
-use std::io::Write;
+use std::io::{ErrorKind, Write};
 use std::path::PathBuf;
 use std::process::{Command, Stdio};
 
@@ -25,7 +25,15 @@ fn run(args: &[&str], stdin: &str) -> (i32, String, String) {
         .stderr(Stdio::piped())
         .spawn()
         .unwrap();
-    c.stdin.take().unwrap().write_all(stdin.as_bytes()).unwrap();
+    // A run that refuses its arguments or its schema can end before its input
+    // is written: the pipe is then broken, which is no fault of the run's.
+    let sent = c.stdin.take().unwrap().write_all(stdin.as_bytes());
+    assert!(
+        sent.as_ref()
+            .err()
+            .is_none_or(|e| e.kind() == ErrorKind::BrokenPipe),
+        "{sent:?}"
+    );
     let o = c.wait_with_output().unwrap();
     (
         o.status.code().unwrap(),

@@ -4277,7 +4277,11 @@ first, on the published files in a clone with es-regex from a repository
 tagged as the public one: the tests on Rust 1.100.1, the runner's stable
 (108 pass), and on the opt-in build (108), the generated modules (26), the
 build on 1.88, and the lints. None of its tests runs a program it does not
-build.
+build. On GitHub four of the five passed, and the tests on stable failed once,
+by a race in `tests/cli.rs` alone: a run that refuses its schema can end before
+the test has written the run's input, and the test took the broken pipe for a
+fault. Here 12 of 400 runs of that file failed so, and none of 400 since the
+test allows it. The library and the command are unchanged.
 
 Prepared on 2026-12-22:
 - **The metaschemas are in the repository** (`metaschemas/`, 17 files, the
