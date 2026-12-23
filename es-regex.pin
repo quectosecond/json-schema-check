@@ -1,0 +1,10 @@
+# The es-regex commit json-schema-check links (PLAN.md, Decisions,
+# 2026-11-16): the commit of the tag Cargo.toml names, in es-regex's public
+# repository. The test tests/pin.rs fails unless the lockfiles name this
+# commit, and bench/build.sh refuses to build a timed binary unless the
+# es-regex checkout beside the repository is at it with its tracked files
+# unchanged, or a `git archive` copy of it (the commit in its
+# `.archive-commit`). Moving es-regex is a commit to this file, made by
+# tools/pin_es_regex.sh and judged as any change is (a round in METRICS.md).
+# The one line that is not a comment is the commit.
+836ee66f5799d9a4eb801d60f35dbcd3c8fd866b

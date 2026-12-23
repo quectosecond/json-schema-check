@@ -1,0 +1,1929 @@
+# Written by bench/select_sets.py; do not edit. Paths are relative to data/bench/
+# (tools/fetch_bench_data.sh): jsonschema at 0b657fa991c9333908e8c51e8a582d602aac5391,
+# SchemaStore at 5decc3eb24dc77847a428816a9dcefb44bc9cc73.
+# Seed: 'json-schema-check benchmark sets, 2026-11-04'.
+# The held-out set: never tuned on, never profiled for leads, never used to
+# choose between variants (AGENTS.md, "How a change is judged").
+
+case ss/abc-clinical-demand-forecast-1.0.0/valid file
+schema https://json.schemastore.org/abc-clinical-demand-forecast-1.0.0.json schemastore/src/schemas/json/abc-clinical-demand-forecast-1.0.0.json
+instance valid schemastore/src/test/abc-clinical-demand-forecast-1.0.0/abc-clinical-demand-forecast.json
+
+case ss/abc-clinical-demand-forecast-1.0.0/invalid file
+schema https://json.schemastore.org/abc-clinical-demand-forecast-1.0.0.json schemastore/src/schemas/json/abc-clinical-demand-forecast-1.0.0.json
+instance invalid schemastore/src/negative_test/abc-clinical-demand-forecast-1.0.0/abc-clinical-demand-forecast-missing-schema-property.json
+
+case ss/abc-clinical-demand-forecast-2.0.0/valid file
+schema https://json.schemastore.org/abc-clinical-demand-forecast-2.0.0.json schemastore/src/schemas/json/abc-clinical-demand-forecast-2.0.0.json
+instance valid schemastore/src/test/abc-clinical-demand-forecast-2.0.0/abc-clinical-demand-forecast.json
+
+case ss/abc-clinical-demand-forecast-2.0.0/invalid file
+schema https://json.schemastore.org/abc-clinical-demand-forecast-2.0.0.json schemastore/src/schemas/json/abc-clinical-demand-forecast-2.0.0.json
+instance invalid schemastore/src/negative_test/abc-clinical-demand-forecast-2.0.0/abc-clinical-demand-forecast-missing-schema-property.json
+
+case ss/abc-clinical-demand-forecast-3.0.0/valid file
+schema https://json.schemastore.org/abc-clinical-demand-forecast-3.0.0.json schemastore/src/schemas/json/abc-clinical-demand-forecast-3.0.0.json
+instance valid schemastore/src/test/abc-clinical-demand-forecast-3.0.0/abc-clinical-demand-forecast.json
+
+case ss/abc-clinical-demand-forecast-3.0.0/invalid file
+schema https://json.schemastore.org/abc-clinical-demand-forecast-3.0.0.json schemastore/src/schemas/json/abc-clinical-demand-forecast-3.0.0.json
+instance invalid schemastore/src/negative_test/abc-clinical-demand-forecast-3.0.0/abc-clinical-demand-forecast-missing-schema-property.json
+
+case ss/abc-clinical-demand-forecast-4.0.0/valid file
+schema https://json.schemastore.org/abc-clinical-demand-forecast-4.0.0.json schemastore/src/schemas/json/abc-clinical-demand-forecast-4.0.0.json
+instance valid schemastore/src/test/abc-clinical-demand-forecast-4.0.0/abc-clinical-demand-forecast.json
+
+case ss/abc-clinical-demand-forecast-4.0.0/invalid file
+schema https://json.schemastore.org/abc-clinical-demand-forecast-4.0.0.json schemastore/src/schemas/json/abc-clinical-demand-forecast-4.0.0.json
+instance invalid schemastore/src/negative_test/abc-clinical-demand-forecast-4.0.0/abc-clinical-demand-forecast-missing-schema-property.json
+
+case ss/abc-clinical-demand-forecast-5.3.0/valid file
+schema https://json.schemastore.org/abc-clinical-demand-forecast-5.3.0.json schemastore/src/schemas/json/abc-clinical-demand-forecast-5.3.0.json
+instance valid schemastore/src/test/abc-clinical-demand-forecast-5.3.0/abc-clinical-demand-forecast.json
+
+case ss/abc-clinical-demand-forecast-5.3.0/invalid file
+schema https://json.schemastore.org/abc-clinical-demand-forecast-5.3.0.json schemastore/src/schemas/json/abc-clinical-demand-forecast-5.3.0.json
+instance invalid schemastore/src/negative_test/abc-clinical-demand-forecast-5.3.0/abc-clinical-demand-forecast-missing-schema-property.json
+
+case ss/abc-inventory-module-data-1.0.0/valid file
+schema https://json.schemastore.org/abc-inventory-module-data-1.0.0.json schemastore/src/schemas/json/abc-inventory-module-data-1.0.0.json
+instance valid schemastore/src/test/abc-inventory-module-data-1.0.0/abc-inventory-module-data.json
+
+case ss/abc-inventory-module-data-1.0.0/invalid file
+schema https://json.schemastore.org/abc-inventory-module-data-1.0.0.json schemastore/src/schemas/json/abc-inventory-module-data-1.0.0.json
+instance invalid schemastore/src/negative_test/abc-inventory-module-data-1.0.0/abc-inventory-module-data-missing-schema-property.json
+
+case ss/abc-inventory-module-data-2.0.0/valid file
+schema https://json.schemastore.org/abc-inventory-module-data-2.0.0.json schemastore/src/schemas/json/abc-inventory-module-data-2.0.0.json
+instance valid schemastore/src/test/abc-inventory-module-data-2.0.0/abc-inventory-module-data.json
+
+case ss/abc-inventory-module-data-2.0.0/invalid file
+schema https://json.schemastore.org/abc-inventory-module-data-2.0.0.json schemastore/src/schemas/json/abc-inventory-module-data-2.0.0.json
+instance invalid schemastore/src/negative_test/abc-inventory-module-data-2.0.0/abc-inventory-module-data-missing-schema-property.json
+
+case ss/abc-inventory-module-data-5.1.0/valid file
+schema https://json.schemastore.org/abc-inventory-module-data-5.1.0.json schemastore/src/schemas/json/abc-inventory-module-data-5.1.0.json
+instance valid schemastore/src/test/abc-inventory-module-data-5.1.0/abc-inventory-module-data.json
+
+case ss/abc-inventory-module-data-5.1.0/invalid file
+schema https://json.schemastore.org/abc-inventory-module-data-5.1.0.json schemastore/src/schemas/json/abc-inventory-module-data-5.1.0.json
+instance invalid schemastore/src/negative_test/abc-inventory-module-data-5.1.0/abc-inventory-module-data-missing-schema-property.json
+
+case ss/abc-inventory-module-data-5.2.0/valid file
+schema https://json.schemastore.org/abc-inventory-module-data-5.2.0.json schemastore/src/schemas/json/abc-inventory-module-data-5.2.0.json
+instance valid schemastore/src/test/abc-inventory-module-data-5.2.0/abc-inventory-module-data.json
+
+case ss/abc-inventory-module-data-5.2.0/invalid file
+schema https://json.schemastore.org/abc-inventory-module-data-5.2.0.json schemastore/src/schemas/json/abc-inventory-module-data-5.2.0.json
+instance invalid schemastore/src/negative_test/abc-inventory-module-data-5.2.0/abc-inventory-module-data-missing-schema-property.json
+
+case ss/abc-supply-plan-10.0.0/valid file
+schema https://json.schemastore.org/abc-supply-plan-10.0.0.json schemastore/src/schemas/json/abc-supply-plan-10.0.0.json
+instance valid schemastore/src/test/abc-supply-plan-10.0.0/abc-supply-plan.json
+
+case ss/abc-supply-plan-10.0.0/invalid file
+schema https://json.schemastore.org/abc-supply-plan-10.0.0.json schemastore/src/schemas/json/abc-supply-plan-10.0.0.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-10.0.0/abc-supply-plan-extraneous-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-10.0.0/abc-supply-plan-invalid-fractional-lot-size.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-10.0.0/abc-supply-plan-invalid-plan-date.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-10.0.0/abc-supply-plan-invalid-strings-as-numbers.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-10.0.0/abc-supply-plan-missing-schema-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-10.0.0/abc-supply-plan-missing-tabs.json
+
+case ss/abc-supply-plan-11.1.0/valid file
+schema https://json.schemastore.org/abc-supply-plan-11.1.0.json schemastore/src/schemas/json/abc-supply-plan-11.1.0.json
+instance valid schemastore/src/test/abc-supply-plan-11.1.0/abc-supply-plan.json
+
+case ss/abc-supply-plan-11.1.0/invalid file
+schema https://json.schemastore.org/abc-supply-plan-11.1.0.json schemastore/src/schemas/json/abc-supply-plan-11.1.0.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-11.1.0/abc-supply-plan-extraneous-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-11.1.0/abc-supply-plan-invalid-fractional-lot-size.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-11.1.0/abc-supply-plan-invalid-plan-date.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-11.1.0/abc-supply-plan-invalid-strings-as-numbers.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-11.1.0/abc-supply-plan-missing-schema-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-11.1.0/abc-supply-plan-missing-tabs.json
+
+case ss/abc-supply-plan-11.4.0/valid file
+schema https://json.schemastore.org/abc-supply-plan-11.4.0.json schemastore/src/schemas/json/abc-supply-plan-11.4.0.json
+instance valid schemastore/src/test/abc-supply-plan-11.4.0/abc-supply-plan.json
+
+case ss/abc-supply-plan-11.4.0/invalid file
+schema https://json.schemastore.org/abc-supply-plan-11.4.0.json schemastore/src/schemas/json/abc-supply-plan-11.4.0.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-11.4.0/abc-supply-plan-extraneous-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-11.4.0/abc-supply-plan-invalid-fractional-lot-size.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-11.4.0/abc-supply-plan-invalid-plan-date.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-11.4.0/abc-supply-plan-invalid-strings-as-numbers.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-11.4.0/abc-supply-plan-missing-schema-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-11.4.0/abc-supply-plan-missing-tabs.json
+
+case ss/abc-supply-plan-14.1.0/valid file
+schema https://json.schemastore.org/abc-supply-plan-14.1.0.json schemastore/src/schemas/json/abc-supply-plan-14.1.0.json
+instance valid schemastore/src/test/abc-supply-plan-14.1.0/abc-supply-plan.json
+
+case ss/abc-supply-plan-14.1.0/invalid file
+schema https://json.schemastore.org/abc-supply-plan-14.1.0.json schemastore/src/schemas/json/abc-supply-plan-14.1.0.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.1.0/abc-supply-plan-extraneous-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.1.0/abc-supply-plan-invalid-fractional-lot-size.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.1.0/abc-supply-plan-invalid-plan-date.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.1.0/abc-supply-plan-invalid-strings-as-numbers.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.1.0/abc-supply-plan-missing-schema-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.1.0/abc-supply-plan-missing-tabs.json
+
+case ss/abc-supply-plan-14.2.0/valid file
+schema https://json.schemastore.org/abc-supply-plan-14.2.0.json schemastore/src/schemas/json/abc-supply-plan-14.2.0.json
+instance valid schemastore/src/test/abc-supply-plan-14.2.0/abc-supply-plan.json
+
+case ss/abc-supply-plan-14.2.0/invalid file
+schema https://json.schemastore.org/abc-supply-plan-14.2.0.json schemastore/src/schemas/json/abc-supply-plan-14.2.0.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.2.0/abc-supply-plan-extraneous-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.2.0/abc-supply-plan-invalid-fractional-lot-size.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.2.0/abc-supply-plan-invalid-plan-date.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.2.0/abc-supply-plan-invalid-strings-as-numbers.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.2.0/abc-supply-plan-missing-schema-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.2.0/abc-supply-plan-missing-tabs.json
+
+case ss/abc-supply-plan-14.3.0/valid file
+schema https://json.schemastore.org/abc-supply-plan-14.3.0.json schemastore/src/schemas/json/abc-supply-plan-14.3.0.json
+instance valid schemastore/src/test/abc-supply-plan-14.3.0/abc-supply-plan.json
+
+case ss/abc-supply-plan-14.3.0/invalid file
+schema https://json.schemastore.org/abc-supply-plan-14.3.0.json schemastore/src/schemas/json/abc-supply-plan-14.3.0.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.3.0/abc-supply-plan-extraneous-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.3.0/abc-supply-plan-invalid-fractional-lot-size.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.3.0/abc-supply-plan-invalid-plan-date.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.3.0/abc-supply-plan-invalid-strings-as-numbers.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.3.0/abc-supply-plan-missing-schema-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-14.3.0/abc-supply-plan-missing-tabs.json
+
+case ss/abc-supply-plan-2.0.0/valid file
+schema https://json.schemastore.org/abc-supply-plan-2.0.0.json schemastore/src/schemas/json/abc-supply-plan-2.0.0.json
+instance valid schemastore/src/test/abc-supply-plan-2.0.0/abc-supply-plan.json
+
+case ss/abc-supply-plan-2.0.0/invalid file
+schema https://json.schemastore.org/abc-supply-plan-2.0.0.json schemastore/src/schemas/json/abc-supply-plan-2.0.0.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-2.0.0/abc-supply-plan-missing-schema-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-2.0.0/abc-suppply-plan-extraneous-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-2.0.0/abc-suppply-plan-invalid-fractional-lot-size.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-2.0.0/abc-suppply-plan-invalid-planDate.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-2.0.0/abc-suppply-plan-invalid-strings-as-numbers.json
+
+case ss/abc-supply-plan-4.0.0/valid file
+schema https://json.schemastore.org/abc-supply-plan-4.0.0.json schemastore/src/schemas/json/abc-supply-plan-4.0.0.json
+instance valid schemastore/src/test/abc-supply-plan-4.0.0/abc-supply-plan.json
+
+case ss/abc-supply-plan-4.0.0/invalid file
+schema https://json.schemastore.org/abc-supply-plan-4.0.0.json schemastore/src/schemas/json/abc-supply-plan-4.0.0.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-4.0.0/abc-supply-plan-missing-schema-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-4.0.0/abc-suppply-plan-extraneous-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-4.0.0/abc-suppply-plan-invalid-fractional-lot-size.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-4.0.0/abc-suppply-plan-invalid-planDate.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-4.0.0/abc-suppply-plan-invalid-strings-as-numbers.json
+
+case ss/abc-supply-plan-5.0.0/valid file
+schema https://json.schemastore.org/abc-supply-plan-5.0.0.json schemastore/src/schemas/json/abc-supply-plan-5.0.0.json
+instance valid schemastore/src/test/abc-supply-plan-5.0.0/abc-supply-plan.json
+
+case ss/abc-supply-plan-5.0.0/invalid file
+schema https://json.schemastore.org/abc-supply-plan-5.0.0.json schemastore/src/schemas/json/abc-supply-plan-5.0.0.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-5.0.0/abc-supply-plan-missing-schema-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-5.0.0/abc-suppply-plan-extraneous-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-5.0.0/abc-suppply-plan-invalid-fractional-lot-size.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-5.0.0/abc-suppply-plan-invalid-planDate.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-5.0.0/abc-suppply-plan-invalid-strings-as-numbers.json
+
+case ss/abc-supply-plan-7.0.0/valid file
+schema https://json.schemastore.org/abc-supply-plan-7.0.0.json schemastore/src/schemas/json/abc-supply-plan-7.0.0.json
+instance valid schemastore/src/test/abc-supply-plan-7.0.0/abc-supply-plan.json
+
+case ss/abc-supply-plan-7.0.0/invalid file
+schema https://json.schemastore.org/abc-supply-plan-7.0.0.json schemastore/src/schemas/json/abc-supply-plan-7.0.0.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-7.0.0/abc-supply-plan-missing-schema-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-7.0.0/abc-suppply-plan-extraneous-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-7.0.0/abc-suppply-plan-invalid-fractional-lot-size.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-7.0.0/abc-suppply-plan-invalid-planDate.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-7.0.0/abc-suppply-plan-invalid-strings-as-numbers.json
+
+case ss/abc-supply-plan-8.0.0/valid file
+schema https://json.schemastore.org/abc-supply-plan-8.0.0.json schemastore/src/schemas/json/abc-supply-plan-8.0.0.json
+instance valid schemastore/src/test/abc-supply-plan-8.0.0/abc-supply-plan.json
+
+case ss/abc-supply-plan-8.0.0/invalid file
+schema https://json.schemastore.org/abc-supply-plan-8.0.0.json schemastore/src/schemas/json/abc-supply-plan-8.0.0.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-8.0.0/abc-supply-plan-missing-schema-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-8.0.0/abc-suppply-plan-extraneous-property.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-8.0.0/abc-suppply-plan-invalid-fractional-lot-size.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-8.0.0/abc-suppply-plan-invalid-planDate.json
+instance invalid schemastore/src/negative_test/abc-supply-plan-8.0.0/abc-suppply-plan-invalid-strings-as-numbers.json
+
+case ss/agripparc-1.2/valid file
+schema https://json.schemastore.org/agripparc-1.2.json schemastore/src/schemas/json/agripparc-1.2.json
+instance valid schemastore/src/test/agripparc-1.2/complete-js-agripparc.json
+instance valid schemastore/src/test/agripparc-1.2/complete-ts-agripparc.json
+instance valid schemastore/src/test/agripparc-1.2/empty-agripparc.json
+
+case ss/aiconfig-1.0/valid file
+schema https://json.schemastore.org/aiconfig-1.0.json schemastore/src/schemas/json/aiconfig-1.0.json
+instance valid schemastore/src/test/aiconfig-1.0/function-call.aiconfig.json
+instance valid schemastore/src/test/aiconfig-1.0/llama-guard.aiconfig.json
+instance valid schemastore/src/test/aiconfig-1.0/travel.aiconfig.json
+
+case ss/aih-config/valid file
+schema https://www.schemastore.org/aih-config.json schemastore/src/schemas/json/aih-config.json
+instance valid schemastore/src/test/aih-config/aih-config.json
+
+case ss/aiproj-1.0/valid file
+schema https://json.schemastore.org/aiproj-1.0.json schemastore/src/schemas/json/aiproj-1.0.json
+instance valid schemastore/src/test/aiproj-1.0/php-sample.json
+
+case ss/aiproj-1.10/valid file
+schema https://json.schemastore.org/aiproj-1.10.json schemastore/src/schemas/json/aiproj-1.10.json
+instance valid schemastore/src/test/aiproj-1.10/go-sample-with-detection-modules.json
+instance valid schemastore/src/test/aiproj-1.10/java-sample-with-jdk-25-and-detection-modules.json
+
+case ss/aiproj-1.11/valid file
+schema https://json.schemastore.org/aiproj-1.11.json schemastore/src/schemas/json/aiproj-1.11.json
+instance valid schemastore/src/test/aiproj-1.11/dart-sample.json
+instance valid schemastore/src/test/aiproj-1.11/go-sample-with-detection-modules.json
+
+case ss/aiproj-1.2/valid file
+schema https://json.schemastore.org/aiproj-1.2.json schemastore/src/schemas/json/aiproj-1.2.json
+instance valid schemastore/src/test/aiproj-1.2/java-sample.json
+
+case ss/aiproj-1.3/valid file
+schema https://json.schemastore.org/aiproj-1.3.json schemastore/src/schemas/json/aiproj-1.3.json
+instance valid schemastore/src/test/aiproj-1.3/python-sample.json
+
+case ss/aiproj-1.9/valid file
+schema https://json.schemastore.org/aiproj-1.9.json schemastore/src/schemas/json/aiproj-1.9.json
+instance valid schemastore/src/test/aiproj-1.9/go-sample-with-dependencies-path.json
+
+case ss/algovoi-compliance-receipt-v1/valid file
+schema https://json.schemastore.org/algovoi-compliance-receipt-v1.json schemastore/src/schemas/json/algovoi-compliance-receipt-v1.json
+instance valid schemastore/src/test/algovoi-compliance-receipt-v1/receipt-allow-uk-eu.json
+instance valid schemastore/src/test/algovoi-compliance-receipt-v1/receipt-deny-sanctions.json
+instance valid schemastore/src/test/algovoi-compliance-receipt-v1/receipt-refer-uk-sar-obligation.json
+
+case ss/algovoi-compliance-receipt-v1/invalid file
+schema https://json.schemastore.org/algovoi-compliance-receipt-v1.json schemastore/src/schemas/json/algovoi-compliance-receipt-v1.json
+instance invalid schemastore/src/negative_test/algovoi-compliance-receipt-v1/empty-jurisdiction-flags.json
+instance invalid schemastore/src/negative_test/algovoi-compliance-receipt-v1/extra-field-score.json
+instance invalid schemastore/src/negative_test/algovoi-compliance-receipt-v1/float-timestamp.json
+instance invalid schemastore/src/negative_test/algovoi-compliance-receipt-v1/invalid-did-format.json
+instance invalid schemastore/src/negative_test/algovoi-compliance-receipt-v1/invalid-screen-result.json
+instance invalid schemastore/src/negative_test/algovoi-compliance-receipt-v1/missing-payer-ref.json
+instance invalid schemastore/src/negative_test/algovoi-compliance-receipt-v1/unknown-canon-version.json
+
+case ss/amx-muse/valid file
+schema https://json.schemastore.org/amx-muse.json schemastore/src/schemas/json/amx-muse.json
+instance valid schemastore/src/test/amx-muse/complete.json
+instance valid schemastore/src/test/amx-muse/minimal.json
+
+case ss/any/valid file
+schema https://json.schemastore.org/any.json schemastore/src/schemas/json/any.json
+instance valid schemastore/src/test/any/any.json
+
+case ss/anywork-ac-1.0/valid file
+schema https://json.schemastore.org/anywork-ac-1.0.json schemastore/src/schemas/json/anywork-ac-1.0.json
+resource https://json.schemastore.org/base.json schemastore/src/schemas/json/base.json
+instance valid schemastore/src/test/anywork-ac-1.0/swagger-codegen.awc.json
+
+case ss/apibuilder/valid file
+schema https://json.schemastore.org/apibuilder.json schemastore/src/schemas/json/apibuilder.json
+instance valid schemastore/src/test/apibuilder/apibuilder-api.json
+
+case ss/apple-app-site-association/valid file
+schema https://json.schemastore.org/apple-app-site-association.json schemastore/src/schemas/json/apple-app-site-association.json
+instance valid schemastore/src/test/apple-app-site-association/apple-app-site-association-new-format.json
+instance valid schemastore/src/test/apple-app-site-association/apple-app-site-association_getting-started.json
+
+case ss/appsscript/valid file
+schema https://json.schemastore.org/appsscript.json schemastore/src/schemas/json/appsscript.json
+instance valid schemastore/src/test/appsscript/appsscript.json
+
+case ss/artifacthub-repo/valid file
+schema https://json.schemastore.org/artifacthub-repo.json schemastore/src/schemas/json/artifacthub-repo.json
+instance valid schemastore/src/test/artifacthub-repo/full.json
+instance valid schemastore/src/test/artifacthub-repo/ignore.json
+instance valid schemastore/src/test/artifacthub-repo/owners.json
+instance valid schemastore/src/test/artifacthub-repo/repositoryID.json
+
+case ss/asconfig-schema/valid file
+schema https://json.schemastore.org/asconfig-schema.json schemastore/src/schemas/json/asconfig-schema.json
+instance valid schemastore/src/test/asconfig-schema/complicated_asconfig.json
+instance valid schemastore/src/test/asconfig-schema/cyclical_asconfig.json
+instance valid schemastore/src/test/asconfig-schema/entry-points_asconfig.json
+instance valid schemastore/src/test/asconfig-schema/extends_asconfig.json
+instance valid schemastore/src/test/asconfig-schema/respect-inheritence_asconfig.json
+instance valid schemastore/src/test/asconfig-schema/src_asconfig.json
+instance valid schemastore/src/test/asconfig-schema/targer_asconfig.json
+instance valid schemastore/src/test/asconfig-schema/use-consts_asconfig.json
+
+case ss/asconfig-schema/invalid file
+schema https://json.schemastore.org/asconfig-schema.json schemastore/src/schemas/json/asconfig-schema.json
+instance invalid schemastore/src/negative_test/asconfig-schema/root_unknown_property.json
+instance invalid schemastore/src/negative_test/asconfig-schema/unknown_property.json
+
+case ss/asmdef/valid file
+schema https://json.schemastore.org/asmdef.json schemastore/src/schemas/json/asmdef.json
+instance valid schemastore/src/test/asmdef/test01.asmdef.json
+instance valid schemastore/src/test/asmdef/test02.asmdef.json
+instance valid schemastore/src/test/asmdef/test03.asmdef.json
+
+case ss/aspire-8.0/valid file
+schema https://json.schemastore.org/aspire-8.0.json schemastore/src/schemas/json/aspire-8.0.json
+instance valid schemastore/src/test/aspire-8.0/AWS.json
+instance valid schemastore/src/test/aspire-8.0/AspireEventHub.json
+instance valid schemastore/src/test/aspire-8.0/AspireTestProject.json
+instance valid schemastore/src/test/aspire-8.0/AzureContainerApps.json
+instance valid schemastore/src/test/aspire-8.0/AzureFunctionsEndToEnd.json
+instance valid schemastore/src/test/aspire-8.0/AzureSearch.json
+instance valid schemastore/src/test/aspire-8.0/AzureSearchEndToEnd.json
+instance valid schemastore/src/test/aspire-8.0/AzureStorageEndToEnd.2.json
+instance valid schemastore/src/test/aspire-8.0/AzureStorageEndToEnd.json
+instance valid schemastore/src/test/aspire-8.0/BicepSample.json
+instance valid schemastore/src/test/aspire-8.0/BrowserTelemetry.json
+instance valid schemastore/src/test/aspire-8.0/CdkSample.json
+instance valid schemastore/src/test/aspire-8.0/CosmosEndToEnd.2.json
+instance valid schemastore/src/test/aspire-8.0/CosmosEndToEnd.json
+instance valid schemastore/src/test/aspire-8.0/CustomResources.2.json
+instance valid schemastore/src/test/aspire-8.0/CustomResources.json
+instance valid schemastore/src/test/aspire-8.0/DatabaseMigration.2.json
+instance valid schemastore/src/test/aspire-8.0/DatabaseMigration.json
+instance valid schemastore/src/test/aspire-8.0/Elasticsearch.json
+instance valid schemastore/src/test/aspire-8.0/EventHubs.json
+instance valid schemastore/src/test/aspire-8.0/HealthChecksSandbox.json
+instance valid schemastore/src/test/aspire-8.0/KafkaBasic.json
+instance valid schemastore/src/test/aspire-8.0/Keycloak.json
+instance valid schemastore/src/test/aspire-8.0/MilvusPlayground.json
+instance valid schemastore/src/test/aspire-8.0/Mongo.2.json
+instance valid schemastore/src/test/aspire-8.0/MySqlDb.json
+instance valid schemastore/src/test/aspire-8.0/Nats.2.json
+instance valid schemastore/src/test/aspire-8.0/Nats.3.json
+instance valid schemastore/src/test/aspire-8.0/OpenAIEndToEnd.2.json
+instance valid schemastore/src/test/aspire-8.0/OpenAIEndToEnd.json
+instance valid schemastore/src/test/aspire-8.0/OracleEndToEnd.2.json
+instance valid schemastore/src/test/aspire-8.0/OracleEndToEnd.json
+instance valid schemastore/src/test/aspire-8.0/Orleans.2.json
+instance valid schemastore/src/test/aspire-8.0/ParameterEndToEnd.2.json
+instance valid schemastore/src/test/aspire-8.0/ParameterEndToEnd.json
+instance valid schemastore/src/test/aspire-8.0/PostgresEndToEnd.2.json
+instance valid schemastore/src/test/aspire-8.0/PostgresEndToEnd.json
+instance valid schemastore/src/test/aspire-8.0/ProxylessEndToEnd.2.json
+instance valid schemastore/src/test/aspire-8.0/ProxylessEndToEnd.json
+instance valid schemastore/src/test/aspire-8.0/Python.json
+instance valid schemastore/src/test/aspire-8.0/Qdrant.2.json
+instance valid schemastore/src/test/aspire-8.0/Qdrant.json
+instance valid schemastore/src/test/aspire-8.0/Redis.json
+instance valid schemastore/src/test/aspire-8.0/Seq.2.json
+instance valid schemastore/src/test/aspire-8.0/ServiceBus.json
+instance valid schemastore/src/test/aspire-8.0/SignalR.2.json
+instance valid schemastore/src/test/aspire-8.0/SqlServerEndToEnd.2.json
+instance valid schemastore/src/test/aspire-8.0/SqlServerEndToEnd.json
+instance valid schemastore/src/test/aspire-8.0/Stress.2.json
+instance valid schemastore/src/test/aspire-8.0/Stress.json
+instance valid schemastore/src/test/aspire-8.0/TestProject.2.json
+instance valid schemastore/src/test/aspire-8.0/TestShop.2.json
+instance valid schemastore/src/test/aspire-8.0/TestShop.3.json
+instance valid schemastore/src/test/aspire-8.0/TestShop.json
+instance valid schemastore/src/test/aspire-8.0/WaitForSandbox.json
+instance valid schemastore/src/test/aspire-8.0/WebPubSub.json
+instance valid schemastore/src/test/aspire-8.0/WithDockerfile.2.json
+instance valid schemastore/src/test/aspire-8.0/bicep.json
+instance valid schemastore/src/test/aspire-8.0/cdk.json
+instance valid schemastore/src/test/aspire-8.0/dapr.json
+instance valid schemastore/src/test/aspire-8.0/mongo.json
+instance valid schemastore/src/test/aspire-8.0/mysql.json
+instance valid schemastore/src/test/aspire-8.0/nats.json
+instance valid schemastore/src/test/aspire-8.0/orleans.json
+instance valid schemastore/src/test/aspire-8.0/seq.json
+instance valid schemastore/src/test/aspire-8.0/signalr.json
+instance valid schemastore/src/test/aspire-8.0/testproject.json
+instance valid schemastore/src/test/aspire-8.0/withdockerfile.json
+
+case ss/attw/valid file
+schema https://json.schemastore.org/attw.json schemastore/src/schemas/json/attw.json
+instance valid schemastore/src/test/attw/config.json
+instance valid schemastore/src/test/attw/npm-config.json
+
+case ss/attw/invalid file
+schema https://json.schemastore.org/attw.json schemastore/src/schemas/json/attw.json
+instance invalid schemastore/src/negative_test/attw/incompatible-source.json
+instance invalid schemastore/src/negative_test/attw/invalid-ignore-resolution.json
+instance invalid schemastore/src/negative_test/attw/invalid-profile.json
+
+case ss/azure-containerapp-template/valid file
+schema https://json.schemastore.org/azure-containerapp-template.json schemastore/src/schemas/json/azure-containerapp-template.json
+instance valid schemastore/src/test/azure-containerapp-template/full.containerapp-template.json
+instance valid schemastore/src/test/azure-containerapp-template/mini.containerapp-template.json
+
+case ss/azure-deviceupdate-import-manifest-5.0/valid file
+schema https://json.schemastore.org/azure-deviceupdate-import-manifest-5.0.json schemastore/src/schemas/json/azure-deviceupdate-import-manifest-5.0.json
+resource https://json.schemastore.org/azure-deviceupdate-manifest-definitions-5.0.json schemastore/src/schemas/json/azure-deviceupdate-manifest-definitions-5.0.json
+instance valid schemastore/src/test/azure-deviceupdate-import-manifest-5.0/relatedFiles-importManifest.json
+
+case ss/azure-devops-extension-manifest-1.0/valid file
+schema https://json.schemastore.org/azure-devops-extension-manifest-1.0.json schemastore/src/schemas/json/azure-devops-extension-manifest-1.0.json
+instance valid schemastore/src/test/azure-devops-extension-manifest-1.0/azure-devops-extension-manifest-sample.json
+
+case ss/azure-iot-edge-deployment-template-1.0/valid file
+schema https://json.schemastore.org/azure-iot-edge-deployment-template-1.0.json schemastore/src/schemas/json/azure-iot-edge-deployment-template-1.0.json
+resource https://json.schemastore.org/azure-iot-edge-deployment-1.0.json schemastore/src/schemas/json/azure-iot-edge-deployment-1.0.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-1.0/deployment.template.json
+
+case ss/azure-iot-edge-deployment-template-2.0/valid file
+schema https://json.schemastore.org/azure-iot-edge-deployment-template-2.0.json schemastore/src/schemas/json/azure-iot-edge-deployment-template-2.0.json
+resource https://json.schemastore.org/azure-iot-edge-deployment-2.0.json schemastore/src/schemas/json/azure-iot-edge-deployment-2.0.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-2.0/connectivity_deployment.template.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-2.0/deployment.template.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-2.0/dm_module_to_module_deployment.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-2.0/edgehub_restart_deployment.template.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-2.0/long_haul_deployment.template.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-2.0/long_haul_deployment_constrained.template.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-2.0/module_to_functions_deployment.template.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-2.0/module_to_module_deployment.template.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-2.0/quickstart_deployment.template.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-2.0/runtime_only_deployment.template.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-2.0/stress_deployment.template.json
+
+case ss/azure-iot-edge-deployment-template-3.0/valid file
+schema https://json.schemastore.org/azure-iot-edge-deployment-template-3.0.json schemastore/src/schemas/json/azure-iot-edge-deployment-template-3.0.json
+resource https://json.schemastore.org/azure-iot-edgeagent-deployment-1.1.json schemastore/src/schemas/json/azure-iot-edgeagent-deployment-1.1.json
+resource https://json.schemastore.org/azure-iot-edgehub-deployment-1.1.json schemastore/src/schemas/json/azure-iot-edgehub-deployment-1.1.json
+instance valid schemastore/src/test/azure-iot-edge-deployment-template-3.0/deployment.template.json
+
+case ss/azure-iot-edgehub-deployment-1.0/valid file
+schema https://json.schemastore.org/azure-iot-edgehub-deployment-1.0.json schemastore/src/schemas/json/azure-iot-edgehub-deployment-1.0.json
+instance valid schemastore/src/test/azure-iot-edgehub-deployment-1.0/deployment.json
+
+case ss/babelrc/valid file
+schema https://json.schemastore.org/babelrc.json schemastore/src/schemas/json/babelrc.json
+instance valid schemastore/src/test/babelrc/exampe-4.json
+instance valid schemastore/src/test/babelrc/example-1.json
+instance valid schemastore/src/test/babelrc/example-2.json
+instance valid schemastore/src/test/babelrc/example-3.json
+
+case ss/band-manifest/valid file
+schema https://json.schemastore.org/band-manifest.json schemastore/src/schemas/json/band-manifest.json
+instance valid schemastore/src/test/band-manifest/getting-started.json
+instance valid schemastore/src/test/band-manifest/stockticker.json
+
+case ss/bettercodehub/valid file
+schema https://json.schemastore.org/bettercodehub.json schemastore/src/schemas/json/bettercodehub.json
+instance valid schemastore/src/test/bettercodehub/gaphor.json
+instance valid schemastore/src/test/bettercodehub/mqttnet.json
+instance valid schemastore/src/test/bettercodehub/programl.json
+instance valid schemastore/src/test/bettercodehub/pybamm.json
+
+case ss/bigquery-table/valid file
+schema https://json.schemastore.org/bigquery-table schemastore/src/schemas/json/bigquery-table.json
+instance valid schemastore/src/test/bigquery-table/sample.bigquery.json
+
+case ss/bitrise-step/valid file
+schema https://json.schemastore.org/bitrise-step.json schemastore/src/schemas/json/bitrise-step.json
+instance valid schemastore/src/test/bitrise-step/bitrise-step-test.json
+instance valid schemastore/src/test/bitrise-step/bitrise-step-test2.json
+
+case ss/bootstraprc/valid file
+schema https://json.schemastore.org/bootstraprc.json schemastore/src/schemas/json/bootstraprc.json
+instance valid schemastore/src/test/bootstraprc/bootstraprc-test.json
+instance valid schemastore/src/test/bootstraprc/bootstraprc-test2.json
+instance valid schemastore/src/test/bootstraprc/bootstraprc-test3.json
+
+case ss/bower/valid file
+schema https://json.schemastore.org/bower.json schemastore/src/schemas/json/bower.json
+instance valid schemastore/src/test/bower/bower-test.json
+instance valid schemastore/src/test/bower/bower-test2.json
+instance valid schemastore/src/test/bower/bower-test3.json
+instance valid schemastore/src/test/bower/bower-test4.json
+
+case ss/bpkg/valid file
+schema https://json.schemastore.org/bpkg.json schemastore/src/schemas/json/bpkg.json
+instance valid schemastore/src/test/bpkg/bpkg.json
+
+case ss/bungee-plugin/valid file
+schema https://json.schemastore.org/bungee-plugin schemastore/src/schemas/json/bungee-plugin.json
+instance valid schemastore/src/test/bungee-plugin/bungee-plugin-test.json
+
+case ss/changepacks/valid file
+schema https://json.schemastore.org/changepacks.json schemastore/src/schemas/json/changepacks.json
+instance valid schemastore/src/test/changepacks/changepacks.json
+
+case ss/chart/valid file
+schema https://json.schemastore.org/chart.json schemastore/src/schemas/json/chart.json
+instance valid schemastore/src/test/chart/full.json
+instance valid schemastore/src/test/chart/minimal.json
+instance valid schemastore/src/test/chart/v3-with-depends-on.json
+
+case ss/chart/invalid file
+schema https://json.schemastore.org/chart.json schemastore/src/schemas/json/chart.json
+instance invalid schemastore/src/negative_test/chart/v2-with-depends-on.json
+
+case ss/chart-lock/valid file
+schema https://json.schemastore.org/chart-lock.json schemastore/src/schemas/json/chart-lock.json
+instance valid schemastore/src/test/chart-lock/chart.lock.json
+
+case ss/chrome-manifest/valid file
+schema https://json.schemastore.org/chrome-manifest.json schemastore/src/schemas/json/chrome-manifest.json
+instance valid schemastore/src/test/chrome-manifest/css-reloader.json
+instance valid schemastore/src/test/chrome-manifest/externally_connectable.json
+instance valid schemastore/src/test/chrome-manifest/inroll.json
+instance valid schemastore/src/test/chrome-manifest/local-time-in.json
+instance valid schemastore/src/test/chrome-manifest/media-keys.json
+instance valid schemastore/src/test/chrome-manifest/thickbook.json
+instance valid schemastore/src/test/chrome-manifest/v3.json
+instance valid schemastore/src/test/chrome-manifest/webdev-checklist.json
+
+case ss/chrome-manifest/invalid file
+schema https://json.schemastore.org/chrome-manifest.json schemastore/src/schemas/json/chrome-manifest.json
+instance invalid schemastore/src/negative_test/chrome-manifest/v3_browser_action_is_no_longer_in_the_root_issue_1986.json
+instance invalid schemastore/src/negative_test/chrome-manifest/v3_global_command_key_must_end_in_number.json
+instance invalid schemastore/src/negative_test/chrome-manifest/v3_global_command_key_must_include_shift.json
+instance invalid schemastore/src/negative_test/chrome-manifest/v3_page_action_is_no_longer_in_the_root_issue_1986.json
+instance invalid schemastore/src/negative_test/chrome-manifest/v3_unknown_media_key.json
+
+case ss/chutzpah/valid file
+schema https://json.schemastore.org/chutzpah.json schemastore/src/schemas/json/chutzpah.json
+instance valid schemastore/src/test/chutzpah/compilesettings.json
+instance valid schemastore/src/test/chutzpah/default.json
+
+case ss/cinnamon-spice.info/valid file
+schema https://json.schemastore.org/cinnamon-spice.info.json schemastore/src/schemas/json/cinnamon-spice.info.json
+resource https://json.schemastore.org/base.json schemastore/src/schemas/json/base.json
+instance valid schemastore/src/test/cinnamon-spice.info/valid-all-properties.json
+instance valid schemastore/src/test/cinnamon-spice.info/valid-author-only.json
+instance valid schemastore/src/test/cinnamon-spice.info/valid-minimum-properties.json
+
+case ss/cinnamon-spice.info/invalid file
+schema https://json.schemastore.org/cinnamon-spice.info.json schemastore/src/schemas/json/cinnamon-spice.info.json
+resource https://json.schemastore.org/base.json schemastore/src/schemas/json/base.json
+instance invalid schemastore/src/negative_test/cinnamon-spice.info/additional-properties.json
+instance invalid schemastore/src/negative_test/cinnamon-spice.info/author-only-additional-properties.json
+instance invalid schemastore/src/negative_test/cinnamon-spice.info/missing-properties.json
+instance invalid schemastore/src/negative_test/cinnamon-spice.info/no-properties.json
+
+case ss/claude-code-plugin-manifest/valid file
+schema https://json.schemastore.org/claude-code-plugin-manifest.json schemastore/src/schemas/json/claude-code-plugin-manifest.json
+instance valid schemastore/src/test/claude-code-plugin-manifest/minimal.json
+instance valid schemastore/src/test/claude-code-plugin-manifest/user-config-options.json
+
+case ss/claude-code-plugin-manifest/invalid file
+schema https://json.schemastore.org/claude-code-plugin-manifest.json schemastore/src/schemas/json/claude-code-plugin-manifest.json
+instance invalid schemastore/src/negative_test/claude-code-plugin-manifest/user-config-options-empty-value.json
+
+case ss/claude-code-settings/valid file
+schema https://json.schemastore.org/claude-code-settings.json schemastore/src/schemas/json/claude-code-settings.json
+instance valid schemastore/src/test/claude-code-settings/basic-config.json
+instance valid schemastore/src/test/claude-code-settings/complete-config.json
+instance valid schemastore/src/test/claude-code-settings/edge-cases.json
+instance valid schemastore/src/test/claude-code-settings/effort-level-xhigh.json
+instance valid schemastore/src/test/claude-code-settings/empty-config.json
+instance valid schemastore/src/test/claude-code-settings/enum-coverage.json
+instance valid schemastore/src/test/claude-code-settings/env-variables.json
+instance valid schemastore/src/test/claude-code-settings/hooks-complete.json
+instance valid schemastore/src/test/claude-code-settings/managed-settings.json
+instance valid schemastore/src/test/claude-code-settings/marketplace-host-pattern.json
+instance valid schemastore/src/test/claude-code-settings/marketplace-skills-dir.json
+instance valid schemastore/src/test/claude-code-settings/mcp-servers.json
+instance valid schemastore/src/test/claude-code-settings/model-opus.json
+instance valid schemastore/src/test/claude-code-settings/modern-complete-config.json
+instance valid schemastore/src/test/claude-code-settings/notifications-disabled.json
+instance valid schemastore/src/test/claude-code-settings/notifications.json
+instance valid schemastore/src/test/claude-code-settings/permissions-advanced.json
+instance valid schemastore/src/test/claude-code-settings/permissions-auto-mode.json
+instance valid schemastore/src/test/claude-code-settings/permissions-basic.json
+instance valid schemastore/src/test/claude-code-settings/permissions-mcp.json
+instance valid schemastore/src/test/claude-code-settings/theme-variations.json
+instance valid schemastore/src/test/claude-code-settings/with-schema.json
+
+case ss/claude-code-settings/invalid file
+schema https://json.schemastore.org/claude-code-settings.json schemastore/src/schemas/json/claude-code-settings.json
+instance invalid schemastore/src/negative_test/claude-code-settings/additional-properties-hook.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-blocked-marketplace-git-url.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-enum-values.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-env-variable-name.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-hook-shell.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-hook-type.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-inline-marketplace-plugin-source.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-inline-marketplace-source.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-managed-settings.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-marketplace-host-pattern.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-mcp-server-name.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-permission-rule.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-timeout-value.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-tls-terminate-property.json
+instance invalid schemastore/src/negative_test/claude-code-settings/invalid-vim-insert-mode-remap.json
+instance invalid schemastore/src/negative_test/claude-code-settings/missing-required-hook-fields.json
+instance invalid schemastore/src/negative_test/claude-code-settings/wrong-property-types.json
+
+case ss/codeclimate/valid file
+schema https://json.schemastore.org/codeclimate.json schemastore/src/schemas/json/codeclimate.json
+instance valid schemastore/src/test/codeclimate/jekyll.json
+instance valid schemastore/src/test/codeclimate/official-sample.json
+
+case ss/codex-hooks/valid file
+schema https://json.schemastore.org/codex-hooks.json schemastore/src/schemas/json/codex-hooks.json
+instance valid schemastore/src/test/codex-hooks/hooks.json
+
+case ss/codex-hooks/invalid file
+schema https://json.schemastore.org/codex-hooks.json schemastore/src/schemas/json/codex-hooks.json
+instance invalid schemastore/src/negative_test/codex-hooks/fractional-timeout.json
+instance invalid schemastore/src/negative_test/codex-hooks/invalid-event-shape.json
+instance invalid schemastore/src/negative_test/codex-hooks/missing-command.json
+instance invalid schemastore/src/negative_test/codex-hooks/unknown-root-metadata.json
+
+case ss/codex-plugin-manifest/valid file
+schema https://json.schemastore.org/codex-plugin-manifest.json schemastore/src/schemas/json/codex-plugin-manifest.json
+instance valid schemastore/src/test/codex-plugin-manifest/inline-mcp.json
+instance valid schemastore/src/test/codex-plugin-manifest/plugin.json
+
+case ss/codex-plugin-manifest/invalid file
+schema https://json.schemastore.org/codex-plugin-manifest.json schemastore/src/schemas/json/codex-plugin-manifest.json
+instance invalid schemastore/src/negative_test/codex-plugin-manifest/invalid-logo-dark-type.json
+instance invalid schemastore/src/negative_test/codex-plugin-manifest/remote-logo-url-dark.json
+instance invalid schemastore/src/negative_test/codex-plugin-manifest/unsupported-hooks-field.json
+
+case ss/coffeelint/valid file
+schema https://json.schemastore.org/coffeelint.json schemastore/src/schemas/json/coffeelint.json
+instance valid schemastore/src/test/coffeelint/coffeelint-test.json
+instance valid schemastore/src/test/coffeelint/issue-4523.json
+
+case ss/compilerconfig/valid file
+schema https://json.schemastore.org/compilerconfig.json schemastore/src/schemas/json/compilerconfig.json
+resource https://json.schemastore.org/compilerdefaults.json schemastore/src/schemas/json/compilerdefaults.json
+instance valid schemastore/src/test/compilerconfig/compilerconfig.json
+
+case ss/compilerdefaults/valid file
+schema https://json.schemastore.org/compilerdefaults.json schemastore/src/schemas/json/compilerdefaults.json
+instance valid schemastore/src/test/compilerdefaults/compilerdefaults.json
+
+case ss/component/valid file
+schema https://json.schemastore.org/component.json schemastore/src/schemas/json/component.json
+instance valid schemastore/src/test/component/component-test.json
+
+case ss/component-detection-manifest/valid file
+schema https://json.schemastore.org/component-detection-manifest.json schemastore/src/schemas/json/component-detection-manifest.json
+instance valid schemastore/src/test/component-detection-manifest/cgmanifest.json
+
+case ss/container-structure-test/valid file
+schema https://json.schemastore.org/container-structure-test.json schemastore/src/schemas/json/container-structure-test.json
+instance valid schemastore/src/test/container-structure-test/metadataTest.json
+instance valid schemastore/src/test/container-structure-test/test_1.json
+
+case ss/cryproj/valid file
+schema https://json.schemastore.org/cryproj schemastore/src/schemas/json/cryproj.json
+instance valid schemastore/src/test/cryproj/cryproj-52-test.json
+instance valid schemastore/src/test/cryproj/cryproj-53-test.json
+instance valid schemastore/src/test/cryproj/cryproj-54-test.json
+instance valid schemastore/src/test/cryproj/cryproj-55-test.json
+instance valid schemastore/src/test/cryproj/cryproj-dev-test.json
+instance valid schemastore/src/test/cryproj/cryproj-test.json
+
+case ss/csslintrc/valid file
+schema https://json.schemastore.org/csslintrc.json schemastore/src/schemas/json/csslintrc.json
+instance valid schemastore/src/test/csslintrc/WebAnalyzer.json
+
+case ss/dart-test/valid file
+schema https://json.schemastore.org/dart-test schemastore/src/schemas/json/dart-test.json
+instance valid schemastore/src/test/dart-test/from-pkg-test.json
+
+case ss/debugsettings/valid file
+schema https://json.schemastore.org/debugsettings.json schemastore/src/schemas/json/debugsettings.json
+instance valid schemastore/src/test/debugsettings/commandName.json
+instance valid schemastore/src/test/debugsettings/executablePath.json
+instance valid schemastore/src/test/debugsettings/none.json
+
+case ss/dein/valid file
+schema https://json.schemastore.org/dein.json schemastore/src/schemas/json/dein.json
+instance valid schemastore/src/test/dein/dein.json
+
+case ss/dependabot/valid file
+schema https://json.schemastore.org/dependabot.json schemastore/src/schemas/json/dependabot.json
+instance valid schemastore/src/test/dependabot/onlyRequired.json
+instance valid schemastore/src/test/dependabot/withMatches.json
+
+case ss/deployed/valid file
+schema https://json.schemastore.org/deployed.json schemastore/src/schemas/json/deployed.json
+instance valid schemastore/src/test/deployed/deployed-test.json
+
+case ss/deployed/invalid file
+schema https://json.schemastore.org/deployed.json schemastore/src/schemas/json/deployed.json
+instance invalid schemastore/src/negative_test/deployed/.deployed.json
+
+case ss/detekt-1.14.1/valid file
+schema https://json.schemastore.org/detekt-1.14.1.json schemastore/src/schemas/json/detekt-1.14.1.json
+instance valid schemastore/src/test/detekt-1.14.1/default-detekt-config.json
+
+case ss/detekt-1.22.0/valid file
+schema https://json.schemastore.org/detekt-1.22.0.json schemastore/src/schemas/json/detekt-1.22.0.json
+instance valid schemastore/src/test/detekt-1.22.0/default-detekt-config.json
+instance valid schemastore/src/test/detekt-1.22.0/generated-detekt-config.json
+
+case ss/devinit.schema-1.0/valid file
+schema https://json.schemastore.org/devinit.schema-1.0.json schemastore/src/schemas/json/devinit.schema-1.0.json
+instance valid schemastore/src/test/devinit.schema-1.0/sample.devinit.json
+
+case ss/devinit.schema-3.0/valid file
+schema https://json.schemastore.org/devinit.schema-3.0.json schemastore/src/schemas/json/devinit.schema-3.0.json
+instance valid schemastore/src/test/devinit.schema-3.0/sample.devinit.json
+
+case ss/devinit.schema-5.0/valid file
+schema https://json.schemastore.org/devinit.schema-5.0.json schemastore/src/schemas/json/devinit.schema-5.0.json
+instance valid schemastore/src/test/devinit.schema-5.0/sample.devinit.json
+
+case ss/dockerd/valid file
+schema https://json.schemastore.org/dockerd.json schemastore/src/schemas/json/dockerd.json
+instance valid schemastore/src/test/dockerd/config.json
+
+case ss/drone/valid file
+schema https://json.schemastore.org/drone.json schemastore/src/schemas/json/drone.json
+resource https://json.schemastore.org/kubernetes-definitions.json schemastore/src/schemas/json/kubernetes-definitions.json
+instance valid schemastore/src/test/drone/kubernetes.json
+instance valid schemastore/src/test/drone/secret.json
+instance valid schemastore/src/test/drone/secret_vault.json
+instance valid schemastore/src/test/drone/template.json
+instance valid schemastore/src/test/drone/volumes.json
+instance valid schemastore/src/test/drone/workspace.json
+
+case ss/easyvcr-net/valid file
+schema https://json.schemastore.org/easyvcr-net schemastore/src/schemas/json/easyvcr-net.json
+instance valid schemastore/src/test/easyvcr-net/cassette.json
+
+case ss/elm/valid file
+schema https://json.schemastore.org/elm.json schemastore/src/schemas/json/elm.json
+instance valid schemastore/src/test/elm/elm.json
+
+case ss/embrace-config-schema-1.0.0/valid file
+schema https://json.schemastore.org/embrace-config-schema-1.0.0.json schemastore/src/schemas/json/embrace-config-schema-1.0.0.json
+instance valid schemastore/src/test/embrace-config-schema-1.0.0/embrace-config.json
+
+case ss/eslint-suppressions/valid file
+schema https://json.schemastore.org/eslint-suppressions.json schemastore/src/schemas/json/eslint-suppressions.json
+instance valid schemastore/src/test/eslint-suppressions/eslint-suppressions.json
+
+case ss/eslint-suppressions/invalid file
+schema https://json.schemastore.org/eslint-suppressions.json schemastore/src/schemas/json/eslint-suppressions.json
+instance invalid schemastore/src/negative_test/eslint-suppressions/eslint-suppressions.invalid.json
+
+case ss/esquio/valid file
+schema https://json.schemastore.org/esquio.json schemastore/src/schemas/json/esquio.json
+instance valid schemastore/src/test/esquio/esquio.json
+
+case ss/ethereum-erc1155/valid file
+schema https://json.schemastore.org/ethereum-erc1155.json schemastore/src/schemas/json/ethereum-erc1155.json
+instance valid schemastore/src/test/ethereum-erc1155/ethereum-erc1155-with-localization.json
+instance valid schemastore/src/test/ethereum-erc1155/ethereum-erc1155.json
+
+case ss/evolving-resolutive-process-notation-1.0/valid file
+schema https://www.schemastore.org/evolving-resolutive-process-notation.json schemastore/src/schemas/json/evolving-resolutive-process-notation-1.0.json
+instance valid schemastore/src/test/evolving-resolutive-process-notation-1.0/homeblog.erpn.json
+
+case ss/expo-46.0.0/valid file
+schema https://json.schemastore.org/expo-46.0.0.json schemastore/src/schemas/json/expo-46.0.0.json
+instance valid schemastore/src/test/expo-46.0.0/hotdog-app.json
+
+case ss/feed/valid file
+schema https://json.schemastore.org/feed.json schemastore/src/schemas/json/feed.json
+resource https://json.schemastore.org/feed-1 schemastore/src/schemas/json/feed-1.json
+instance valid schemastore/src/test/feed/microblog.json
+instance valid schemastore/src/test/feed/podcast.json
+instance valid schemastore/src/test/feed/simple.json
+
+case ss/flatpak-manifest/valid file
+schema https://www.schemastore.org/flatpak-manifest.json schemastore/src/schemas/json/flatpak-manifest.json
+instance valid schemastore/src/test/flatpak-manifest/com.example.MyApp.json
+instance valid schemastore/src/test/flatpak-manifest/com.example.ProprietaryApp.json
+instance valid schemastore/src/test/flatpak-manifest/org.example.LegacyApp.json
+instance valid schemastore/src/test/flatpak-manifest/org.example.Sdk.json
+
+case ss/flatpak-manifest/invalid file
+schema https://www.schemastore.org/flatpak-manifest.json schemastore/src/schemas/json/flatpak-manifest.json
+instance invalid schemastore/src/negative_test/flatpak-manifest/missing-runtime.json
+
+case ss/foundryvtt-system-manifest/valid file
+schema https://json.schemastore.org/foundryvtt-system-manifest.json schemastore/src/schemas/json/foundryvtt-system-manifest.json
+resource https://json.schemastore.org/foundryvtt-base-package-manifest.json schemastore/src/schemas/json/foundryvtt-base-package-manifest.json
+instance valid schemastore/src/test/foundryvtt-system-manifest/CoC7_system.json
+instance valid schemastore/src/test/foundryvtt-system-manifest/dnd5e_system.json
+
+case ss/foundryvtt-system-manifest/invalid file
+schema https://json.schemastore.org/foundryvtt-system-manifest.json schemastore/src/schemas/json/foundryvtt-system-manifest.json
+resource https://json.schemastore.org/foundryvtt-base-package-manifest.json schemastore/src/schemas/json/foundryvtt-base-package-manifest.json
+instance invalid schemastore/src/negative_test/foundryvtt-system-manifest/CoC7_system.json
+instance invalid schemastore/src/negative_test/foundryvtt-system-manifest/dnd5e_system.json
+
+case ss/foundryvtt-world-manifest/valid file
+schema https://json.schemastore.org/foundryvtt-world-manifest.json schemastore/src/schemas/json/foundryvtt-world-manifest.json
+resource https://json.schemastore.org/foundryvtt-base-package-manifest.json schemastore/src/schemas/json/foundryvtt-base-package-manifest.json
+instance valid schemastore/src/test/foundryvtt-world-manifest/foundryvtt-demo-world_world.json
+
+case ss/foundryvtt-world-manifest/invalid file
+schema https://json.schemastore.org/foundryvtt-world-manifest.json schemastore/src/schemas/json/foundryvtt-world-manifest.json
+resource https://json.schemastore.org/foundryvtt-base-package-manifest.json schemastore/src/schemas/json/foundryvtt-base-package-manifest.json
+instance invalid schemastore/src/negative_test/foundryvtt-world-manifest/foundryvtt-demo-world_world.json
+
+case ss/function/valid file
+schema https://json.schemastore.org/function.json schemastore/src/schemas/json/function.json
+instance valid schemastore/src/test/function/BlobTrigger.json
+instance valid schemastore/src/test/function/EventHubTrigger.json
+instance valid schemastore/src/test/function/ExternalFileTrigger.json
+instance valid schemastore/src/test/function/ExternalTable.json
+instance valid schemastore/src/test/function/FaceLocator.json
+instance valid schemastore/src/test/function/GenericWebHook.json
+instance valid schemastore/src/test/function/GitHubCommenter.json
+instance valid schemastore/src/test/function/GitHubWebHook.json
+instance valid schemastore/src/test/function/HttpGET(CRUD).json
+instance valid schemastore/src/test/function/HttpPOST(CRUD).json
+instance valid schemastore/src/test/function/HttpPUT(CRUD).json
+instance valid schemastore/src/test/function/HttpTrigger.json
+instance valid schemastore/src/test/function/ImageResizer.json
+instance valid schemastore/src/test/function/Kusto.json
+instance valid schemastore/src/test/function/ManualTrigger.json
+instance valid schemastore/src/test/function/MySql.json
+instance valid schemastore/src/test/function/QueueTrigger.json
+instance valid schemastore/src/test/function/SasToken.json
+instance valid schemastore/src/test/function/ScheduledMail.json
+instance valid schemastore/src/test/function/SendGrid.json
+instance valid schemastore/src/test/function/ServiceBusQueueTrigger.json
+instance valid schemastore/src/test/function/ServiceBusTopicTrigger.json
+instance valid schemastore/src/test/function/Sql.json
+instance valid schemastore/src/test/function/TimerTrigger.json
+instance valid schemastore/src/test/function/function.json
+
+case ss/gaspar-1.0/valid file
+schema https://json.schemastore.org/gaspar-1.0.json schemastore/src/schemas/json/gaspar-1.0.json
+instance valid schemastore/src/test/gaspar-1.0/gaspar-1.0.json
+
+case ss/gaspar-3.0/valid file
+schema https://json.schemastore.org/gaspar-3.0.json schemastore/src/schemas/json/gaspar-3.0.json
+instance valid schemastore/src/test/gaspar-3.0/gaspar-3.0.json
+
+case ss/gcp-blueprint-metadata/valid file
+schema https://github.com/GoogleCloudPlatform/cloud-foundation-toolkit/cli/bpmetadata/blueprint-metadata schemastore/src/schemas/json/gcp-blueprint-metadata.json
+instance valid schemastore/src/test/gcp-blueprint-metadata/core-metadata.json
+instance valid schemastore/src/test/gcp-blueprint-metadata/display-metadata.json
+
+case ss/github-issue-config/valid file
+schema https://json.schemastore.org/github-issue-config.json schemastore/src/schemas/json/github-issue-config.json
+instance valid schemastore/src/test/github-issue-config/just-contact-links.json
+instance valid schemastore/src/test/github-issue-config/no-contact-links.json
+instance valid schemastore/src/test/github-issue-config/official-example.json
+
+case ss/github-issue-config/invalid file
+schema https://json.schemastore.org/github-issue-config.json schemastore/src/schemas/json/github-issue-config.json
+instance invalid schemastore/src/negative_test/github-issue-config/links-must-have-name-url-and-about.json
+
+case ss/github-issue-forms/valid file
+schema https://json.schemastore.org/github-issue-forms.json schemastore/src/schemas/json/github-issue-forms.json
+instance valid schemastore/src/test/github-issue-forms/official-example.json
+instance valid schemastore/src/test/github-issue-forms/third-party-example.json
+
+case ss/github-issue-forms/invalid file
+schema https://json.schemastore.org/github-issue-forms.json schemastore/src/schemas/json/github-issue-forms.json
+instance invalid schemastore/src/negative_test/github-issue-forms/check_additionalProperties_at_attribute.json
+instance invalid schemastore/src/negative_test/github-issue-forms/check_additionalProperties_at_body.json
+instance invalid schemastore/src/negative_test/github-issue-forms/check_additionalProperties_at_root.json
+instance invalid schemastore/src/negative_test/github-issue-forms/check_unknown_type.json
+
+case ss/github-prompt/valid file
+schema https://json.schemastore.org/github-prompt.json schemastore/src/schemas/json/github-prompt.json
+instance valid schemastore/src/test/github-prompt/assistant-message.json
+instance valid schemastore/src/test/github-prompt/docs-text-summarizer.json
+instance valid schemastore/src/test/github-prompt/minimal-messages-only.json
+
+case ss/github-prompt/invalid file
+schema https://json.schemastore.org/github-prompt.json schemastore/src/schemas/json/github-prompt.json
+instance invalid schemastore/src/negative_test/github-prompt/bad-role.json
+instance invalid schemastore/src/negative_test/github-prompt/empty-messages.json
+instance invalid schemastore/src/negative_test/github-prompt/missing-messages.json
+
+case ss/grunt-clean-task/valid file
+schema https://json.schemastore.org/grunt-clean-task.json schemastore/src/schemas/json/grunt-clean-task.json
+resource https://json.schemastore.org/grunt-task schemastore/src/schemas/json/grunt-task.json
+instance valid schemastore/src/test/grunt-clean-task/with-options.json
+
+case ss/grunt-jshint-task/valid file
+schema https://json.schemastore.org/grunt-jshint-task.json schemastore/src/schemas/json/grunt-jshint-task.json
+resource https://json.schemastore.org/grunt-task schemastore/src/schemas/json/grunt-task.json
+resource https://json.schemastore.org/jshintrc schemastore/src/schemas/json/jshintrc.json
+instance valid schemastore/src/test/grunt-jshint-task/with-jshint-options.json
+instance valid schemastore/src/test/grunt-jshint-task/without-jshint-options.json
+
+case ss/haijun-box/valid file
+schema https://json.schemastore.org/haijun-box.json schemastore/src/schemas/json/haijun-box.json
+instance valid schemastore/src/test/haijun-box/haijun-box.json
+
+case ss/haijun-changesets/valid file
+schema https://json.schemastore.org/haijun-changesets.json schemastore/src/schemas/json/haijun-changesets.json
+instance valid schemastore/src/test/haijun-changesets/haijun-changesets.json
+
+case ss/haijun-code-marketplace/valid file
+schema https://json.schemastore.org/haijun-code-marketplace.json schemastore/src/schemas/json/haijun-code-marketplace.json
+instance valid schemastore/src/test/haijun-code-marketplace/haijun-code-marketplace.json
+
+case ss/haijun-code-plugin-manifest/valid file
+schema https://json.schemastore.org/haijun-code-plugin-manifest.json schemastore/src/schemas/json/haijun-code-plugin-manifest.json
+instance valid schemastore/src/test/haijun-code-plugin-manifest/haijun-code-plugin-manifest.json
+
+case ss/haijun-code-settings/valid file
+schema https://json.schemastore.org/haijun-code-settings.json schemastore/src/schemas/json/haijun-code-settings.json
+instance valid schemastore/src/test/haijun-code-settings/haijun-code-settings.json
+
+case ss/hammerkit/valid file
+schema https://json.schemastore.org/hammerkit.json schemastore/src/schemas/json/hammerkit.json
+resource https://json.schemastore.org/base.json schemastore/src/schemas/json/base.json
+instance valid schemastore/src/test/hammerkit/.hammerkit.json
+
+case ss/hammerkit/invalid file
+schema https://json.schemastore.org/hammerkit.json schemastore/src/schemas/json/hammerkit.json
+resource https://json.schemastore.org/base.json schemastore/src/schemas/json/base.json
+instance invalid schemastore/src/negative_test/hammerkit/invalid_envs.json
+
+case ss/helmfile/valid file
+schema https://json.schemastore.org/helmfile.json schemastore/src/schemas/json/helmfile.json
+instance valid schemastore/src/test/helmfile/helmfile-default-inherit.json
+instance valid schemastore/src/test/helmfile/helmfile-full.json
+instance valid schemastore/src/test/helmfile/helmfile-list-of-strings.json
+instance valid schemastore/src/test/helmfile/helmfile-test.json
+
+case ss/hias-hitf/valid file
+schema https://www.schemastore.org/hias-hitf.json schemastore/src/schemas/json/hias-hitf.json
+instance valid schemastore/src/test/hias-hitf/hias-hitf.json
+
+case ss/host-meta/valid file
+schema https://json.schemastore.org/host-meta.json schemastore/src/schemas/json/host-meta.json
+instance valid schemastore/src/test/host-meta/official-example.json
+
+case ss/htmlhint/valid file
+schema https://json.schemastore.org/htmlhint.json schemastore/src/schemas/json/htmlhint.json
+instance valid schemastore/src/test/htmlhint/example.json
+
+case ss/httpmockrc/valid file
+schema https://json.schemastore.org/httpmockrc.json schemastore/src/schemas/json/httpmockrc.json
+instance valid schemastore/src/test/httpmockrc/httpmockrc-test.json
+
+case ss/huskyrc/valid file
+schema https://json.schemastore.org/huskyrc.json schemastore/src/schemas/json/huskyrc.json
+instance valid schemastore/src/test/huskyrc/huskyrc-test.json
+
+case ss/imageoptimizer/valid file
+schema https://json.schemastore.org/imageoptimizer.json schemastore/src/schemas/json/imageoptimizer.json
+instance valid schemastore/src/test/imageoptimizer/default.json
+
+case ss/imgbotconfig/valid file
+schema https://json.schemastore.org/imgbotconfig.json schemastore/src/schemas/json/imgbotconfig.json
+instance valid schemastore/src/test/imgbotconfig/.imgbotconfig.json
+
+case ss/intlayer/valid file
+schema https://www.schemastore.org/intlayer.json schemastore/src/schemas/json/intlayer.json
+instance valid schemastore/src/test/intlayer/intlayer.json
+
+case ss/intlayer/invalid file
+schema https://www.schemastore.org/intlayer.json schemastore/src/schemas/json/intlayer.json
+instance invalid schemastore/src/negative_test/intlayer/additional_property.json
+instance invalid schemastore/src/negative_test/intlayer/invalid_plural.json
+instance invalid schemastore/src/negative_test/intlayer/missing_key.json
+
+case ss/jasmine/valid file
+schema https://json.schemastore.org/jasmine.json schemastore/src/schemas/json/jasmine.json
+instance valid schemastore/src/test/jasmine/jasmine.json
+
+case ss/jasmine/invalid file
+schema https://json.schemastore.org/jasmine.json schemastore/src/schemas/json/jasmine.json
+instance invalid schemastore/src/negative_test/jasmine/camel-case-prop.json
+instance invalid schemastore/src/negative_test/jasmine/wrong-value.json
+
+case ss/jdt/valid file
+schema https://json.schemastore.org/jdt.json schemastore/src/schemas/json/jdt.json
+instance valid schemastore/src/test/jdt/transform.json
+
+case ss/jovo-language-model/valid file
+schema https://json.schemastore.org/jovo-language-model schemastore/src/schemas/json/jovo-language-model.json
+instance valid schemastore/src/test/jovo-language-model/en-US.json
+
+case ss/jscpd/valid file
+schema https://json.schemastore.org/jscpd.json schemastore/src/schemas/json/jscpd.json
+instance valid schemastore/src/test/jscpd/jscpd-current.json
+instance valid schemastore/src/test/jscpd/jscpd.json
+
+case ss/jshintrc/valid file
+schema https://json.schemastore.org/jshintrc schemastore/src/schemas/json/jshintrc.json
+instance valid schemastore/src/test/jshintrc/jshintrc-test.json
+instance valid schemastore/src/test/jshintrc/usused-vars.json
+
+case ss/jsonld/valid file
+schema https://json.schemastore.org/jsonld.json schemastore/src/schemas/json/jsonld.json
+instance valid schemastore/src/test/jsonld/w3c-aliasing.json
+instance valid schemastore/src/test/jsonld/w3c-indexing.json
+instance valid schemastore/src/test/jsonld/w3c-multiple-contexts.json
+instance valid schemastore/src/test/jsonld/w3c-nested-graphs.json
+instance valid schemastore/src/test/jsonld/w3c-sample.json
+
+case ss/k2f-styles/valid file
+schema https://www.schemastore.org/k2f-styles.json schemastore/src/schemas/json/k2f-styles.json
+resource https://www.schemastore.org/partial-k2f-visual-primitives.json schemastore/src/schemas/json/partial-k2f-visual-primitives.json
+instance valid schemastore/src/test/k2f-styles/starter-theme.json
+
+case ss/knowledge-unit/valid file
+schema https://veritasacta.com/schemas/knowledge-unit-v1.json schemastore/src/schemas/json/knowledge-unit.json
+instance valid schemastore/src/test/knowledge-unit/valid-full.json
+instance valid schemastore/src/test/knowledge-unit/valid-minimal.json
+
+case ss/language-configuration/valid file
+schema https://json.schemastore.org/language-configuration.json schemastore/src/schemas/json/language-configuration.json
+instance valid schemastore/src/test/language-configuration/language-configuration.json
+
+case ss/launchsettings/valid file
+schema https://json.schemastore.org/launchsettings.json schemastore/src/schemas/json/launchsettings.json
+instance valid schemastore/src/test/launchsettings/default.json
+instance valid schemastore/src/test/launchsettings/iisSettings.json
+
+case ss/libman/valid file
+schema https://json.schemastore.org/libman.json schemastore/src/schemas/json/libman.json
+instance valid schemastore/src/test/libman/v3Basic.json
+instance valid schemastore/src/test/libman/v3DefaultDestinationWithOverride.json
+instance valid schemastore/src/test/libman/v3WithFileMappings.json
+instance valid schemastore/src/test/libman/withDefaultDestination.json
+instance valid schemastore/src/test/libman/withDefaultProvider.json
+instance valid schemastore/src/test/libman/withoutDefaultDestination.json
+instance valid schemastore/src/test/libman/withoutDefaultProvider.json
+
+case ss/linkinator-config/valid file
+schema https://json.schemastore.org/linkinator-config.json schemastore/src/schemas/json/linkinator-config.json
+instance valid schemastore/src/test/linkinator-config/basic.linkinator.config.json
+instance valid schemastore/src/test/linkinator-config/skip-array-config.json
+
+case ss/litertlm_manifest/valid file
+schema https://www.schemastore.org/litertlm_manifest.json schemastore/src/schemas/json/litertlm_manifest.json
+instance valid schemastore/src/test/litertlm_manifest/full-0.1.2.json
+instance valid schemastore/src/test/litertlm_manifest/lfm2.5-1.2b-instruct.json
+instance valid schemastore/src/test/litertlm_manifest/minimal.json
+instance valid schemastore/src/test/litertlm_manifest/qwen3-4b-thinking-2507.json
+
+case ss/litertlm_manifest/invalid file
+schema https://www.schemastore.org/litertlm_manifest.json schemastore/src/schemas/json/litertlm_manifest.json
+instance invalid schemastore/src/negative_test/litertlm_manifest/bad-sha256.json
+instance invalid schemastore/src/negative_test/litertlm_manifest/empty-backends.json
+instance invalid schemastore/src/negative_test/litertlm_manifest/file-not-litertlm.json
+instance invalid schemastore/src/negative_test/litertlm_manifest/known-issues-not-strings.json
+instance invalid schemastore/src/negative_test/litertlm_manifest/measured-missing-source.json
+instance invalid schemastore/src/negative_test/litertlm_manifest/missing-variants.json
+instance invalid schemastore/src/negative_test/litertlm_manifest/repo-without-owner.json
+instance invalid schemastore/src/negative_test/litertlm_manifest/unknown-backend.json
+instance invalid schemastore/src/negative_test/litertlm_manifest/unknown-platform.json
+instance invalid schemastore/src/negative_test/litertlm_manifest/unsupported-manifest-schema.json
+
+case ss/mail-servers-config/valid file
+schema https://json.schemastore.org/mail-servers-config.json schemastore/src/schemas/json/mail-servers-config.json
+instance valid schemastore/src/test/mail-servers-config/valid-complete.json
+instance valid schemastore/src/test/mail-servers-config/valid-default-ports.json
+instance valid schemastore/src/test/mail-servers-config/valid-minimal-imap-smtp.json
+instance valid schemastore/src/test/mail-servers-config/valid-multiple-protocols.json
+instance valid schemastore/src/test/mail-servers-config/valid-pop-only.json
+
+case ss/mail-servers-config/invalid file
+schema https://json.schemastore.org/mail-servers-config.json schemastore/src/schemas/json/mail-servers-config.json
+instance invalid schemastore/src/negative_test/mail-servers-config/empty-object.json
+instance invalid schemastore/src/negative_test/mail-servers-config/extra-property-domain.json
+instance invalid schemastore/src/negative_test/mail-servers-config/extra-property-protocol.json
+instance invalid schemastore/src/negative_test/mail-servers-config/invalid-port-range.json
+instance invalid schemastore/src/negative_test/mail-servers-config/missing-host.json
+instance invalid schemastore/src/negative_test/mail-servers-config/missing-port.json
+instance invalid schemastore/src/negative_test/mail-servers-config/wrong-type.json
+
+case ss/mboats-config-0.2/valid file
+schema https://json.schemastore.org/mboats-config-0.2.json schemastore/src/schemas/json/mboats-config-0.2.json
+instance valid schemastore/src/test/mboats-config-0.2/mboats-test.json
+
+case ss/mdxlintrc/valid file
+schema https://json.schemastore.org/mdxlintrc.json schemastore/src/schemas/json/mdxlintrc.json
+resource https://json.schemastore.org/remarkrc.json schemastore/src/schemas/json/remarkrc.json
+instance valid schemastore/src/test/mdxlintrc/bullet.json
+instance valid schemastore/src/test/mdxlintrc/closeAtx.json
+instance valid schemastore/src/test/mdxlintrc/emphasis.json
+instance valid schemastore/src/test/mdxlintrc/fence.json
+instance valid schemastore/src/test/mdxlintrc/fences.json
+instance valid schemastore/src/test/mdxlintrc/full-settings.json
+instance valid schemastore/src/test/mdxlintrc/incrementListMarker.json
+instance valid schemastore/src/test/mdxlintrc/listItemIndent.json
+instance valid schemastore/src/test/mdxlintrc/plugin-list.json
+instance valid schemastore/src/test/mdxlintrc/plugin-object.json
+instance valid schemastore/src/test/mdxlintrc/printWidth.json
+instance valid schemastore/src/test/mdxlintrc/quote.json
+instance valid schemastore/src/test/mdxlintrc/quoteSmart.json
+instance valid schemastore/src/test/mdxlintrc/resourceLink.json
+instance valid schemastore/src/test/mdxlintrc/rule.json
+instance valid schemastore/src/test/mdxlintrc/ruleRepetition.json
+instance valid schemastore/src/test/mdxlintrc/ruleSpaces.json
+instance valid schemastore/src/test/mdxlintrc/setext.json
+instance valid schemastore/src/test/mdxlintrc/strong.json
+instance valid schemastore/src/test/mdxlintrc/tightDefinitions.json
+instance valid schemastore/src/test/mdxlintrc/tightSelfClosing.json
+
+case ss/minecraft-advancement/valid file
+schema https://json.schemastore.org/minecraft-advancement.json schemastore/src/schemas/json/minecraft-advancement.json
+resource https://json.schemastore.org/base.json schemastore/src/schemas/json/base.json
+instance valid schemastore/src/test/minecraft-advancement/arbalistic.json
+instance valid schemastore/src/test/minecraft-advancement/elytra.json
+instance valid schemastore/src/test/minecraft-advancement/recipes-test.json
+
+case ss/minecraft-custom-main-menu-mod/valid file
+schema https://json.schemastore.org/minecraft-custom-main-menu-mod.json schemastore/src/schemas/json/minecraft-custom-main-menu-mod.json
+instance valid schemastore/src/test/minecraft-custom-main-menu-mod/default.json
+instance valid schemastore/src/test/minecraft-custom-main-menu-mod/enigmatica2expert.json
+
+case ss/minecraft-dimension-type/valid file
+schema https://json.schemastore.org/minecraft-dimension-type.json schemastore/src/schemas/json/minecraft-dimension-type.json
+instance valid schemastore/src/test/minecraft-dimension-type/overworld_caves.json
+
+case ss/minecraft-lang/valid file
+schema https://json.schemastore.org/minecraft-lang.json schemastore/src/schemas/json/minecraft-lang.json
+instance valid schemastore/src/test/minecraft-lang/default.json
+
+case ss/minecraft-loot-table/valid file
+schema https://json.schemastore.org/minecraft-loot-table.json schemastore/src/schemas/json/minecraft-loot-table.json
+instance valid schemastore/src/test/minecraft-loot-table/bastion-bridge.json
+
+case ss/minecraft-particle/valid file
+schema https://json.schemastore.org/minecraft-particle.json schemastore/src/schemas/json/minecraft-particle.json
+instance valid schemastore/src/test/minecraft-particle/default.json
+
+case ss/minecraft-predicate/valid file
+schema https://json.schemastore.org/minecraft-predicate.json schemastore/src/schemas/json/minecraft-predicate.json
+instance valid schemastore/src/test/minecraft-predicate/is-sneaking.json
+
+case ss/minecraft-tag/valid file
+schema https://json.schemastore.org/minecraft-tag.json schemastore/src/schemas/json/minecraft-tag.json
+instance valid schemastore/src/test/minecraft-tag/default.json
+
+case ss/minecraft-trim-material/valid file
+schema https://json.schemastore.org/minecraft-trim-material.json schemastore/src/schemas/json/minecraft-trim-material.json
+instance valid schemastore/src/test/minecraft-trim-material/default.json
+
+case ss/minecraft-trim-pattern/valid file
+schema https://json.schemastore.org/minecraft-trim-pattern.json schemastore/src/schemas/json/minecraft-trim-pattern.json
+instance valid schemastore/src/test/minecraft-trim-pattern/default.json
+
+case ss/mocharc/valid file
+schema https://json.schemastore.org/mocharc schemastore/src/schemas/json/mocharc.json
+instance valid schemastore/src/test/mocharc/mocharc.test.json
+
+case ss/modernizrrc/valid file
+schema https://json.schemastore.org/modernizrrc.json schemastore/src/schemas/json/modernizrrc.json
+instance valid schemastore/src/test/modernizrrc/modernizrrc-test.json
+
+case ss/monika-config-schema/valid file
+schema https://github.com/hyperjumptech/monika/main/monika-config-schema.json schemastore/src/schemas/json/monika-config-schema.json
+instance valid schemastore/src/test/monika-config-schema/monika.json
+
+case ss/mta/valid file
+schema https://json.schemastore.org/mta.json schemastore/src/schemas/json/mta.json
+resource https://json.schemastore.org/mtad.json schemastore/src/schemas/json/mtad.json
+instance valid schemastore/src/test/mta/mta-test.json
+
+case ss/nightwatch/valid file
+schema https://json.schemastore.org/nightwatch.json schemastore/src/schemas/json/nightwatch.json
+instance valid schemastore/src/test/nightwatch/chrome.json
+instance valid schemastore/src/test/nightwatch/default.json
+instance valid schemastore/src/test/nightwatch/firefox.json
+instance valid schemastore/src/test/nightwatch/generated.json
+instance valid schemastore/src/test/nightwatch/selenium.json
+instance valid schemastore/src/test/nightwatch/webdriver.json
+
+case ss/ninjs-1.1/valid file
+schema http://www.iptc.org/std/ninjs/ninjs-schema_1.1.json# schemastore/src/schemas/json/ninjs-1.1.json
+instance valid schemastore/src/test/ninjs-1.1/ninjs-1.1-geometry-test.json
+
+case ss/ninjs-1.4/valid file
+schema http://www.iptc.org/std/ninjs/ninjs-schema_1.4.json# schemastore/src/schemas/json/ninjs-1.4.json
+instance valid schemastore/src/test/ninjs-1.4/001_ninjs_example.json
+instance valid schemastore/src/test/ninjs-1.4/002_schema.json
+instance valid schemastore/src/test/ninjs-1.4/003_schema_only.json
+instance valid schemastore/src/test/ninjs-1.4/004_headlines.json
+instance valid schemastore/src/test/ninjs-1.4/005_altids.json
+instance valid schemastore/src/test/ninjs-1.4/006_genre.json
+instance valid schemastore/src/test/ninjs-1.4/007_trust_indicator.json
+instance valid schemastore/src/test/ninjs-1.4/008_regex_bug.json
+instance valid schemastore/src/test/ninjs-1.4/009_rights.json
+
+case ss/ninjs-2.0/valid file
+schema http://www.iptc.org/std/ninjs/ninjs-schema_2.0.json# schemastore/src/schemas/json/ninjs-2.0.json
+instance valid schemastore/src/test/ninjs-2.0/001_ninjs_example.json
+instance valid schemastore/src/test/ninjs-2.0/002_schema.json
+instance valid schemastore/src/test/ninjs-2.0/003_schema_only.json
+instance valid schemastore/src/test/ninjs-2.0/004_headlines.json
+instance valid schemastore/src/test/ninjs-2.0/005_altids.json
+instance valid schemastore/src/test/ninjs-2.0/006_genre.json
+instance valid schemastore/src/test/ninjs-2.0/007_trust_indicator.json
+instance valid schemastore/src/test/ninjs-2.0/009_rights.json
+instance valid schemastore/src/test/ninjs-2.0/010_places.json
+
+case ss/ninjs-2.0/invalid file
+schema http://www.iptc.org/std/ninjs/ninjs-schema_2.0.json# schemastore/src/schemas/json/ninjs-2.0.json
+instance invalid schemastore/src/negative_test/ninjs-2.0/001_missing_uri.json
+instance invalid schemastore/src/negative_test/ninjs-2.0/002_malformed_headline.json
+
+case ss/now/valid file
+schema https://json.schemastore.org/now.json schemastore/src/schemas/json/now.json
+instance valid schemastore/src/test/now/example.json
+
+case ss/npmpackagejsonlintrc/valid file
+schema https://json.schemastore.org/npmpackagejsonlintrc.json schemastore/src/schemas/json/npmpackagejsonlintrc.json
+instance valid schemastore/src/test/npmpackagejsonlintrc/npmpackagejsonlintrc-test.json
+
+case ss/nycrc/valid file
+schema https://json.schemastore.org/nycrc.json schemastore/src/schemas/json/nycrc.json
+instance valid schemastore/src/test/nycrc/nycrc.json
+
+case ss/omletrc/valid file
+schema https://json.schemastore.org/omletrc.json schemastore/src/schemas/json/omletrc.json
+instance valid schemastore/src/test/omletrc/monorepo.json
+instance valid schemastore/src/test/omletrc/standalone-project.json
+
+case ss/package/valid file
+schema https://json.schemastore.org/package.json schemastore/src/schemas/json/package.json
+resource https://json.schemastore.org/ava.json schemastore/src/schemas/json/ava.json
+resource https://json.schemastore.org/eslintrc.json schemastore/src/schemas/json/eslintrc.json
+resource https://json.schemastore.org/jscpd.json schemastore/src/schemas/json/jscpd.json
+resource https://json.schemastore.org/madge.json schemastore/src/schemas/json/madge.json
+resource https://json.schemastore.org/nodemon.json schemastore/src/schemas/json/nodemon.json
+resource https://json.schemastore.org/partial-eslint-plugins.json schemastore/src/schemas/json/partial-eslint-plugins.json
+resource https://json.schemastore.org/semantic-release.json schemastore/src/schemas/json/semantic-release.json
+resource https://json.schemastore.org/stylelintrc.json schemastore/src/schemas/json/stylelintrc.json
+resource https://www.schemastore.org/prettierrc.json schemastore/src/schemas/json/prettierrc.json
+resource https://www.schemastore.org/quikrun.json schemastore/src/schemas/json/quikrun.json
+instance valid schemastore/src/test/package/bundleDependencies.json
+instance valid schemastore/src/test/package/devEngines.json
+instance valid schemastore/src/test/package/exports-test.json
+instance valid schemastore/src/test/package/exports-test2.json
+instance valid schemastore/src/test/package/exports-test3.json
+instance valid schemastore/src/test/package/exports-test4.json
+instance valid schemastore/src/test/package/exports-test5.json
+instance valid schemastore/src/test/package/exports-test6.json
+instance valid schemastore/src/test/package/exports-test7.json
+instance valid schemastore/src/test/package/exports-test8.json
+instance valid schemastore/src/test/package/funding-array.json
+instance valid schemastore/src/test/package/funding-uri.json
+instance valid schemastore/src/test/package/funding-way-no-type.json
+instance valid schemastore/src/test/package/funding-way.json
+instance valid schemastore/src/test/package/imports-test.json
+instance valid schemastore/src/test/package/imports-test2.json
+instance valid schemastore/src/test/package/imports-test3.json
+instance valid schemastore/src/test/package/imports-test4.json
+instance valid schemastore/src/test/package/imports-test5.json
+instance valid schemastore/src/test/package/installed-package-v5.json
+instance valid schemastore/src/test/package/installed-package-v6.json
+instance valid schemastore/src/test/package/issue-2957.json
+instance valid schemastore/src/test/package/issue-5230.json
+instance valid schemastore/src/test/package/jspm.json
+instance valid schemastore/src/test/package/madge-config.json
+instance valid schemastore/src/test/package/nodemonConfig.json
+instance valid schemastore/src/test/package/package-manager-bare-bun.json
+instance valid schemastore/src/test/package/package-manager-bun-version.json
+instance valid schemastore/src/test/package/package-manager-prerelease-integrity.json
+instance valid schemastore/src/test/package/package-manager-prerelease.json
+instance valid schemastore/src/test/package/package-test.json
+instance valid schemastore/src/test/package/package-test2.json
+instance valid schemastore/src/test/package/package-test3.json
+instance valid schemastore/src/test/package/package-test4.json
+instance valid schemastore/src/test/package/package-test5.json
+instance valid schemastore/src/test/package/package-test6.json
+instance valid schemastore/src/test/package/package-test7.json
+instance valid schemastore/src/test/package/package-test8.json
+instance valid schemastore/src/test/package/pnpm-fields.json
+instance valid schemastore/src/test/package/private-string-test1.json
+instance valid schemastore/src/test/package/private-string-test2.json
+instance valid schemastore/src/test/package/private.json
+instance valid schemastore/src/test/package/sideEffects-test.json
+instance valid schemastore/src/test/package/sideEffects-test2.json
+
+case ss/package/invalid file
+schema https://json.schemastore.org/package.json schemastore/src/schemas/json/package.json
+resource https://json.schemastore.org/ava.json schemastore/src/schemas/json/ava.json
+resource https://json.schemastore.org/eslintrc.json schemastore/src/schemas/json/eslintrc.json
+resource https://json.schemastore.org/jscpd.json schemastore/src/schemas/json/jscpd.json
+resource https://json.schemastore.org/madge.json schemastore/src/schemas/json/madge.json
+resource https://json.schemastore.org/nodemon.json schemastore/src/schemas/json/nodemon.json
+resource https://json.schemastore.org/partial-eslint-plugins.json schemastore/src/schemas/json/partial-eslint-plugins.json
+resource https://json.schemastore.org/semantic-release.json schemastore/src/schemas/json/semantic-release.json
+resource https://json.schemastore.org/stylelintrc.json schemastore/src/schemas/json/stylelintrc.json
+resource https://www.schemastore.org/prettierrc.json schemastore/src/schemas/json/prettierrc.json
+resource https://www.schemastore.org/quikrun.json schemastore/src/schemas/json/quikrun.json
+instance invalid schemastore/src/negative_test/package/exports-test.json
+instance invalid schemastore/src/negative_test/package/funding-invalid-prop.json
+instance invalid schemastore/src/negative_test/package/funding-invalid-type-array.json
+instance invalid schemastore/src/negative_test/package/funding-invalid-type.json
+instance invalid schemastore/src/negative_test/package/imports-no-char-test.json
+instance invalid schemastore/src/negative_test/package/package-manager-bare-npm.json
+instance invalid schemastore/src/negative_test/package/package-manager-bun-substring.json
+instance invalid schemastore/src/negative_test/package/package-manager-missing-patch-version.json
+instance invalid schemastore/src/negative_test/package/package-manager-unknown-manager.json
+instance invalid schemastore/src/negative_test/package/pnpm-audit-ignore-cves-format.json
+instance invalid schemastore/src/negative_test/package/pnpm-audit-ignore-ghsas-format.json
+instance invalid schemastore/src/negative_test/package/version-empty-string.json
+
+case ss/package.manifest/valid file
+schema https://json.schemastore.org/package.manifest.json schemastore/src/schemas/json/package.manifest.json
+instance valid schemastore/src/test/package.manifest/contentapp.json
+instance valid schemastore/src/test/package.manifest/minimal.json
+instance valid schemastore/src/test/package.manifest/multiple-editors.json
+instance valid schemastore/src/test/package.manifest/ninja-turtle.json
+instance valid schemastore/src/test/package.manifest/youtube.json
+
+case ss/packer/valid file
+schema https://json.schemastore.org/packer.json schemastore/src/schemas/json/packer.json
+instance valid schemastore/src/test/packer/example-vagrant.json
+instance valid schemastore/src/test/packer/example-virtualbox-iso.json
+instance valid schemastore/src/test/packer/packer.json
+
+case ss/pactspec/valid file
+schema https://pactspec.dev/schema/v1.json schemastore/src/schemas/json/pactspec.json
+instance valid schemastore/src/test/pactspec/pactspec-full.json
+instance valid schemastore/src/test/pactspec/pactspec-minimal.json
+
+case ss/partial-k2f-signatures/valid file
+schema https://www.schemastore.org/partial-k2f-signatures.json schemastore/src/schemas/json/partial-k2f-signatures.json
+instance valid schemastore/src/test/partial-k2f-signatures/minimal.json
+
+case ss/pdm/valid file
+schema https://json.schemastore.org/pdm.json schemastore/src/schemas/json/pdm.json
+instance valid schemastore/src/test/pdm/pdm.json
+
+case ss/pdm/invalid file
+schema https://json.schemastore.org/pdm.json schemastore/src/schemas/json/pdm.json
+instance invalid schemastore/src/negative_test/pdm/global_but_not_project_keys.json
+instance invalid schemastore/src/negative_test/pdm/invalid_enum_cache_method.json
+instance invalid schemastore/src/negative_test/pdm/invalid_enum_index_type.json
+instance invalid schemastore/src/negative_test/pdm/invalid_enum_strategy_save.json
+instance invalid schemastore/src/negative_test/pdm/invalid_enum_strategy_update.json
+instance invalid schemastore/src/negative_test/pdm/pypi_key_no_object.json
+instance invalid schemastore/src/negative_test/pdm/repository_key_no_object.json
+
+case ss/petstore-v1.0/valid file
+schema https://json.schemastore.org/petstore-v1.0.json schemastore/src/schemas/json/petstore-v1.0.json
+instance valid schemastore/src/test/petstore-v1.0/petstore.json
+
+case ss/plagiarize/valid file
+schema https://json.schemastore.org/plagiarize schemastore/src/schemas/json/plagiarize.json
+instance valid schemastore/src/test/plagiarize/plagiarize.json
+
+case ss/pm2-ecosystem/valid file
+schema https://json.schemastore.org/pm2-ecosystem.json schemastore/src/schemas/json/pm2-ecosystem.json
+instance valid schemastore/src/test/pm2-ecosystem/ecosystem.json
+instance valid schemastore/src/test/pm2-ecosystem/ecosystem2.json
+
+case ss/powerpages-web-template-manifest/valid file
+schema https://json.schemastore.org/powerpages-web-template-manifest.json schemastore/src/schemas/json/powerpages-web-template-manifest.json
+instance valid schemastore/src/test/powerpages-web-template-manifest/functionalManifest.json
+instance valid schemastore/src/test/powerpages-web-template-manifest/layoutManifest.json
+instance valid schemastore/src/test/powerpages-web-template-manifest/manifestWithParams.json
+instance valid schemastore/src/test/powerpages-web-template-manifest/manifestWithTables.json
+
+case ss/prettierrc/valid file
+schema https://www.schemastore.org/prettierrc.json schemastore/src/schemas/json/prettierrc.json
+instance valid schemastore/src/test/prettierrc/prettierrc.json
+
+case ss/prisma/valid file
+schema https://json.schemastore.org/prisma.json schemastore/src/schemas/json/prisma.json
+resource https://json.schemastore.org/base.json schemastore/src/schemas/json/base.json
+instance valid schemastore/src/test/prisma/exhaustive_example.json
+instance valid schemastore/src/test/prisma/minimal_example.json
+instance valid schemastore/src/test/prisma/standard_example.json
+
+case ss/prisma/invalid file
+schema https://json.schemastore.org/prisma.json schemastore/src/schemas/json/prisma.json
+resource https://json.schemastore.org/base.json schemastore/src/schemas/json/base.json
+instance invalid schemastore/src/negative_test/prisma/empty_json_must_always_fail.json
+
+case ss/problem-object-rfc9457/valid file
+schema https://json.schemastore.org/problem-object-rfc9457.json schemastore/src/schemas/json/problem-object-rfc9457.json
+instance valid schemastore/src/test/problem-object-rfc9457/problem-object-rfc9457.json
+
+case ss/prometheus.rules/valid file
+schema https://json.schemastore.org/prometheus.rules.json schemastore/src/schemas/json/prometheus.rules.json
+instance valid schemastore/src/test/prometheus.rules/rules.json
+
+case ss/pterodactyl/valid file
+schema https://json.schemastore.org/pterodactyl.json schemastore/src/schemas/json/pterodactyl.json
+instance valid schemastore/src/test/pterodactyl/egg-mc.json
+
+case ss/publiccode/valid file
+schema https://json.schemastore.org/publiccode.json schemastore/src/schemas/json/publiccode.json
+instance valid schemastore/src/test/publiccode/deprecated-keys.json
+instance valid schemastore/src/test/publiccode/deprecated-lowercase-country-section.json
+instance valid schemastore/src/test/publiccode/extended.json
+instance valid schemastore/src/test/publiccode/minimum.json
+
+case ss/publiccode/invalid file
+schema https://json.schemastore.org/publiccode.json schemastore/src/schemas/json/publiccode.json
+instance invalid schemastore/src/negative_test/publiccode/contract-without-contractors.json
+instance invalid schemastore/src/negative_test/publiccode/contractors-with-community-maintenance.json
+instance invalid schemastore/src/negative_test/publiccode/empty-available-languages.json
+instance invalid schemastore/src/negative_test/publiccode/empty-platforms.json
+instance invalid schemastore/src/negative_test/publiccode/funding-organisation-without-name.json
+instance invalid schemastore/src/negative_test/publiccode/invalid-country-extension-version.json
+instance invalid schemastore/src/negative_test/publiccode/invalid-is-based-on.json
+instance invalid schemastore/src/negative_test/publiccode/missing-features.json
+instance invalid schemastore/src/negative_test/publiccode/missing-long-description.json
+instance invalid schemastore/src/negative_test/publiccode/mixed-case-country-code.json
+instance invalid schemastore/src/negative_test/publiccode/unknown-scope.json
+instance invalid schemastore/src/negative_test/publiccode/unknown-support-alias.json
+
+case ss/pull-request-labeler-4/valid file
+schema https://json.schemastore.org/pull-request-labeler-4.json schemastore/src/schemas/json/pull-request-labeler-4.json
+instance valid schemastore/src/test/pull-request-labeler-4/dockstarter.json
+instance valid schemastore/src/test/pull-request-labeler-4/freecodecamp.json
+instance valid schemastore/src/test/pull-request-labeler-4/tidb.json
+
+case ss/putout/valid file
+schema https://json.schemastore.org/putout.json schemastore/src/schemas/json/putout.json
+instance valid schemastore/src/test/putout/match.json
+
+case ss/putout/invalid file
+schema https://json.schemastore.org/putout.json schemastore/src/schemas/json/putout.json
+instance invalid schemastore/src/negative_test/putout/ignore-items.json
+
+case ss/qfconfig/valid file
+schema https://json.schemastore.org/qfconfig.json schemastore/src/schemas/json/qfconfig.json
+instance valid schemastore/src/test/qfconfig/qfconfig-test.json
+
+case ss/qwen-code-settings/valid file
+schema https://json.schemastore.org/qwen-code-settings.json schemastore/src/schemas/json/qwen-code-settings.json
+instance valid schemastore/src/test/qwen-code-settings/valid-settings.json
+
+case ss/rc3-auth-0.0.3/valid file
+schema https://json.schemastore.org/rc3-auth-0.0.3.json schemastore/src/schemas/json/rc3-auth-0.0.3.json
+instance valid schemastore/src/test/rc3-auth-0.0.3/rc3-auth-0.0.3.json
+
+case ss/rc3-collection-0.0.3/valid file
+schema https://json.schemastore.org/rc3-collection-0.0.3.json schemastore/src/schemas/json/rc3-collection-0.0.3.json
+resource https://json.schemastore.org/rc3-auth-0.0.3.json schemastore/src/schemas/json/rc3-auth-0.0.3.json
+instance valid schemastore/src/test/rc3-collection-0.0.3/rc3-collection-0.0.3.json
+
+case ss/rc3-folder-0.0.3/valid file
+schema https://json.schemastore.org/rc3-folder-0.0.3.json schemastore/src/schemas/json/rc3-folder-0.0.3.json
+resource https://json.schemastore.org/rc3-auth-0.0.3.json schemastore/src/schemas/json/rc3-auth-0.0.3.json
+instance valid schemastore/src/test/rc3-folder-0.0.3/rc3-folder-0.0.3.json
+
+case ss/rc3-request-0.0.3/valid file
+schema https://json.schemastore.org/rc3-request-0.0.3.json schemastore/src/schemas/json/rc3-request-0.0.3.json
+resource https://json.schemastore.org/rc3-auth-0.0.3.json schemastore/src/schemas/json/rc3-auth-0.0.3.json
+instance valid schemastore/src/test/rc3-request-0.0.3/rc3-request-0.0.3.json
+
+case ss/rc3-settings-0.0.3/valid file
+schema https://json.schemastore.org/rc3-settings-0.0.3.json schemastore/src/schemas/json/rc3-settings-0.0.3.json
+instance valid schemastore/src/test/rc3-settings-0.0.3/rc3-settings-0.0.3.json
+
+case ss/rehyperc/valid file
+schema https://json.schemastore.org/rehyperc.json schemastore/src/schemas/json/rehyperc.json
+resource https://json.schemastore.org/remarkrc.json schemastore/src/schemas/json/remarkrc.json
+instance valid schemastore/src/test/rehyperc/allowDangerousHtml.json
+instance valid schemastore/src/test/rehyperc/allowParseErrors.json
+instance valid schemastore/src/test/rehyperc/bogusComments.json
+instance valid schemastore/src/test/rehyperc/closeEmptyElements.json
+instance valid schemastore/src/test/rehyperc/closeSelfClosing.json
+instance valid schemastore/src/test/rehyperc/collapseEmptyAttributes.json
+instance valid schemastore/src/test/rehyperc/emitParseErrors.json
+instance valid schemastore/src/test/rehyperc/fragment.json
+instance valid schemastore/src/test/rehyperc/full-settings.json
+instance valid schemastore/src/test/rehyperc/omitOptionalTags.json
+instance valid schemastore/src/test/rehyperc/plugin-list.json
+instance valid schemastore/src/test/rehyperc/plugin-object.json
+instance valid schemastore/src/test/rehyperc/preferUnquoted.json
+instance valid schemastore/src/test/rehyperc/quote.json
+instance valid schemastore/src/test/rehyperc/quoteSmart.json
+instance valid schemastore/src/test/rehyperc/space.json
+instance valid schemastore/src/test/rehyperc/tightAttributes.json
+instance valid schemastore/src/test/rehyperc/tightCommaSeparatedLists.json
+instance valid schemastore/src/test/rehyperc/tightDoctype.json
+instance valid schemastore/src/test/rehyperc/upperDoctype.json
+instance valid schemastore/src/test/rehyperc/verbose.json
+instance valid schemastore/src/test/rehyperc/voids.json
+
+case ss/replit/valid file
+schema https://json.schemastore.org/replit.json schemastore/src/schemas/json/replit.json
+instance valid schemastore/src/test/replit/replit.json
+
+case ss/rust-project/valid file
+schema https://json.schemastore.org/rust-project.json schemastore/src/schemas/json/rust-project.json
+instance valid schemastore/src/test/rust-project/rust-project.json
+
+case ss/sarif-2.0.0-csd.2.beta.2018-10-10/valid file
+schema https://json.schemastore.org/sarif-2.0.0-csd.2.beta.2018-10-10.json schemastore/src/schemas/json/sarif-2.0.0-csd.2.beta.2018-10-10.json
+instance valid schemastore/src/test/sarif-2.0.0-csd.2.beta.2018-10-10/minimal.sarif.json
+
+case ss/sarif-2.0.0-csd.2.beta.2019-01-09/valid file
+schema https://json.schemastore.org/sarif-2.0.0-csd.2.beta.2019-01-09.json schemastore/src/schemas/json/sarif-2.0.0-csd.2.beta.2019-01-09.json
+instance valid schemastore/src/test/sarif-2.0.0-csd.2.beta.2019-01-09/minimal.sarif.json
+
+case ss/sarif-2.1.0/valid file
+schema https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json schemastore/src/schemas/json/sarif-2.1.0.json
+instance valid schemastore/src/test/sarif-2.1.0/BinSkim.AllRules.sarif.json
+instance valid schemastore/src/test/sarif-2.1.0/minimal.sarif.json
+
+case ss/sarif-2.1.0-rtm.2/valid file
+schema https://json.schemastore.org/sarif-2.1.0-rtm.2.json schemastore/src/schemas/json/sarif-2.1.0-rtm.2.json
+instance valid schemastore/src/test/sarif-2.1.0-rtm.2/BinSkim.AllRules.sarif.json
+instance valid schemastore/src/test/sarif-2.1.0-rtm.2/minimal.sarif.json
+
+case ss/sarif-2.1.0-rtm.3/valid file
+schema https://json.schemastore.org/sarif-2.1.0-rtm.3.json schemastore/src/schemas/json/sarif-2.1.0-rtm.3.json
+instance valid schemastore/src/test/sarif-2.1.0-rtm.3/BinSkim.AllRules.sarif.json
+instance valid schemastore/src/test/sarif-2.1.0-rtm.3/minimal.sarif.json
+
+case ss/sarif-2.1.0-rtm.4/valid file
+schema https://json.schemastore.org/sarif-2.1.0-rtm.4.json schemastore/src/schemas/json/sarif-2.1.0-rtm.4.json
+instance valid schemastore/src/test/sarif-2.1.0-rtm.4/BinSkim.AllRules.sarif.json
+instance valid schemastore/src/test/sarif-2.1.0-rtm.4/minimal.sarif.json
+
+case ss/schema-catalog/valid file
+schema https://json.schemastore.org/schema-catalog.json schemastore/src/schemas/json/schema-catalog.json
+instance valid schemastore/src/test/schema-catalog/minimal.json
+instance valid schemastore/src/test/schema-catalog/multiple.json
+
+case ss/schema-org-action/valid file
+schema https://json.schemastore.org/schema-org-action.json schemastore/src/schemas/json/schema-org-action.json
+resource https://json.schemastore.org/jsonld.json schemastore/src/schemas/json/jsonld.json
+resource https://json.schemastore.org/schema-org-thing.json schemastore/src/schemas/json/schema-org-thing.json
+instance valid schemastore/src/test/schema-org-action/example-action.json
+instance valid schemastore/src/test/schema-org-action/example1.json
+instance valid schemastore/src/test/schema-org-action/example2.json
+
+case ss/schema-org-thing/valid file
+schema https://json.schemastore.org/schema-org-thing.json schemastore/src/schemas/json/schema-org-thing.json
+resource https://json.schemastore.org/jsonld.json schemastore/src/schemas/json/jsonld.json
+instance valid schemastore/src/test/schema-org-thing/example-thing.json
+instance valid schemastore/src/test/schema-org-thing/thing1.json
+instance valid schemastore/src/test/schema-org-thing/thing2.json
+
+case ss/semantic-release/valid file
+schema https://json.schemastore.org/semantic-release.json schemastore/src/schemas/json/semantic-release.json
+instance valid schemastore/src/test/semantic-release/example1.json
+
+case ss/serve/valid file
+schema https://www.schemastore.org/serve.json schemastore/src/schemas/json/serve.json
+instance valid schemastore/src/test/serve/serve.json
+
+case ss/serve/invalid file
+schema https://www.schemastore.org/serve.json schemastore/src/schemas/json/serve.json
+instance invalid schemastore/src/negative_test/serve/invalid-types.json
+
+case ss/settings.job/valid file
+schema https://json.schemastore.org/settings.job.json schemastore/src/schemas/json/settings.job.json
+instance valid schemastore/src/test/settings.job/siteextension.json
+instance valid schemastore/src/test/settings.job/webjob.json
+
+case ss/sigmacv/valid file
+schema https://www.schemastore.org/sigmacv.json schemastore/src/schemas/json/sigmacv.json
+instance valid schemastore/src/test/sigmacv/cv.sigmacv.json
+
+case ss/size-limit/valid file
+schema https://json.schemastore.org/size-limit.json schemastore/src/schemas/json/size-limit.json
+instance valid schemastore/src/test/size-limit/.size-limit.json
+instance valid schemastore/src/test/size-limit/.size-limit2.json
+
+case ss/sourcehut-build-0.65.0/valid file
+schema https://json.schemastore.org/sourcehut-build-0.65.0.json schemastore/src/schemas/json/sourcehut-build-0.65.0.json
+instance valid schemastore/src/test/sourcehut-build-0.65.0/.build.json
+
+case ss/sourcemap-v3/valid file
+schema https://json.schemastore.org/sourcemap-v3.json schemastore/src/schemas/json/sourcemap-v3.json
+instance valid schemastore/src/test/sourcemap-v3/node-coffee.json
+instance valid schemastore/src/test/sourcemap-v3/node-less.json
+instance valid schemastore/src/test/sourcemap-v3/with-section.json
+instance valid schemastore/src/test/sourcemap-v3/without-section.json
+
+case ss/specif-1.1/valid file
+schema https://specif.de/v1.1/schema# schemastore/src/schemas/json/specif-1.1.json
+instance valid schemastore/src/test/specif-1.1/03_Requirement-with-Properties.specif.json
+instance valid schemastore/src/test/specif-1.1/09_Very-Simple-Model-FMC-with-Requirements.specif.json
+
+case ss/specmatic/valid file
+schema https://json.schemastore.org/specmatic.json schemastore/src/schemas/json/specmatic.json
+instance valid schemastore/src/test/specmatic/specmatic-uber-v3.json
+instance valid schemastore/src/test/specmatic/specmatic-v2-mtls.json
+instance valid schemastore/src/test/specmatic/specmatic-v2-web-source.json
+instance valid schemastore/src/test/specmatic/specmatic-v2.json
+instance valid schemastore/src/test/specmatic/specmatic-v3-asyncapi-run-options.json
+instance valid schemastore/src/test/specmatic/specmatic-v3-dereffed.json
+instance valid schemastore/src/test/specmatic/specmatic-v3-mtls.json
+instance valid schemastore/src/test/specmatic/specmatic-v3-reffed.json
+instance valid schemastore/src/test/specmatic/specmatic-v3-web-source.json
+instance valid schemastore/src/test/specmatic/v3-run-options-openapi-spec-swagger-url.json
+
+case ss/specmatic/invalid file
+schema https://json.schemastore.org/specmatic.json schemastore/src/schemas/json/specmatic.json
+instance invalid schemastore/src/negative_test/specmatic/auth-bearer-env-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/auth-bearer-file-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/consumes-basepath-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/consumes-baseurl-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/consumes-host-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/consumes-object-additional-properties.json
+instance invalid schemastore/src/negative_test/specmatic/consumes-port-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/consumes-specs-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/consumes-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/contract-additional-properties.json
+instance invalid schemastore/src/negative_test/specmatic/contracts-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/environment-baseurl-value-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/environment-baseurls-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/environments-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/filesystem-additional-properties.json
+instance invalid schemastore/src/negative_test/specmatic/filesystem-directory-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/git-additional-properties.json
+instance invalid schemastore/src/negative_test/specmatic/git-branch-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/git-url-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/invalid-version.json
+instance invalid schemastore/src/negative_test/specmatic/missing-contracts.json
+instance invalid schemastore/src/negative_test/specmatic/missing-version.json
+instance invalid schemastore/src/negative_test/specmatic/provides-host-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/provides-object-additional-properties.json
+instance invalid schemastore/src/negative_test/specmatic/provides-port-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/provides-resiliency-invalid-enum.json
+instance invalid schemastore/src/negative_test/specmatic/provides-specs-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/provides-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/v2-web-url-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/v3-asyncapi-root-server-reference.json
+instance invalid schemastore/src/negative_test/specmatic/v3-asyncapi-server-missing-type.json
+instance invalid schemastore/src/negative_test/specmatic/v3-asyncapi-unsupported-in-memory-protocol.json
+instance invalid schemastore/src/negative_test/specmatic/v3-asyncapi-unwrapped-server-reference.json
+instance invalid schemastore/src/negative_test/specmatic/v3-components-additional-properties.json
+instance invalid schemastore/src/negative_test/specmatic/v3-dependency-service-ref-and-definitions-together.json
+instance invalid schemastore/src/negative_test/specmatic/v3-examples-additional-properties.json
+instance invalid schemastore/src/negative_test/specmatic/v3-examples-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/v3-global-settings-additional-properties.json
+instance invalid schemastore/src/negative_test/specmatic/v3-global-settings-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/v3-per-spec-actuator-url-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/v3-per-spec-swagger-ui-base-url-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/v3-proxy-missing-target.json
+instance invalid schemastore/src/negative_test/specmatic/v3-root-additional-properties-contracts.json
+instance invalid schemastore/src/negative_test/specmatic/v3-run-options-additional-properties.json
+instance invalid schemastore/src/negative_test/specmatic/v3-run-options-openapi-missing-type.json
+instance invalid schemastore/src/negative_test/specmatic/v3-run-options-openapi-security-scheme-unsupported-type.json
+instance invalid schemastore/src/negative_test/specmatic/v3-run-options-openapi-spec-swagger-url-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/v3-run-options-wrong-datatype.json
+instance invalid schemastore/src/negative_test/specmatic/v3-source-mixed-git-and-filesystem.json
+instance invalid schemastore/src/negative_test/specmatic/v3-source-web-missing-url.json
+instance invalid schemastore/src/negative_test/specmatic/v3-system-under-test-service-missing-ref-or-definitions.json
+instance invalid schemastore/src/negative_test/specmatic/version-wrong-type.json
+instance invalid schemastore/src/negative_test/specmatic/wrong-stub-strict-mode-type.json
+instance invalid schemastore/src/negative_test/specmatic/wrong-test-strict-mode-type.json
+
+case ss/stackblitzrc/valid file
+schema https://json.schemastore.org/stackblitzrc.json schemastore/src/schemas/json/stackblitzrc.json
+instance valid schemastore/src/test/stackblitzrc/example.json
+
+case ss/stale/valid file
+schema https://json.schemastore.org/stale.json schemastore/src/schemas/json/stale.json
+instance valid schemastore/src/test/stale/go-ethereum.json
+instance valid schemastore/src/test/stale/jellyfin.json
+instance valid schemastore/src/test/stale/openai-gym.json
+instance valid schemastore/src/test/stale/react.json
+instance valid schemastore/src/test/stale/stale.json
+instance valid schemastore/src/test/stale/tensorflow.json
+
+case ss/stylelintrc/valid file
+schema https://json.schemastore.org/stylelintrc.json schemastore/src/schemas/json/stylelintrc.json
+instance valid schemastore/src/test/stylelintrc/empty-line-before-options.json
+instance valid schemastore/src/test/stylelintrc/objectRule.json
+instance valid schemastore/src/test/stylelintrc/stylelintrc-test-processors.json
+instance valid schemastore/src/test/stylelintrc/stylelintrc-test.json
+
+case ss/stylelintrc/invalid file
+schema https://json.schemastore.org/stylelintrc.json schemastore/src/schemas/json/stylelintrc.json
+instance invalid schemastore/src/negative_test/stylelintrc/objectRule.json
+
+case ss/swa-cli.config/valid file
+schema https://json.schemastore.org/swa-cli.config.json schemastore/src/schemas/json/swa-cli.config.json
+instance valid schemastore/src/test/swa-cli.config/swa-cli.config.json
+
+case ss/task/valid file
+schema https://json.schemastore.org/task.json schemastore/src/schemas/json/task.json
+instance valid schemastore/src/test/task/example.json
+
+case ss/template/valid file
+schema https://json.schemastore.org/template.json schemastore/src/schemas/json/template.json
+instance valid schemastore/src/test/template/generatorstest.json
+instance valid schemastore/src/test/template/multiple-short-names.json
+instance valid schemastore/src/test/template/mvcbasic.json
+instance valid schemastore/src/test/template/starterweb.json
+
+case ss/templatesources/valid file
+schema https://json.schemastore.org/templatesources.json schemastore/src/schemas/json/templatesources.json
+instance valid schemastore/src/test/templatesources/SideWaffle_templatesources.json
+
+case ss/tfpowershell-datasource/valid file
+schema https://json.schemastore.org/tfpowershell-datasource.json schemastore/src/schemas/json/tfpowershell-datasource.json
+instance valid schemastore/src/test/tfpowershell-datasource/every-field.json
+instance valid schemastore/src/test/tfpowershell-datasource/tfpowershell-datasource.json
+
+case ss/tfpowershell-datasource/invalid file
+schema https://json.schemastore.org/tfpowershell-datasource.json schemastore/src/schemas/json/tfpowershell-datasource.json
+instance invalid schemastore/src/negative_test/tfpowershell-datasource/collection-without-element-type.json
+instance invalid schemastore/src/negative_test/tfpowershell-datasource/empty-attributes.json
+instance invalid schemastore/src/negative_test/tfpowershell-datasource/env-not-allowed.json
+instance invalid schemastore/src/negative_test/tfpowershell-datasource/invalid-attribute-name.json
+instance invalid schemastore/src/negative_test/tfpowershell-datasource/missing-attributes.json
+instance invalid schemastore/src/negative_test/tfpowershell-datasource/missing-version.json
+instance invalid schemastore/src/negative_test/tfpowershell-datasource/requires-replace-not-allowed.json
+instance invalid schemastore/src/negative_test/tfpowershell-datasource/two-behaviors.json
+instance invalid schemastore/src/negative_test/tfpowershell-datasource/unknown-top-level-key.json
+instance invalid schemastore/src/negative_test/tfpowershell-datasource/unknown-type.json
+instance invalid schemastore/src/negative_test/tfpowershell-datasource/validators-on-computed.json
+instance invalid schemastore/src/negative_test/tfpowershell-datasource/version-must-be-1.json
+
+case ss/tfpowershell-provider/valid file
+schema https://json.schemastore.org/tfpowershell-provider.json schemastore/src/schemas/json/tfpowershell-provider.json
+instance valid schemastore/src/test/tfpowershell-provider/every-field.json
+instance valid schemastore/src/test/tfpowershell-provider/tfpowershell-provider.json
+
+case ss/tfpowershell-provider/invalid file
+schema https://json.schemastore.org/tfpowershell-provider.json schemastore/src/schemas/json/tfpowershell-provider.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/collection-without-element-type.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/computed-attribute.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/default-on-required-attribute.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/empty-attributes.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/env-on-int-attribute.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/env-on-required-attribute.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/invalid-attribute-name.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/missing-attributes.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/missing-version.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/requires-replace-not-allowed.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/timeout-seconds-not-allowed.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/two-behaviors.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/unknown-top-level-key.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/unknown-type.json
+instance invalid schemastore/src/negative_test/tfpowershell-provider/version-must-be-1.json
+
+case ss/tfpowershell-resource/valid file
+schema https://json.schemastore.org/tfpowershell-resource.json schemastore/src/schemas/json/tfpowershell-resource.json
+instance valid schemastore/src/test/tfpowershell-resource/every-field.json
+instance valid schemastore/src/test/tfpowershell-resource/tfpowershell-resource.json
+
+case ss/tfpowershell-resource/invalid file
+schema https://json.schemastore.org/tfpowershell-resource.json schemastore/src/schemas/json/tfpowershell-resource.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/collection-without-element-type.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/default-on-required-attribute.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/default-type-mismatch.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/element-type-on-primitive.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/empty-attributes.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/invalid-attribute-name.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/missing-attributes.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/missing-version.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/negative-timeout-seconds.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/no-behavior.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/one-of-empty.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/one-of-wrong-value-type.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/requires-replace-on-computed.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/reserved-id-attribute.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/two-behaviors.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/unknown-attribute-key.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/unknown-element-type.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/unknown-top-level-key.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/unknown-type.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/unknown-validator-key.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/validators-on-bool.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/validators-on-computed.json
+instance invalid schemastore/src/negative_test/tfpowershell-resource/version-must-be-1.json
+
+case ss/thunderbird-extension/valid file
+schema https://json.schemastore.org/thunderbird-extension.json schemastore/src/schemas/json/thunderbird-extension.json
+instance valid schemastore/src/test/thunderbird-extension/sample-mv2.json
+instance valid schemastore/src/test/thunderbird-extension/sample-mv3.json
+
+case ss/tldr/valid file
+schema https://json.schemastore.org/tldr.json schemastore/src/schemas/json/tldr.json
+instance valid schemastore/src/test/tldr/tldr.json
+
+case ss/tmlanguage/valid file
+schema https://json.schemastore.org/tmlanguage.json schemastore/src/schemas/json/tmlanguage.json
+instance valid schemastore/src/test/tmlanguage/tmlanguage.json
+
+case ss/treefmt/valid file
+schema https://www.schemastore.org/treefmt.json schemastore/src/schemas/json/treefmt.json
+instance valid schemastore/src/test/treefmt/treefmt.json
+
+case ss/treefmt/invalid file
+schema https://www.schemastore.org/treefmt.json schemastore/src/schemas/json/treefmt.json
+instance invalid schemastore/src/negative_test/treefmt/unsupported_formatter_name.json
+
+case ss/tslint/valid file
+schema https://json.schemastore.org/tslint.json schemastore/src/schemas/json/tslint.json
+instance valid schemastore/src/test/tslint/tslint-test.json
+instance valid schemastore/src/test/tslint/tslint-test10.json
+instance valid schemastore/src/test/tslint/tslint-test11.json
+instance valid schemastore/src/test/tslint/tslint-test12.json
+instance valid schemastore/src/test/tslint/tslint-test13.json
+instance valid schemastore/src/test/tslint/tslint-test14.json
+instance valid schemastore/src/test/tslint/tslint-test15.json
+instance valid schemastore/src/test/tslint/tslint-test16.json
+instance valid schemastore/src/test/tslint/tslint-test17.json
+instance valid schemastore/src/test/tslint/tslint-test18.json
+instance valid schemastore/src/test/tslint/tslint-test19.json
+instance valid schemastore/src/test/tslint/tslint-test2.json
+instance valid schemastore/src/test/tslint/tslint-test20.json
+instance valid schemastore/src/test/tslint/tslint-test21.json
+instance valid schemastore/src/test/tslint/tslint-test22.json
+instance valid schemastore/src/test/tslint/tslint-test23.json
+instance valid schemastore/src/test/tslint/tslint-test24.json
+instance valid schemastore/src/test/tslint/tslint-test25.json
+instance valid schemastore/src/test/tslint/tslint-test26.json
+instance valid schemastore/src/test/tslint/tslint-test3.json
+instance valid schemastore/src/test/tslint/tslint-test4.json
+instance valid schemastore/src/test/tslint/tslint-test5.json
+instance valid schemastore/src/test/tslint/tslint-test6.json
+instance valid schemastore/src/test/tslint/tslint-test7.json
+instance valid schemastore/src/test/tslint/tslint-test8.json
+instance valid schemastore/src/test/tslint/tslint-test9.json
+
+case ss/uplugin/valid file
+schema https://json.schemastore.org/uplugin.json schemastore/src/schemas/json/uplugin.json
+instance valid schemastore/src/test/uplugin/code-plugin.json
+instance valid schemastore/src/test/uplugin/plugin-with-content.json
+
+case ss/urai-ecma/valid file
+schema https://www.schemastore.org/urai-ecma.json schemastore/src/schemas/json/urai-ecma.json
+instance valid schemastore/src/test/urai-ecma/urai.config.json
+
+case ss/urai-ecma/invalid file
+schema https://www.schemastore.org/urai-ecma.json schemastore/src/schemas/json/urai-ecma.json
+instance invalid schemastore/src/negative_test/urai-ecma/invalid-output-ext.json
+instance invalid schemastore/src/negative_test/urai-ecma/missing-required.json
+
+case ss/utam-page-object/valid file
+schema https://json.schemastore.org/utam-page-object.json schemastore/src/schemas/json/utam-page-object.json
+instance valid schemastore/src/test/utam-page-object/valid-page-object.utam.json
+
+case ss/utam-page-object/invalid file
+schema https://json.schemastore.org/utam-page-object.json schemastore/src/schemas/json/utam-page-object.json
+instance invalid schemastore/src/negative_test/utam-page-object/invalid-element-type.utam.json
+instance invalid schemastore/src/negative_test/utam-page-object/invalid-interface-with-elements.utam.json
+instance invalid schemastore/src/negative_test/utam-page-object/missing-root-selector.utam.json
+
+case ss/uxp-manifest-5/valid file
+schema https://json.schemastore.org/uxp-manifest-5.json schemastore/src/schemas/json/uxp-manifest-5.json
+instance valid schemastore/src/test/uxp-manifest-5/maximal.json
+instance valid schemastore/src/test/uxp-manifest-5/minimal.json
+
+case ss/vector/valid file
+schema https://json.schemastore.org/vector.json schemastore/src/schemas/json/vector.json
+instance valid schemastore/src/test/vector/vector.json
+
+case ss/vespertide/valid file
+schema https://www.schemastore.org/vespertide.json schemastore/src/schemas/json/vespertide.json
+instance valid schemastore/src/test/vespertide/vespertide.json
+
+case ss/vespertide-migration/valid file
+schema https://www.schemastore.org/vespertide-migration.json schemastore/src/schemas/json/vespertide-migration.json
+instance valid schemastore/src/test/vespertide-migration/vespertide-migration.json
+
+case ss/vespertide-model/valid file
+schema https://www.schemastore.org/vespertide-model.json schemastore/src/schemas/json/vespertide-model.json
+instance valid schemastore/src/test/vespertide-model/vespertide-model.json
+
+case ss/vs-2017.3.host/valid file
+schema https://json.schemastore.org/vs-2017.3.host.json schemastore/src/schemas/json/vs-2017.3.host.json
+resource https://json.schemastore.org/ide.host.json schemastore/src/schemas/json/ide.host.json
+instance valid schemastore/src/test/vs-2017.3.host/example.json
+
+case ss/vsconfig/valid file
+schema https://json.schemastore.org/vsconfig.json schemastore/src/schemas/json/vsconfig.json
+instance valid schemastore/src/test/vsconfig/default.json
+
+case ss/vsext/valid file
+schema https://json.schemastore.org/vsext.json schemastore/src/schemas/json/vsext.json
+instance valid schemastore/src/test/vsext/default.json
+
+case ss/vsix-manifestinjection/valid file
+schema https://json.schemastore.org/vsix-manifestinjection.json schemastore/src/schemas/json/vsix-manifestinjection.json
+instance valid schemastore/src/test/vsix-manifestinjection/protocol-handler.json
+
+case ss/vsix-publish/valid file
+schema https://json.schemastore.org/vsix-publish.json schemastore/src/schemas/json/vsix-publish.json
+instance valid schemastore/src/test/vsix-publish/example.json
+
+case ss/webjob-publish-settings/valid file
+schema https://json.schemastore.org/webjob-publish-settings.json schemastore/src/schemas/json/webjob-publish-settings.json
+instance valid schemastore/src/test/webjob-publish-settings/continuous.json
+instance valid schemastore/src/test/webjob-publish-settings/on-demand.json
+instance valid schemastore/src/test/webjob-publish-settings/scheduled.json
+
+case ss/webjob-publish-settings/invalid file
+schema https://json.schemastore.org/webjob-publish-settings.json schemastore/src/schemas/json/webjob-publish-settings.json
+instance invalid schemastore/src/negative_test/webjob-publish-settings/scheduled-missing-fields.json
+
+case ss/webjobs-list/valid file
+schema https://json.schemastore.org/webjobs-list.json schemastore/src/schemas/json/webjobs-list.json
+instance valid schemastore/src/test/webjobs-list/empty-array.json
+instance valid schemastore/src/test/webjobs-list/non-empty-array.json
+
+case ss/winget-pkgs-locale-1.0.0/valid file
+schema https://aka.ms/winget-manifest.locale.1.0.0.schema.json schemastore/src/schemas/json/winget-pkgs-locale-1.0.0.json
+instance valid schemastore/src/test/winget-pkgs-locale-1.0.0/Microsoft.WindowsTerminal.locale.fr-FR.json
+
+case ss/yamllint/valid file
+schema https://json.schemastore.org/yamllint.json schemastore/src/schemas/json/yamllint.json
+instance valid schemastore/src/test/yamllint/apisix-dashboard.json
+instance valid schemastore/src/test/yamllint/buildx.json
+instance valid schemastore/src/test/yamllint/coreruleset.json
+instance valid schemastore/src/test/yamllint/jacket.json
+instance valid schemastore/src/test/yamllint/tektoncd-catalog.json
+instance valid schemastore/src/test/yamllint/weblate.json

@@ -1,0 +1,13 @@
+# Build offline from the local registry tools/fetch_bench_deps.sh fills
+# (vendor/bench/: the index entries cargo's resolver reads and the .crate
+# files the build compiles, each checked against bench/Cargo.lock).
+# smalti-json and es-regex are the checkouts beside this repository
+# (Cargo.toml, `[patch]`), so they are not in the registry.
+[source.crates-io]
+replace-with = "bench-registry"
+
+[source.bench-registry]
+local-registry = "../vendor/bench"
+
+[net]
+offline = true

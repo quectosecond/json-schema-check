@@ -1,0 +1,13 @@
+{
+  "$id": "https://example.invalid/s/order.json",
+  "type": "object",
+  "properties": {
+    "id": {"$ref": "sub/common.json#/$defs/id"},
+    "tags": {"type": "array", "items": {"type": "string", "maxLength": 16}, "uniqueItems": true},
+    "note": {"const": "a\"b\\c\n\"# \u0007 é"},
+    "price": {"type": "number", "exclusiveMinimum": 0, "maximum": 1e400, "multipleOf": 0.01}
+  },
+  "required": ["id"],
+  "patternProperties": {"^x-": {"format": "email"}},
+  "unevaluatedProperties": false
+}

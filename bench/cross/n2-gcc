@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+# The linker of the N2's binaries built on another machine (bench/build.sh,
+# N2BUILD=cross): it runs the ld command the N2's `cc` runs for the
+# arguments rustc passes (Ubuntu 24.04's gcc 13 driver, recorded with
+# `cc -###` on the N2), with a cross ld (GNU binutils for
+# aarch64-linux-gnu), on the copy of the N2's crt files and libraries in
+# XC_SYSROOT, by the N2's ld's own default linker script (XC_LDSCRIPT) and
+# with the dynamic tags the N2's ld uses (--enable-new-dtags), so that the
+# link is the N2's byte for byte (METRICS.md, "Building the N2's binaries on
+# Zen 3"): binutils 2.45's default script places the notes elsewhere, and
+# its builds without new dtags write DT_BIND_NOW for DT_FLAGS. cross/setup.sh
+# copies both from the N2. With -###, prints the command instead.
+# Its name ends in -gcc because rustc reads a linker's name: one ending in
+# -gcc is a C compiler's driver, linking with the system's ld, as `cc` does
+# on the N2, while for a name it cannot read rustc 1.98.1 built for x86-64
+# links aarch64 with its own rust-lld (`-fuse-ld=lld`), the N2's rustc not.
+set -euo pipefail
+S=${XC_SYSROOT:?XC_SYSROOT: the copy of the N2 libraries (cross/setup.sh)}
+T=${XC_LDSCRIPT:?XC_LDSCRIPT: the N2 linker script (cross/setup.sh)}
+LD=${XC_LD:-aarch64-linux-gnu-ld}
+G=$S/usr/lib/gcc/aarch64-linux-gnu/13
+out= dry=0
+Ls=() rest=()
+while [ $# -gt 0 ]; do
+  a=$1; shift
+  case $a in
+    -o) out=$1; shift ;;
+    -L) Ls+=("-L$1"); shift ;;
+    -L*) Ls+=("$a") ;;
+    -Wl,*) IFS=, read -ra w <<< "${a#-Wl,}"; rest+=("${w[@]}") ;;
+    -pie|-nodefaultlibs) ;;   # the driver's -pie (its default) and no default libraries
+    -l*) rest+=("$a") ;;
+    '-###') dry=1 ;;
+    -*) echo "n2-gcc: an option the N2's driver line does not cover: $a" >&2; exit 2 ;;
+    *) rest+=("$a") ;;
+  esac
+done
+[ -n "$out" ] || { echo "n2-gcc: no -o" >&2; exit 2; }
+cmd=("$LD" "--sysroot=$S" -T "$T" --enable-new-dtags
+  --build-id --eh-frame-hdr --hash-style=gnu --as-needed
+  -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux
+  --fix-cortex-a53-843419 -pie -z now -z relro -o "$out"
+  "$G/../../../aarch64-linux-gnu/Scrt1.o" "$G/../../../aarch64-linux-gnu/crti.o" "$G/crtbeginS.o"
+  "${Ls[@]}"
+  "-L$G" "-L$G/../../../aarch64-linux-gnu" "-L$G/../../../../lib" "-L$S/lib/aarch64-linux-gnu"
+  "-L$S/lib/../lib" "-L$S/usr/lib/aarch64-linux-gnu" "-L$S/usr/lib/../lib" "-L$G/../../.."
+  "${rest[@]}"
+  "$G/crtendS.o" "$G/../../../aarch64-linux-gnu/crtn.o")
+if [ $dry = 1 ]; then printf '%q ' "${cmd[@]}" >&2; echo >&2; exit 0; fi
+exec "${cmd[@]}"

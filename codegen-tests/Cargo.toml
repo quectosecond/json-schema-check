@@ -1,0 +1,27 @@
+# The modules `json_schema_check::codegen` writes, compiled and run (stage
+# 10, CODEGEN.md): a package of its own, as a user's would be, whose build
+# script runs the generator over `cases.rs`'s schemas and whose tests check
+# that the modules give the runtime's results. Not a workspace member (its
+# own [workspace] table), so that the validator's `cargo build` and `cargo
+# test` never see it; it runs as one of the merge's checks (AGENTS.md,
+# "Building and testing"). No dependency but json-schema-check itself.
+[workspace]
+
+[package]
+name = "jsc-codegen-tests"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+json-schema-check = { path = ".." }
+
+[build-dependencies]
+json-schema-check = { path = ".." }
+
+# No unit tests or doctests in the library: without this, `cargo test`
+# compiles every generated module twice, as the library and again as its
+# test harness (step 10.5; twice the memory of the long run's builds).
+[lib]
+test = false
+doctest = false

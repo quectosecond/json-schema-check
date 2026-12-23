@@ -1,0 +1,25 @@
+/target/
+# The generated modules' test package (codegen-tests/): its build.
+/codegen-tests/target
+# Downloaded data (the test suite, the metaschemas, the benchmark data) and
+# the vendored crates (the harness's local registry): other people's
+# content, never committed.
+/data/
+/vendor/
+# The maintainer's machine rules and tool state: local only.
+/CLAUDE.local.md
+/.claude/
+# The benchmark harness's build and raw timings: local, rebuilt and
+# re-measured by bench/run.sh.
+/bench/target/
+/bench/user/target/
+/bench/out/
+# The fuzz crate (fuzz/README.md): its builds, the working corpus (grown from
+# other people's schemas) and what the runs write. Its lock file pins the
+# vendored tree and is committed.
+/fuzz/target*/
+/fuzz/corpus/
+/fuzz/artifacts/
+/fuzz/logs/
+/fuzz/runs.log
+/fuzz/STOP

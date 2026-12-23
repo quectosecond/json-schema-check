@@ -1,0 +1,1020 @@
+# Written by bench/select_sets.py; do not edit. Paths are relative to data/bench/
+# (tools/fetch_bench_data.sh): jsonschema at 0b657fa991c9333908e8c51e8a582d602aac5391,
+# SchemaStore at 5decc3eb24dc77847a428816a9dcefb44bc9cc73.
+# Seed: 'json-schema-check benchmark sets, 2026-11-04'.
+# Every SchemaStore schema that declares draft 2020-12, 2019-09 or 7 (2020-12
+# unless marked), with its set or the rule that left it out, and jsonschema's
+# benchmark data left out of the tuning set.
+
+tuning   abc-clinical-demand-forecast-5.0.0  [draft 7]
+tuning   abc-clinical-demand-forecast-5.1.0  [draft 7]
+tuning   abc-clinical-demand-forecast-5.2.0  [draft 7]
+tuning   abc-clinical-demand-forecast-6.0.0  [draft 7]
+tuning   abc-inventory-module-data-3.0.0  [draft 7]
+tuning   abc-inventory-module-data-4.0.0  [draft 7]
+tuning   abc-inventory-module-data-5.3.0  [draft 7]
+tuning   abc-inventory-module-data-5.4.0  [draft 7]
+tuning   abc-supply-plan-1.0.0  [draft 7]
+tuning   abc-supply-plan-10.1.0  [draft 7]
+tuning   abc-supply-plan-11.0.0  [draft 7]
+tuning   abc-supply-plan-11.2.0  [draft 7]
+tuning   abc-supply-plan-11.3.0  [draft 7]
+tuning   abc-supply-plan-12.0.0  [draft 7]
+tuning   abc-supply-plan-13.0.0  [draft 7]
+tuning   abc-supply-plan-14.0.0  [draft 7]
+tuning   abc-supply-plan-3.0.0  [draft 7]
+tuning   abc-supply-plan-6.0.0  [draft 7]
+tuning   abc-supply-plan-9.0.0  [draft 7]
+tuning   agripparc-1.3  [draft 7]
+tuning   agripparc-1.4  [draft 7]
+tuning   aih-org-policy  [draft 7]
+tuning   aiproj-1.1  [draft 7]
+tuning   aiproj-1.4  [draft 7]
+tuning   aiproj-1.5  [draft 7]
+tuning   aiproj-1.6  [draft 7]
+tuning   aiproj-1.7  [draft 7]
+tuning   aiproj-1.8  [draft 7]
+tuning   all-contributors  [draft 7]
+tuning   anywork-ac-1.1  [draft 7]
+tuning   appsettings  [draft 7]
+tuning   appveyor  [draft 7]
+tuning   assetlinks  [draft 7]
+tuning   ava  [draft 7]
+tuning   avro-avsc  [draft 7]
+tuning   aws-cdk-appconfig-featureflags-1.0.0  [draft 7]
+tuning   azure-deviceupdate-import-manifest-4.0  [draft 7]
+tuning   azure-deviceupdate-update-manifest-4  [draft 7]
+tuning   azure-deviceupdate-update-manifest-5  [draft 7]
+tuning   azure-iot-edge-deployment-1.0  [draft 7]
+tuning   azure-iot-edge-deployment-2.0  [draft 7]
+tuning   azure-iot-edge-deployment-template-4.0  [draft 7]
+tuning   azure-iot-edgeagent-deployment-1.0  [draft 7]
+tuning   azure-iot-edgeagent-deployment-1.1  [draft 7]
+tuning   azure-iot-edgehub-deployment-1.1  [draft 7]
+tuning   azure-iot-edgehub-deployment-1.2  [draft 7]
+tuning   bamboo-spec  [draft 7]
+tuning   bowerrc  [draft 7]
+tuning   boyka-config  [draft 7]
+tuning   bun-lock  [draft 7]
+tuning   bundleconfig  [draft 7]
+tuning   cargo-make  [draft 7]
+tuning   catalog-info  [draft 7]
+tuning   cdk  [draft 7]
+tuning   chezmoi  [draft 7]
+tuning   clasp  [draft 7]
+tuning   claude-code-keybindings  [draft 7]
+tuning   claude-code-launch  [draft 7]
+tuning   claude-code-marketplace  [draft 7]
+tuning   clib  [draft 7]
+tuning   cloud-sdk-pipeline-config-schema  [draft 7]
+tuning   cloudbuild  [draft 7]
+tuning   cloudify  [draft 7]
+tuning   codecov  [draft 7]
+tuning   commitlintrc  [draft 7]
+tuning   compile-commands  [draft 7]
+tuning   content-security-policy-report-2  [draft 7]
+tuning   crowdin  [draft 7]
+tuning   crucible-code-schema  [draft 7]
+tuning   csscomb  [draft 7]
+tuning   dart-build  [draft 7]
+tuning   datalogic-scan2deploy-android  [draft 7]
+tuning   datalogic-scan2deploy-ce  [draft 7]
+tuning   dependabot-2.0  [draft 7]
+tuning   devinit.schema-2.0  [draft 7]
+tuning   devinit.schema-4.0  [draft 7]
+tuning   devinit.schema-6.0  [draft 7]
+tuning   devup  [draft 7]
+tuning   docfx  [draft 7]
+tuning   docker-bake  [draft 7]
+tuning   docker-extension-metadata  [draft 7]
+tuning   docs-mcp-manifest  [draft 7]
+tuning   dotnet-releases-index  [draft 7]
+tuning   dotnet-tools  [draft 7]
+tuning   dotnetcli.host  [draft 7]
+tuning   dtool-dataset-metadata-1.0  [draft 7]
+tuning   elgato-stream-deck-plugin  [draft 7]
+tuning   epr-manifest  [draft 7]
+tuning   es6importsorterrc  [draft 7]
+tuning   eslintrc  [draft 7]
+tuning   esmrc  [draft 7]
+tuning   ethereum-erc721  [draft 7]
+tuning   evidence-bundle
+tuning   expo-40.0.0  [draft 7]
+tuning   expo-42.0.0  [draft 7]
+tuning   factorial-drupal-breakpoints-css-0.2.0  [draft 7]
+tuning   feed-1  [draft 7]
+tuning   first-timers  [draft 7]
+tuning   fly  [draft 7]
+tuning   foundryvtt-module-manifest  [draft 7]
+tuning   github-action  [draft 7]
+tuning   github-funding  [draft 7]
+tuning   github-workflow-template-properties  [draft 7]
+tuning   glamour-style  [draft 7]
+tuning   global  [draft 7]
+tuning   gollama  [draft 7]
+tuning   gpc  [draft 7]
+tuning   grunt-copy-task  [draft 7]
+tuning   grunt-cssmin-task  [draft 7]
+tuning   grunt-task  [draft 7]
+tuning   grunt-watch-task  [draft 7]
+tuning   haijun-release-please  [draft 7]
+tuning   haijun-tracks-discovery  [draft 7]
+tuning   haijun-turborepo  [draft 7]
+tuning   haijun-voice  [draft 7]
+tuning   hemtt-0.6.2  [draft 7]
+tuning   host  [draft 7]
+tuning   importmap  [draft 7]
+tuning   jest  [draft 7]
+tuning   jsconfig  [draft 7]
+tuning   jscsrc  [draft 7]
+tuning   jsinspectrc  [draft 7]
+tuning   json-patch  [draft 7]
+tuning   jsone  [draft 2019-09]
+tuning   jsontron-0.1
+tuning   k2f-manifest
+tuning   k2f-nodes
+tuning   kustomization  [draft 7]
+tuning   label-commenter-config  [draft 7]
+tuning   lego  [draft 7]
+tuning   lgtm  [draft 7]
+tuning   license-report-config
+tuning   linutil-tab-data  [draft 7]
+tuning   linutil-tabs  [draft 7]
+tuning   liquibase  [draft 7]
+tuning   liquibase-3.2  [draft 7]
+tuning   loobin-1.0  [draft 7]
+tuning   madge  [draft 7]
+tuning   markdown-link-check  [draft 7]
+tuning   mboats-config-0.1  [draft 7]
+tuning   micro  [draft 7]
+tuning   mimetypes  [draft 7]
+tuning   minecraft-biome  [draft 7]
+tuning   minecraft-configured-carver  [draft 7]
+tuning   minecraft-damage-type  [draft 7]
+tuning   minecraft-dimension  [draft 7]
+tuning   minecraft-item-modifier  [draft 7]
+tuning   minecraft-pack-mcmeta  [draft 7]
+tuning   minecraft-recipe  [draft 7]
+tuning   minecraft-template-pool  [draft 7]
+tuning   minecraft-texture-mcmeta  [draft 7]
+tuning   mprocs-0.6.4  [draft 7]
+tuning   mycode  [draft 7]
+tuning   nest-cli  [draft 7]
+tuning   netlify  [draft 7]
+tuning   ninjs-1.2  [draft 7]
+tuning   ninjs-1.3  [draft 7]
+tuning   nodemon  [draft 7]
+tuning   npm-badges  [draft 7]
+tuning   nuget-project  [draft 7]
+tuning   ocelot  [draft 7]
+tuning   odgs-data-rules  [draft 7]
+tuning   odgs-ontology-graph  [draft 7]
+tuning   odgs-standard-metrics  [draft 7]
+tuning   okf-0.1  [draft 7]
+tuning   okf-0.2  [draft 7]
+tuning   openweather.current  [draft 2019-09]
+tuning   openweather.roadrisk  [draft 2019-09]
+tuning   partial-pixi  [draft 7]
+tuning   plagiarize-me  [draft 7]
+tuning   pocketmine-plugin  [draft 7]
+tuning   popxf-1.0  [draft 7]
+tuning   popxf-corr-1.0  [draft 7]
+tuning   postcssrc  [draft 7]
+tuning   powerpages.config  [draft 7]
+tuning   pre-commit-hooks  [draft 7]
+tuning   project  [draft 7]
+tuning   prometheus  [draft 7]
+tuning   qodana-1.0  [draft 7]
+tuning   radiohound-v0  [draft 7]
+tuning   rc3-environment-0.0.3  [draft 7]
+tuning   remarkrc  [draft 7]
+tuning   resjson  [draft 7]
+tuning   revola  [draft 7]
+tuning   roomodes  [draft 7]
+tuning   rust-toolchain  [draft 7]
+tuning   rustfmt  [draft 7]
+tuning   s3-bucket-cors  [draft 7]
+tuning   sarif  [draft 7]
+tuning   sarif-1.0.0  [draft 7]
+tuning   sarif-2.0.0-csd.2.beta.2019-01-24  [draft 7]
+tuning   sarif-2.1.0-rtm.0  [draft 7]
+tuning   sarif-2.1.0-rtm.1  [draft 7]
+tuning   sarif-2.1.0-rtm.5  [draft 7]
+tuning   sarif-2.1.0-rtm.6  [draft 7]
+tuning   schema-org-contact-point  [draft 7]
+tuning   schema-org-place  [draft 7]
+tuning   sergen  [draft 7]
+tuning   sil-kit-participant-configuration  [draft 7]
+tuning   sil-kit-registry-configuration  [draft 7]
+tuning   skypilot-task  [draft 7]
+tuning   solidaritySchema  [draft 7]
+tuning   solution-filter  [draft 7]
+tuning   specif-1.0  [draft 7]
+tuning   sponge-mixins  [draft 7]
+tuning   sprite  [draft 7]
+tuning   starlake  [draft 7]
+tuning   staticwebapp.config  [draft 7]
+tuning   taurus  [draft 7]
+tuning   testenvironments  [draft 7]
+tuning   tfpowershell-settings  [draft 7]
+tuning   tracks  [draft 7]
+tuning   traefik-v2  [draft 7]
+tuning   traefik-v2-file-provider  [draft 7]
+tuning   traefik-v3  [draft 7]
+tuning   traefik-v3-file-provider  [draft 7]
+tuning   travis  [draft 7]
+tuning   truescript  [draft 7]
+tuning   ts-force-config  [draft 7]
+tuning   tsbuild  [draft 7]
+tuning   tsconfig  [draft 7]
+tuning   tsd  [draft 7]
+tuning   tsdrc  [draft 7]
+tuning   tsoa  [draft 7]
+tuning   typings  [draft 7]
+tuning   typingsrc  [draft 7]
+tuning   ubuntu-server-autoinstall  [draft 7]
+tuning   unist  [draft 7]
+tuning   uproject  [draft 7]
+tuning   utcm-monitor  [draft 7]
+tuning   vault  [draft 7]
+tuning   vim-addon-info  [draft 7]
+tuning   vs-nesting  [draft 7]
+tuning   web-manifest  [draft 7]
+tuning   web-manifest-share-target  [draft 7]
+tuning   webextension  [draft 7]
+tuning   webjea  [draft 7]
+tuning   winget-pkgs-installer-1.0.0  [draft 7]
+tuning   winget-pkgs-singleton-1.0.0  [draft 7]
+tuning   winutil-applications  [draft 7]
+tuning   winutil-presets  [draft 7]
+tuning   xs-app  [draft 7]
+heldout  abc-clinical-demand-forecast-1.0.0  [draft 7]
+heldout  abc-clinical-demand-forecast-2.0.0  [draft 7]
+heldout  abc-clinical-demand-forecast-3.0.0  [draft 7]
+heldout  abc-clinical-demand-forecast-4.0.0  [draft 7]
+heldout  abc-clinical-demand-forecast-5.3.0  [draft 7]
+heldout  abc-inventory-module-data-1.0.0  [draft 7]
+heldout  abc-inventory-module-data-2.0.0  [draft 7]
+heldout  abc-inventory-module-data-5.1.0  [draft 7]
+heldout  abc-inventory-module-data-5.2.0  [draft 7]
+heldout  abc-supply-plan-10.0.0  [draft 7]
+heldout  abc-supply-plan-11.1.0  [draft 7]
+heldout  abc-supply-plan-11.4.0  [draft 7]
+heldout  abc-supply-plan-14.1.0  [draft 7]
+heldout  abc-supply-plan-14.2.0  [draft 7]
+heldout  abc-supply-plan-14.3.0  [draft 7]
+heldout  abc-supply-plan-2.0.0  [draft 7]
+heldout  abc-supply-plan-4.0.0  [draft 7]
+heldout  abc-supply-plan-5.0.0  [draft 7]
+heldout  abc-supply-plan-7.0.0  [draft 7]
+heldout  abc-supply-plan-8.0.0  [draft 7]
+heldout  agripparc-1.2  [draft 7]
+heldout  aiconfig-1.0  [draft 7]
+heldout  aih-config  [draft 7]
+heldout  aiproj-1.0  [draft 7]
+heldout  aiproj-1.10  [draft 7]
+heldout  aiproj-1.11  [draft 7]
+heldout  aiproj-1.2  [draft 7]
+heldout  aiproj-1.3  [draft 7]
+heldout  aiproj-1.9  [draft 7]
+heldout  algovoi-compliance-receipt-v1  [draft 7]
+heldout  amx-muse  [draft 7]
+heldout  any  [draft 7]
+heldout  anywork-ac-1.0  [draft 7]
+heldout  apibuilder  [draft 7]
+heldout  apple-app-site-association  [draft 7]
+heldout  appsscript  [draft 7]
+heldout  artifacthub-repo  [draft 7]
+heldout  asconfig-schema  [draft 7]
+heldout  asmdef  [draft 7]
+heldout  aspire-8.0  [draft 7]
+heldout  attw  [draft 7]
+heldout  azure-containerapp-template  [draft 7]
+heldout  azure-deviceupdate-import-manifest-5.0  [draft 7]
+heldout  azure-devops-extension-manifest-1.0  [draft 7]
+heldout  azure-iot-edge-deployment-template-1.0  [draft 7]
+heldout  azure-iot-edge-deployment-template-2.0  [draft 7]
+heldout  azure-iot-edge-deployment-template-3.0  [draft 7]
+heldout  azure-iot-edgehub-deployment-1.0  [draft 7]
+heldout  babelrc  [draft 7]
+heldout  band-manifest  [draft 7]
+heldout  bettercodehub  [draft 7]
+heldout  bigquery-table  [draft 7]
+heldout  bitrise-step  [draft 7]
+heldout  bootstraprc  [draft 7]
+heldout  bower  [draft 7]
+heldout  bpkg  [draft 7]
+heldout  bungee-plugin  [draft 7]
+heldout  changepacks  [draft 7]
+heldout  chart  [draft 7]
+heldout  chart-lock  [draft 7]
+heldout  chrome-manifest  [draft 7]
+heldout  chutzpah  [draft 7]
+heldout  cinnamon-spice.info  [draft 7]
+heldout  claude-code-plugin-manifest  [draft 7]
+heldout  claude-code-settings  [draft 7]
+heldout  codeclimate  [draft 7]
+heldout  codex-hooks  [draft 7]
+heldout  codex-plugin-manifest  [draft 7]
+heldout  coffeelint  [draft 7]
+heldout  compilerconfig  [draft 7]
+heldout  compilerdefaults  [draft 7]
+heldout  component  [draft 7]
+heldout  component-detection-manifest  [draft 7]
+heldout  container-structure-test  [draft 7]
+heldout  cryproj  [draft 7]
+heldout  csslintrc  [draft 7]
+heldout  dart-test  [draft 7]
+heldout  debugsettings  [draft 7]
+heldout  dein  [draft 7]
+heldout  dependabot  [draft 7]
+heldout  deployed  [draft 7]
+heldout  detekt-1.14.1  [draft 7]
+heldout  detekt-1.22.0  [draft 7]
+heldout  devinit.schema-1.0  [draft 7]
+heldout  devinit.schema-3.0  [draft 7]
+heldout  devinit.schema-5.0  [draft 7]
+heldout  dockerd  [draft 7]
+heldout  drone  [draft 7]
+heldout  easyvcr-net  [draft 7]
+heldout  elm  [draft 7]
+heldout  embrace-config-schema-1.0.0  [draft 7]
+heldout  eslint-suppressions  [draft 7]
+heldout  esquio  [draft 7]
+heldout  ethereum-erc1155  [draft 7]
+heldout  evolving-resolutive-process-notation-1.0  [draft 7]
+heldout  expo-46.0.0  [draft 7]
+heldout  feed  [draft 7]
+heldout  flatpak-manifest  [draft 7]
+heldout  foundryvtt-system-manifest  [draft 7]
+heldout  foundryvtt-world-manifest  [draft 7]
+heldout  function  [draft 7]
+heldout  gaspar-1.0  [draft 7]
+heldout  gaspar-3.0  [draft 7]
+heldout  gcp-blueprint-metadata  [draft 7]
+heldout  github-issue-config  [draft 7]
+heldout  github-issue-forms  [draft 7]
+heldout  github-prompt  [draft 7]
+heldout  grunt-clean-task  [draft 7]
+heldout  grunt-jshint-task  [draft 7]
+heldout  haijun-box  [draft 7]
+heldout  haijun-changesets  [draft 7]
+heldout  haijun-code-marketplace  [draft 7]
+heldout  haijun-code-plugin-manifest  [draft 7]
+heldout  haijun-code-settings  [draft 7]
+heldout  hammerkit  [draft 7]
+heldout  helmfile  [draft 7]
+heldout  hias-hitf  [draft 7]
+heldout  host-meta  [draft 7]
+heldout  htmlhint  [draft 7]
+heldout  httpmockrc  [draft 7]
+heldout  huskyrc  [draft 7]
+heldout  imageoptimizer  [draft 7]
+heldout  imgbotconfig  [draft 7]
+heldout  intlayer  [draft 7]
+heldout  jasmine  [draft 7]
+heldout  jdt  [draft 7]
+heldout  jovo-language-model  [draft 7]
+heldout  jscpd  [draft 7]
+heldout  jshintrc  [draft 7]
+heldout  jsonld  [draft 7]
+heldout  k2f-styles
+heldout  knowledge-unit  [draft 7]
+heldout  language-configuration  [draft 7]
+heldout  launchsettings  [draft 7]
+heldout  libman  [draft 7]
+heldout  linkinator-config  [draft 7]
+heldout  litertlm_manifest  [draft 7]
+heldout  mail-servers-config  [draft 7]
+heldout  mboats-config-0.2  [draft 7]
+heldout  mdxlintrc  [draft 7]
+heldout  minecraft-advancement  [draft 7]
+heldout  minecraft-custom-main-menu-mod  [draft 7]
+heldout  minecraft-dimension-type  [draft 7]
+heldout  minecraft-lang  [draft 7]
+heldout  minecraft-loot-table  [draft 7]
+heldout  minecraft-particle  [draft 7]
+heldout  minecraft-predicate  [draft 7]
+heldout  minecraft-tag  [draft 7]
+heldout  minecraft-trim-material  [draft 7]
+heldout  minecraft-trim-pattern  [draft 7]
+heldout  mocharc  [draft 7]
+heldout  modernizrrc  [draft 7]
+heldout  monika-config-schema  [draft 7]
+heldout  mta  [draft 7]
+heldout  nightwatch  [draft 7]
+heldout  ninjs-1.1  [draft 7]
+heldout  ninjs-1.4  [draft 7]
+heldout  ninjs-2.0  [draft 7]
+heldout  now  [draft 7]
+heldout  npmpackagejsonlintrc  [draft 7]
+heldout  nycrc  [draft 7]
+heldout  omletrc  [draft 7]
+heldout  package  [draft 7]
+heldout  package.manifest  [draft 7]
+heldout  packer  [draft 7]
+heldout  pactspec  [draft 7]
+heldout  partial-k2f-signatures
+heldout  pdm  [draft 7]
+heldout  petstore-v1.0  [draft 7]
+heldout  plagiarize  [draft 7]
+heldout  pm2-ecosystem  [draft 7]
+heldout  powerpages-web-template-manifest  [draft 7]
+heldout  prettierrc  [draft 7]
+heldout  prisma  [draft 7]
+heldout  problem-object-rfc9457  [draft 7]
+heldout  prometheus.rules  [draft 7]
+heldout  pterodactyl  [draft 7]
+heldout  publiccode  [draft 7]
+heldout  pull-request-labeler-4  [draft 7]
+heldout  putout  [draft 7]
+heldout  qfconfig  [draft 7]
+heldout  qwen-code-settings  [draft 7]
+heldout  rc3-auth-0.0.3  [draft 7]
+heldout  rc3-collection-0.0.3  [draft 7]
+heldout  rc3-folder-0.0.3  [draft 7]
+heldout  rc3-request-0.0.3  [draft 7]
+heldout  rc3-settings-0.0.3  [draft 7]
+heldout  rehyperc  [draft 7]
+heldout  replit  [draft 7]
+heldout  rust-project  [draft 7]
+heldout  sarif-2.0.0-csd.2.beta.2018-10-10  [draft 7]
+heldout  sarif-2.0.0-csd.2.beta.2019-01-09  [draft 7]
+heldout  sarif-2.1.0  [draft 7]
+heldout  sarif-2.1.0-rtm.2  [draft 7]
+heldout  sarif-2.1.0-rtm.3  [draft 7]
+heldout  sarif-2.1.0-rtm.4  [draft 7]
+heldout  schema-catalog  [draft 7]
+heldout  schema-org-action  [draft 7]
+heldout  schema-org-thing  [draft 7]
+heldout  semantic-release  [draft 7]
+heldout  serve  [draft 7]
+heldout  settings.job  [draft 7]
+heldout  sigmacv  [draft 7]
+heldout  size-limit  [draft 7]
+heldout  sourcehut-build-0.65.0  [draft 7]
+heldout  sourcemap-v3  [draft 7]
+heldout  specif-1.1  [draft 2019-09]
+heldout  specmatic  [draft 7]
+heldout  stackblitzrc  [draft 7]
+heldout  stale  [draft 7]
+heldout  stylelintrc  [draft 7]
+heldout  swa-cli.config  [draft 7]
+heldout  task  [draft 7]
+heldout  template  [draft 7]
+heldout  templatesources  [draft 7]
+heldout  tfpowershell-datasource  [draft 7]
+heldout  tfpowershell-provider  [draft 7]
+heldout  tfpowershell-resource  [draft 7]
+heldout  thunderbird-extension  [draft 7]
+heldout  tldr  [draft 7]
+heldout  tmlanguage  [draft 7]
+heldout  treefmt  [draft 7]
+heldout  tslint  [draft 7]
+heldout  uplugin  [draft 7]
+heldout  urai-ecma
+heldout  utam-page-object  [draft 7]
+heldout  uxp-manifest-5  [draft 7]
+heldout  vector  [draft 2019-09]
+heldout  vespertide  [draft 7]
+heldout  vespertide-migration  [draft 7]
+heldout  vespertide-model  [draft 7]
+heldout  vs-2017.3.host  [draft 7]
+heldout  vsconfig  [draft 7]
+heldout  vsext  [draft 7]
+heldout  vsix-manifestinjection  [draft 7]
+heldout  vsix-publish  [draft 7]
+heldout  webjob-publish-settings  [draft 7]
+heldout  webjobs-list  [draft 7]
+heldout  winget-pkgs-locale-1.0.0  [draft 7]
+heldout  yamllint
+out      BizTalkServerApplicationSchema  [draft 7]  (rule 2: no test instance)
+out      abtop  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      accelerator  [draft 7]  (rule 2: no .json instance (7 YAML/TOML))
+out      act3  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      actionlint  [draft 7]  (rule 2: no .json instance (5 YAML/TOML))
+out      aider-0.82  [draft 7]  (rule 2: no test instance)
+out      aio-connector-metadata-10.0-preview  [draft 7]  (rule 2: no test instance)
+out      aio-connector-metadata-11.0-preview  [draft 7]  (rule 2: no test instance)
+out      aio-connector-metadata-5.0-preview  [draft 7]  (rule 2: no test instance)
+out      aio-connector-metadata-6.0-preview  [draft 7]  (rule 2: no test instance)
+out      aio-connector-metadata-7.0-preview  [draft 7]  (rule 2: no test instance)
+out      aio-connector-metadata-8.0-preview  [draft 7]  (rule 2: no test instance)
+out      aio-connector-metadata-9.0-preview  [draft 7]  (rule 2: no test instance)
+out      aio-wasm-graph-config-1.0.0  [draft 7]  (rule 2: no test instance)
+out      aio-wasm-graph-config-1.1.0  [draft 7]  (rule 2: no test instance)
+out      airlock-microgateway-3.0  [draft 7]  (rule 3: pattern "^(?![ \\t\\n]*\\(default(.*)\\))[\\s\\S]*")
+out      airlock-microgateway-3.1  [draft 7]  (rule 3: pattern "^(?![ \\t\\n]*\\(default(.*)\\))[\\s\\S]*")
+out      airlock-microgateway-3.2  [draft 7]  (rule 3: pattern "^(?![ \\t\\n]*\\(default(.*)\\))[\\s\\S]*")
+out      aliases  [draft 7]  (rule 2: no test instance)
+out      allstar-action  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      allstar-admin  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      allstar-binary  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      allstar-branch  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      allstar-codeowners  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      allstar-config  [draft 7]  (rule 2: no .json instance (5 YAML/TOML))
+out      allstar-outside  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      allstar-scorecard  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+out      allstar-security  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      allstar-workflow  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      amplify  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      apollo-router-2.17.0  [draft 7]  (rule 2: no test instance)
+out      apollo-router-2.8.1  [draft 7]  (rule 2: no test instance)
+out      apollo-router-2.8.2  [draft 7]  (rule 2: no test instance)
+out      apollo-router-2.9.0  [draft 7]  (rule 2: no test instance)
+out      app-config  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      architectfx  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      aurora-1.0  [draft 7]  (rule 2: no .json instance (9 YAML/TOML))
+out      aurora-1.1  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+out      aurora-1.2  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+out      aurora-1.3  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+out      aurora-2.0  [draft 7]  (rule 2: no .json instance (43 YAML/TOML))
+out      azure-deviceupdate-manifest-definitions-4.0  [draft 7]  (rule 2: no test instance)
+out      azure-deviceupdate-manifest-definitions-5.0  [draft 7]  (rule 2: no test instance)
+out      backportrc  [draft 7]  (rule 2: no test instance)
+out      base  [draft 7]  (rule 2: no test instance)
+out      behat  [draft 7]  (rule 2: no test instance)
+out      bigconfig  [draft 7]  (rule 2: no .json instance (6 YAML/TOML))
+out      bitrise  [draft 7]  (rule 3: pattern "^(?!bundle::)(?!with$).*")
+out      bmml  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      bosh-bpm-config  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      bosh-cpi-config  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      bosh-deploy-config  [draft 7]  (rule 2: no .json instance (10 YAML/TOML))
+out      bosh-job-spec  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      bosh-ops-file  [draft 7]  (rule 2: no .json instance (5 YAML/TOML))
+out      bosh-package-spec  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      bozr  [draft 7]  (rule 2: no test instance)
+out      browser.i18n  [draft 7]  (rule 3: pattern "^(?!@@)[@a-zA-Z0-9_-]+$")
+out      buf  [draft 7]  (rule 2: no .json instance (8 YAML/TOML))
+out      buf.gen  [draft 7]  (rule 2: no .json instance (10 YAML/TOML))
+out      buf.lock  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      buf.plugin  [draft 7]  (rule 2: no .json instance (8 YAML/TOML))
+out      buf.policy  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+out      buf.work  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      bukkit-plugin  [draft 7]  (rule 3: pattern "^(?!org\\.bukkit\\.)([a-zA-Z_$][a-zA-Z\\d_$]*\\.)*[a-zA-Z_$][a-z")
+out      bunfig  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      bxci.schema-1.0  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      bxci.schema-1.0.1  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      bxci.schema-2.0.0  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      bxci.schema-2.x  [draft 7]  (rule 2: no .json instance (19 YAML/TOML))
+out      bxci.schema-3.x  [draft 7]  (rule 2: no .json instance (16 YAML/TOML))
+out      cargo  [draft 7]  (rule 2: no .json instance (17 YAML/TOML))
+out      cargo-config  [draft 7]  (rule 2: no .json instance (11 YAML/TOML))
+out      cargo-lints-cargo  [draft 7]  (rule 2: no test instance)
+out      cargo-lints-clippy  [draft 7]  (rule 2: no test instance)
+out      cargo-lints-rust  [draft 7]  (rule 2: no test instance)
+out      cargo-lints-rustdoc  [draft 7]  (rule 2: no test instance)
+out      cargo-mutants-config  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      case_schema  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      cfgd-config-0.10.0  [draft 7]  (rule 2: no test instance)
+out      cfgd-config-0.11.0  [draft 7]  (rule 2: no test instance)
+out      cfgd-config-0.12.0  [draft 7]  (rule 2: no test instance)
+out      cfgd-config-0.5.0  [draft 7]  (rule 2: no test instance)
+out      cfgd-configsource-0.10.0  [draft 7]  (rule 2: no test instance)
+out      cfgd-configsource-0.11.0  [draft 7]  (rule 2: no test instance)
+out      cfgd-configsource-0.12.0  [draft 7]  (rule 2: no test instance)
+out      cfgd-configsource-0.5.0  [draft 7]  (rule 2: no test instance)
+out      cfgd-module-0.10.0  (rule 2: no test instance)
+out      cfgd-module-0.11.0  (rule 2: no test instance)
+out      cfgd-module-0.12.0  (rule 2: no test instance)
+out      cfgd-module-0.5.0  (rule 2: no test instance)
+out      cfgd-profile-0.10.0  [draft 7]  (rule 2: no test instance)
+out      cfgd-profile-0.11.0  [draft 7]  (rule 2: no test instance)
+out      cfgd-profile-0.12.0  [draft 7]  (rule 2: no test instance)
+out      cfgd-profile-0.5.0  [draft 7]  (rule 2: no test instance)
+out      cheatsheets  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+out      chisel-slices  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      chrome-extension-locales-messages  [draft 7]  (rule 3: pattern "^(?!@@)[\\w@]+$")
+out      cibuildwheel  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+out      cinnamon-spice-metadata  [draft 7]  (rule 2: no test instance)
+out      cinnamon-spice-settings  [draft 7]  (rule 2: no test instance)
+out      circleciconfig  [draft 7]  (rule 4: $ref to https://raw.githubusercontent.com/CircleCI-Public/circleci-yaml-language-server/refs/heads/main/schema.json)
+out      clang-format  [draft 7]  (rule 2: no test instance)
+out      clang-format-18.x  [draft 7]  (rule 2: no .json instance (9 YAML/TOML))
+out      clang-format-21.x  [draft 7]  (rule 2: no .json instance (9 YAML/TOML))
+out      clang-tidy  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      clangd  [draft 7]  (rule 2: no .json instance (5 YAML/TOML))
+out      cloud-run-v1  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      cloudfoundry-application-manifest  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      codex-skill-metadata  [draft 7]  (rule 2: no .json instance (5 YAML/TOML))
+out      commands  [draft 7]  (rule 2: no test instance)
+out      commit-check  [draft 7]  (rule 2: no .json instance (5 YAML/TOML))
+out      complexipy  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      contextive-glossary  [draft 7]  (rule 2: no .json instance (7 YAML/TOML))
+out      cosmos-config  [draft 7]  (rule 2: no test instance)
+out      creatomic  [draft 7]  (rule 2: no test instance)
+out      cryproj.52.schema  [draft 7]  (rule 2: no test instance)
+out      cryproj.53.schema  [draft 7]  (rule 2: no test instance)
+out      cryproj.54.schema  [draft 7]  (rule 2: no test instance)
+out      cryproj.55.schema  [draft 7]  (rule 2: no test instance)
+out      cryproj.dev.schema  [draft 7]  (rule 2: no test instance)
+out      ctfd  (rule 2: no .json instance (1 YAML/TOML))
+out      dep-sync  [draft 7]  (rule 3: pattern "^(?!\\s*$)(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*(?:^|/)\\.git(?:/|")
+out      djlint  [draft 7]  (rule 2: no test instance)
+out      dofigen  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      drupal-breakpoints  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      drupal-config  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      drupal-info  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      drupal-layouts  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      drupal-libraries  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      drupal-links-action  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      drupal-links-contextual  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      drupal-links-menu  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      drupal-links-task  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      drupal-migration  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      drupal-permissions  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      drupal-recipe  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      drupal-routing  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      drupal-services  [draft 7]  (rule 2: no .json instance (5 YAML/TOML))
+out      drush.site.yml  [draft 7]  (rule 2: no test instance)
+out      dss-2.0.0  [draft 7]  (rule 2: no test instance)
+out      dust  [draft 7]  (rule 2: no .json instance (8 YAML/TOML))
+out      electron-builder  [draft 7]  (rule 2: no test instance)
+out      emmet  [draft 7]  (rule 3: pattern "^(?!variables$).+$")
+out      enonic-xp-admin-extension-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-admin-extension-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-admin-extension-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-admin-tool-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-admin-tool-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-admin-tool-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-api-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-api-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-api-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-application-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-application-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-application-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-cms-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-cms-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-cms-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-content-type-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-content-type-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-content-type-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-form-fragment-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-form-fragment-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-form-fragment-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-idprovider-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-idprovider-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-idprovider-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-layout-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-layout-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-layout-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-macro-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-macro-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-macro-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-mixin-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-mixin-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-mixin-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-page-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-page-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-page-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-part-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-part-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-part-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-service-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-service-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-service-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-site-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-site-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-site-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-style-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-style-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-style-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-task-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-task-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-task-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-webapp-8.0.0  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-webapp-8.0.0-B4  (rule 2: no .json instance (2 YAML/TOML))
+out      enonic-xp-webapp-8.0.0-B5  (rule 2: no .json instance (2 YAML/TOML))
+out      expo-37.0.0  [draft 7]  (rule 2: no test instance)
+out      expo-38.0.0  [draft 7]  (rule 2: no test instance)
+out      expo-39.0.0  [draft 7]  (rule 2: no test instance)
+out      expo-41.0.0  [draft 7]  (rule 2: no test instance)
+out      expo-50.0.0  [draft 7]  (rule 2: no test instance)
+out      expo-52.0.0  [draft 7]  (rule 3: pattern "^(?!.*\\bnative\\b)[a-zA-Z][a-zA-Z0-9_]*(\\.[a-zA-Z][a-zA-Z0-9_")
+out      expo-53.0.0  [draft 7]  (rule 3: pattern "^(?!.*\\bnative\\b)[a-zA-Z][a-zA-Z0-9_]*(\\.[a-zA-Z][a-zA-Z0-9_")
+out      expo-54.0.0  [draft 7]  (rule 3: pattern "^(?!.*\\bnative\\b)[a-zA-Z][a-zA-Z0-9_]*(\\.[a-zA-Z][a-zA-Z0-9_")
+out      expo-55.0.0  [draft 7]  (rule 3: pattern "^(?!.*\\bnative\\b)[a-zA-Z][a-zA-Z0-9_]*(\\.[a-zA-Z][a-zA-Z0-9_")
+out      expo-56.0.0  [draft 7]  (rule 3: pattern "^(?!.*\\bnative\\b)[a-zA-Z][a-zA-Z0-9_]*(\\.[a-zA-Z][a-zA-Z0-9_")
+out      expo-57.0.0  [draft 7]  (rule 3: pattern "^(?!.*\\bnative\\b)[a-zA-Z][a-zA-Z0-9_]*(\\.[a-zA-Z][a-zA-Z0-9_")
+out      fabric.mod  [draft 7]  (rule 2: no test instance)
+out      foundryvtt-base-package-manifest  [draft 7]  (rule 2: no test instance)
+out      foundryvtt-template  [draft 7]  (rule 2: no test instance)
+out      foxx-manifest  [draft 7]  (rule 2: no test instance)
+out      gadget-yaml  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      gama  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      gematik-test-hcpis  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      gematik-test-hcps  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      gematik-test-insurances  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      gematik-test-patients  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      gematik-tiger  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      geojson  [draft 7]  (rule 2: no test instance)
+out      git-cliff  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      gitea-issue-config  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      gitea-issue-forms  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      github-cli-config  [draft 7]  (rule 2: no .json instance (7 YAML/TOML))
+out      github-cli-hosts  [draft 7]  (rule 2: no .json instance (11 YAML/TOML))
+out      github-discussion  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      github-pages-jekyll  [draft 7]  (rule 2: no .json instance (6 YAML/TOML))
+out      github-release-config  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      github-secret-scanning  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      github-workflow  [draft 7]  (rule 2: no .json instance (63 YAML/TOML))
+out      gitleaks  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      gitversion  [draft 7]  (rule 2: no test instance)
+out      glazewm  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      golangci-lint  [draft 7]  (rule 2: no test instance)
+out      grafana-dashboard-5.x  [draft 7]  (rule 2: no test instance)
+out      grpc-api-gateway  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      hatch  [draft 7]  (rule 2: no .json instance (16 YAML/TOML))
+out      heloisa-marketplace  [draft 7]  (rule 2: no test instance)
+out      hugo  [draft 7]  (rule 3: pattern "^(?!aliases|audio|build|date|description|draft|expiryDate|he")
+out      hugo-theme  [draft 7]  (rule 2: no .json instance (5 YAML/TOML))
+out      hws-config  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      ide.host  [draft 7]  (rule 2: no test instance)
+out      img-catapult-psp-1.0.0  [draft 7]  (rule 2: no .json instance (6 YAML/TOML))
+out      install  [draft 7]  (rule 2: no test instance)
+out      jasonette  [draft 7]  (rule 2: no test instance)
+out      jekyll  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+out      jfrog-pipelines  [draft 7]  (rule 2: no .json instance (35 YAML/TOML))
+out      jreleaser-1.10.0  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      jreleaser-1.11.0  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      jreleaser-1.12.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.13.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.13.1  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.14.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.15.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.16.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.17.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.18.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.19.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.20.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.21.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.22.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.23.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.24.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.25.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.26.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.27.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.6.0  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      jreleaser-1.7.0  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      jreleaser-1.8.0  [draft 7]  (rule 2: no test instance)
+out      jreleaser-1.9.0  [draft 7]  (rule 2: no test instance)
+out      jsbeautifyrc  [draft 7]  (rule 2: no test instance)
+out      jsbeautifyrc-nested  [draft 7]  (rule 2: no test instance)
+out      jsdoc-1.0.0  [draft 7]  (rule 2: no test instance)
+out      json-api-1.0  [draft 7]  (rule 2: no test instance)
+out      kestra-0.18.0  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      kestra-0.18.1  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      kestra-0.18.2  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      kestra-0.18.3  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      kestra-0.19.0  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      kind-cluster  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+out      kode-ci-build-1.0.0  [draft 7]  (rule 2: no .json instance (6 YAML/TOML))
+out      kong_json_schema  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      kubernetes-definitions  [draft 7]  (rule 2: no test instance)
+out      kya  [draft 7]  (rule 2: no test instance)
+out      lazydocker  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      lazygit  (rule 2: no test instance)
+out      lefthook  [draft 7]  (rule 2: no .json instance (9 YAML/TOML))
+out      lerna  [draft 7]  (rule 2: no test instance)
+out      licenses.1  [draft 7]  (rule 2: no test instance)
+out      lintstagedrc.schema  [draft 7]  (rule 2: no test instance)
+out      local.settings  [draft 7]  (rule 2: no test instance)
+out      loki  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      lsd-colors  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      lsd-config  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      lsd-icons  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      lsdlschema  [draft 7]  (rule 2: no test instance)
+out      lsdlschema-0.7  [draft 7]  (rule 2: no test instance)
+out      lsdlschema-1.0  [draft 7]  (rule 2: no test instance)
+out      lsdlschema-1.2  [draft 7]  (rule 2: no test instance)
+out      lsdlschema-2.0  [draft 7]  (rule 2: no test instance)
+out      lsdlschema-3.0  [draft 7]  (rule 2: no test instance)
+out      lsdlschema-3.1  [draft 7]  (rule 2: no test instance)
+out      lsdlschema-3.2  [draft 7]  (rule 2: no test instance)
+out      lsdlschema-3.3  [draft 7]  (rule 2: no test instance)
+out      lsdlschema-3.4  [draft 7]  (rule 2: no test instance)
+out      lsdlschema-3.5  [draft 7]  (rule 2: no test instance)
+out      lsdlschema-4.0  [draft 7]  (rule 2: no test instance)
+out      lsdlschema-4.1  [draft 7]  (rule 2: no test instance)
+out      luaurc  [draft 7]  (rule 3: pattern "^(?!\\.{1,2}$)(?!.*\\/)[a-zA-Z0-9\\-\\._]+$")
+out      maestro-flow  [draft 7]  (rule 2: no .json instance (11 YAML/TOML))
+out      mapehr  [draft 7]  (rule 2: no .json instance (15 YAML/TOML))
+out      maturin  [draft 7]  (rule 2: no test instance)
+out      metaschema-draft-07-unofficial-strict  [draft 7]  (rule 2: no test instance)
+out      metricshub  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      metricshub-connector  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      micro-syntax  [draft 7]  (rule 2: no test instance)
+out      mkdocs-1.0  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      mkdocs-1.6  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+out      modelparams  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      modelsdev  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      monade-stack-config  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      mongodb-atlas-search-index-definition  [draft 7]  (rule 3: pattern "^(?!^lucene\\.|builtin\\.|mongodb\\.).*")
+out      mtad  [draft 7]  (rule 2: no test instance)
+out      mtaext  [draft 7]  (rule 2: no test instance)
+out      ninjs-1.0  [draft 7]  (rule 2: no test instance)
+out      nodehawkrc  [draft 7]  (rule 2: no test instance)
+out      npm-link-up  [draft 7]  (rule 2: no test instance)
+out      nswag  [draft 7]  (rule 2: no test instance)
+out      nuejs-site  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      nuget-project-3.3.0  [draft 7]  (rule 2: no test instance)
+out      ogen  [draft 7]  (rule 2: no test instance)
+out      okh  [draft 7]  (rule 2: no test instance)
+out      omnisharp  [draft 7]  (rule 2: no test instance)
+out      one-changelog-schema-0.1  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      one-service-descriptor-schema-0.1  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      openapi-3.X  (rule 2: no test instance)
+out      openapi-arazzo-1.X  (rule 2: no test instance)
+out      openapi-overlay-1.X  (rule 2: no test instance)
+out      openfin  [draft 7]  (rule 2: no test instance)
+out      openhab-5.1  (rule 2: no .json instance (8 YAML/TOML))
+out      opensrm  [draft 7]  (rule 2: no .json instance (13 YAML/TOML))
+out      openutau-character  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      openutau-ustx  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      opspec-io-0.1.7  [draft 7]  (rule 2: no test instance)
+out      package.manifest-7.0.0  [draft 7]  (rule 2: no test instance)
+out      package.manifest-8.0.0  [draft 7]  (rule 2: no test instance)
+out      packwiz-index  [draft 7]  (rule 2: no .json instance (8 YAML/TOML))
+out      packwiz-mod  [draft 7]  (rule 2: no .json instance (7 YAML/TOML))
+out      packwiz-pack  [draft 7]  (rule 2: no .json instance (9 YAML/TOML))
+out      pantsbuild-2.14.0  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+out      pantsbuild-2.15.0  [draft 7]  (rule 2: no test instance)
+out      pantsbuild-2.16.0  [draft 7]  (rule 2: no test instance)
+out      pantsbuild-2.17.0  [draft 7]  (rule 2: no test instance)
+out      pantsbuild-2.19.0  [draft 7]  (rule 2: no test instance)
+out      pantsbuild-2.20.0  [draft 7]  (rule 2: no test instance)
+out      pantsbuild-2.21.0  [draft 7]  (rule 2: no test instance)
+out      pantsbuild-2.24.0  [draft 7]  (rule 2: no test instance)
+out      pantsbuild-2.26.0  [draft 7]  (rule 2: no test instance)
+out      pantsbuild-2.30.0  [draft 7]  (rule 2: no test instance)
+out      pantsbuild-2.31.0  [draft 7]  (rule 2: no test instance)
+out      pantsbuild-2.32.0  [draft 7]  (rule 2: no test instance)
+out      paper-plugin  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      partial-black  [draft 7]  (rule 2: no test instance)
+out      partial-cibuildwheel  [draft 7]  (rule 2: no test instance)
+out      partial-dfc  [draft 7]  (rule 2: no test instance)
+out      partial-eslint-plugins  [draft 7]  (rule 2: no test instance)
+out      partial-fastapi  [draft 7]  (rule 2: no test instance)
+out      partial-fusion-pack-metadata  [draft 7]  (rule 2: no test instance)
+out      partial-fusion-texture-metadata  [draft 7]  (rule 2: no test instance)
+out      partial-inwards  [draft 7]  (rule 2: no test instance)
+out      partial-k2f-visual-primitives  (rule 2: no test instance)
+out      partial-mypy  [draft 7]  (rule 2: no test instance)
+out      partial-pdm  [draft 7]  (rule 2: no test instance)
+out      partial-pdm-dockerize  [draft 7]  (rule 2: no test instance)
+out      partial-poe  [draft 7]  (rule 2: no test instance)
+out      partial-poetry  [draft 7]  (rule 2: no test instance)
+out      partial-pyright  [draft 7]  (rule 2: no test instance)
+out      partial-pytest  [draft 7]  (rule 2: no test instance)
+out      partial-repo-review  [draft 7]  (rule 2: no test instance)
+out      partial-scheduled  [draft 7]  (rule 2: no test instance)
+out      partial-scikit-build  [draft 7]  (rule 2: no test instance)
+out      partial-setuptools  [draft 7]  (rule 2: no test instance)
+out      partial-setuptools-scm  [draft 7]  (rule 2: no test instance)
+out      partial-taskipy  [draft 7]  (rule 2: no test instance)
+out      partial-tox  [draft 7]  (rule 2: no test instance)
+out      pattern  [draft 7]  (rule 2: no test instance)
+out      pep-723  [draft 7]  (rule 2: no .json instance (6 YAML/TOML))
+out      pgap_yaml_input_reader  [draft 7]  (rule 2: no test instance)
+out      pgrls  (rule 2: no .json instance (1 YAML/TOML))
+out      phrase  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      phraseapp  [draft 7]  (rule 2: no test instance)
+out      plagiarize-0.0  [draft 7]  (rule 2: no test instance)
+out      plagiarize-me-0.0  [draft 7]  (rule 2: no test instance)
+out      pnpm-workspace  [draft 7]  (rule 2: no .json instance (11 YAML/TOML))
+out      podman-desktop-extension  [draft 7]  (rule 2: no test instance)
+out      podman-desktop-extension-1.27  [draft 7]  (rule 2: no test instance)
+out      poetry  [draft 7]  (rule 2: no test instance)
+out      pre-commit-config  [draft 7]  (rule 3: pattern "^(?!(?:meta|local)$).*$")
+out      prek  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      prettierrc-1.8.2  [draft 7]  (rule 2: no test instance)
+out      prettierrc-2.8.8  [draft 7]  (rule 2: no test instance)
+out      problem_package_generators  (rule 2: no test instance)
+out      project-1.0.0-beta3  [draft 7]  (rule 2: no test instance)
+out      project-1.0.0-beta4  [draft 7]  (rule 2: no test instance)
+out      project-1.0.0-beta5  [draft 7]  (rule 2: no test instance)
+out      project-1.0.0-beta6  [draft 7]  (rule 2: no test instance)
+out      project-1.0.0-beta8  [draft 7]  (rule 2: no test instance)
+out      project-1.0.0-rc1  [draft 7]  (rule 2: no test instance)
+out      project-1.0.0-rc2  [draft 7]  (rule 2: no test instance)
+out      projektor  [draft 7]  (rule 2: no test instance)
+out      prometheus-alertmanager  [draft 7]  (rule 2: no .json instance (5 YAML/TOML))
+out      prometheus.rules.test  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      promtail  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      proxies  [draft 7]  (rule 3: pattern "^backend\\.request\\.querystring\\.(?!<ParameterName>).+$")
+out      pubspec  [draft 7]  (rule 2: no .json instance (14 YAML/TOML))
+out      pull-request-labeler  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      pull-request-labeler-5  [draft 7]  (rule 2: no .json instance (5 YAML/TOML))
+out      pulumi  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      pylock  [draft 7]  (rule 2: no test instance)
+out      pyproject  [draft 7]  (rule 3: pattern "^(?!/)(?![A-Za-z]:)(?!.*\\\\)(?!(?:.*/)?\\.\\.(?:/|$))(?!.*//)")
+out      pyrseas-0.8  [draft 7]  (rule 2: no test instance)
+out      quikrun  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      renovate-39  [draft 7]  (rule 2: no test instance)
+out      renovate-40  [draft 7]  (rule 2: no test instance)
+out      renovate-41  [draft 7]  (rule 2: no test instance)
+out      renovate-42  [draft 7]  (rule 2: no test instance)
+out      renovate-43  [draft 7]  (rule 2: no test instance)
+out      renovate-global-schema-41  [draft 7]  (rule 2: no test instance)
+out      renovate-global-schema-42  [draft 7]  (rule 2: no test instance)
+out      renovate-global-schema-43  [draft 7]  (rule 2: no test instance)
+out      renovate-inherited-schema-42  [draft 7]  (rule 2: no test instance)
+out      renovate-inherited-schema-43  [draft 7]  (rule 2: no test instance)
+out      replacement-transformer  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+out      rudder-techniques  [draft 7]  (rule 2: no .json instance (15 YAML/TOML))
+out      ruff  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      rumdl  [draft 7]  (rule 2: no test instance)
+out      ryl  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      safebox-schema-v1.0.0  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      sake  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      samt  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      samtrc  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      sarif-2.0.0  [draft 7]  (rule 2: no test instance)
+out      sarif-external-property-file  [draft 7]  (rule 2: no test instance)
+out      sarif-external-property-file-2.1.0  [draft 7]  (rule 2: no test instance)
+out      sarif-external-property-file-2.1.0-rtm.0  [draft 7]  (rule 2: no test instance)
+out      sarif-external-property-file-2.1.0-rtm.1  [draft 7]  (rule 2: no test instance)
+out      sarif-external-property-file-2.1.0-rtm.2  [draft 7]  (rule 2: no test instance)
+out      sarif-external-property-file-2.1.0-rtm.3  [draft 7]  (rule 2: no test instance)
+out      sarif-external-property-file-2.1.0-rtm.4  [draft 7]  (rule 2: no test instance)
+out      sarif-external-property-file-2.1.0-rtm.5  [draft 7]  (rule 2: no test instance)
+out      scarb  (rule 2: no .json instance (1 YAML/TOML))
+out      scikit-build  [draft 7]  (rule 2: no test instance)
+out      servicehub.config.schema  [draft 7]  (rule 2: no test instance)
+out      servicehub.service.schema  [draft 7]  (rule 2: no test instance)
+out      setuptools  [draft 7]  (rule 2: no test instance)
+out      sigrid-scope-file.schema  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      slack-app-manifest  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      snowflake-config  [draft 7]  (rule 2: no test instance)
+out      snowflake-connections  [draft 7]  (rule 2: no test instance)
+out      solarxy-config  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      sourcehut-build-0.41.2  [draft 7]  (rule 2: no test instance)
+out      sourcery_yaml_schema  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      sqlc-2.0  [draft 7]  (rule 2: no .json instance (6 YAML/TOML))
+out      streamlit-config  [draft 7]  (rule 2: no test instance)
+out      stylintrc  [draft 7]  (rule 2: no test instance)
+out      stylua  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      sublime-syntax  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      taplo  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      ti8m-cdk-concrete-environment-config  [draft 7]  (rule 2: no test instance)
+out      ti8m-cdk-concrete-environments  [draft 7]  (rule 2: no test instance)
+out      ti8m-cdk-environment-definition  [draft 7]  (rule 2: no test instance)
+out      tizen_workspace  [draft 7]  (rule 2: no test instance)
+out      tmuxinator  [draft 7]  (rule 2: no .json instance (15 YAML/TOML))
+out      tombi  [draft 7]  (rule 2: no test instance)
+out      toolinfo.1.1.0  [draft 7]  (rule 2: no test instance)
+out      tox  [draft 7]  (rule 2: no .json instance (5 YAML/TOML))
+out      ttheme-market  [draft 7]  (rule 2: no test instance)
+out      ttheme-marketplace  [draft 7]  (rule 2: no .json instance (13 YAML/TOML))
+out      ttheme-palette  [draft 7]  (rule 2: no .json instance (12 YAML/TOML))
+out      ttheme-work  [draft 7]  (rule 2: no .json instance (10 YAML/TOML))
+out      tunnelhub  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      ty  [draft 7]  (rule 2: no test instance)
+out      typewiz  [draft 7]  (rule 2: no test instance)
+out      typo3  [draft 7]  (rule 2: no .json instance (1 YAML/TOML))
+out      up  [draft 7]  (rule 2: no test instance)
+out      utam-page-object-1.5.0  [draft 7]  (rule 2: no test instance)
+out      utam-page-object-2.0.3  [draft 7]  (rule 2: no test instance)
+out      utam-page-object-2.2.0  [draft 7]  (rule 2: no test instance)
+out      uv  [draft 7]  (rule 2: no test instance)
+out      value-add-transformer  [draft 7]  (rule 2: no .json instance (3 YAML/TOML))
+out      vhwdebugger-binding-schema  [draft 7]  (rule 2: no .json instance (40 YAML/TOML))
+out      vsls  [draft 7]  (rule 2: no test instance)
+out      vss-extension  [draft 7]  (rule 2: no test instance)
+out      vtcfg-v19.0.0  [draft 7]  (rule 2: no .json instance (2 YAML/TOML))
+out      warp-keysets  [draft 7]  (rule 2: no test instance)
+out      warp-themes  [draft 7]  (rule 2: no test instance)
+out      warp-workflows  [draft 7]  (rule 2: no test instance)
+out      web-manifest-app-info  [draft 7]  (rule 2: no test instance)
+out      web-manifest-combined  [draft 7]  (rule 2: no test instance)
+out      web-types  [draft 7]  (rule 3: pattern "^(?!pattern|elements|attributes|events)$")
+out      winget-pkgs-singleton-0.1  [draft 7]  (rule 2: no test instance)
+out      workflows  [draft 7]  (rule 2: no test instance)
+out      yamlfmt  [draft 7]  (rule 2: no .json instance (9 YAML/TOML))
+out      yap  [draft 7]  (rule 3: pattern "^(?!\\.)(?!\\./).+")
+out      youtrack-app  [draft 7]  (rule 3: pattern "^(?=.*\\S)(?![Aa][Pp][Ii]/)(?!(.*/)?\\.\\.(/|$))(?!.*([-_]\\d|\\d")
+out      zarf  (rule 2: no .json instance (2 YAML/TOML))
+out      zeropress-build-pages-config-1.0  (rule 3: pattern "^[Hh][Tt][Tt][Pp][Ss]?://(?!.*%(?![0-9A-Fa-f]{2}))(?!.*[\\s\\\\")
+out      zeropress-preview-data-0.7  (rule 3: pattern "^(?=.*[\\p{L}\\p{Nd}])(?!\\.)(?!.*\\.\\.)(?!.*\\.$)[\\p{L}\\p{M}\\p{N")
+out      zeropress-theme-runtime-0.7  (rule 3: pattern "^(?!.*%(?![0-9A-Fa-f]{2}))https?:\\/\\/(?![^\\/?#]*@)[^\\s\\\\]+$")
+out      zeropress-wxr-import-base-0.7  (rule 3: pattern "^(?:[hH][tT][tT][pP][sS]?://(?:\\[[0-9A-Fa-f:.]+\\]|[^\\s\\\\/:?#")
+out      zuul  [draft 7]  (rule 2: no .json instance (4 YAML/TOML))
+js-out   keyword format_date  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_datetime  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_email  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_hostname  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_ipv4  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_ipv6  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_iri  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_iri_reference  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_json_pointer  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_regex  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_relative_json_pointer  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_time  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_uri_reference  (`format`: measures format assertion, which neither side does here)
+js-out   keyword format_uri_template  (`format`: measures format assertion, which neither side does here)
+js-out   whole openapi.json + zuora.json  (declares draft 4)
+js-out   whole swagger.json + kubernetes.json  (declares draft 4)
+js-out   whole fhir.schema.json + patient-example-d.json  (declares draft 6)
+js-out   small_schemas.json  (schemas only, no instances)
+js-out   subresources/  (metaschema fragments for reference-resolution benches)

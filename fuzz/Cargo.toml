@@ -1,0 +1,110 @@
+# Coverage-guided fuzzing for json-schema-check (PLAN.md, stage 7). Build and
+# run it with tools/fuzz.sh, which sets the instrumentation flags; see
+# fuzz/README.md.
+#
+# A SEPARATE package, not a workspace member and not a dependency of the
+# validator, and the empty `[workspace]` below is what keeps it that way:
+# `cargo test` and `cargo build` at the repository root still pull nothing.
+# Its dependencies (libfuzzer-sys and its tree, the one smalti-json's and
+# es-regex's fuzz crates lock, fetched by tools/fetch_fuzz_deps.sh into
+# ../vendor/fuzz) come from that directory through .cargo/config.toml, never
+# from the network; Cargo.lock pins them.
+[workspace]
+
+[package]
+name = "json-schema-check-fuzz"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+json-schema-check = { path = ".." }
+# The reader the validator is built on: the harness reads its values, as a
+# caller of the validator does.
+smalti-json = { path = "../../smalti-json" }
+# The engine behind `ecma::Pattern`, for the `pattern` target, which
+# compares the validator's string operations for simple patterns with it, and
+# for the reference validator's patterns.
+es-regex = { path = "../../es-regex" }
+# `default-features` keeps `link_libfuzzer` (its build script compiles
+# libFuzzer's C++ sources with cc). Its `arbitrary` (re-exported) reads the
+# generator's choices from the input; `arbitrary-derive` stays off.
+libfuzzer-sys = "0.4.13"
+
+# tools/fuzz.sh builds with --release: optimised like cargo-fuzz's default,
+# with debug assertions and overflow checks on (cargo-fuzz's `-a`), for the
+# validator, smalti-json and es-regex too, so that an arithmetic overflow is a
+# crash.
+[profile.release]
+opt-level = 3
+debug = "line-tables-only"
+debug-assertions = true
+overflow-checks = true
+codegen-units = 1
+
+[[bin]]
+name = "validate"
+path = "fuzz_targets/validate.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "compile"
+path = "fuzz_targets/compile.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "codegen"
+path = "fuzz_targets/codegen.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "bound"
+path = "fuzz_targets/bound.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "number"
+path = "fuzz_targets/number.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "pattern"
+path = "fuzz_targets/pattern.rs"
+test = false
+doc = false
+bench = false
+
+# Not a fuzz target: writes the starting corpus (tools/fuzz.sh seed). Built
+# without instrumentation.
+[[bin]]
+name = "seedgen"
+path = "src/bin/seedgen.rs"
+test = false
+doc = false
+bench = false
+
+# Not a fuzz target: what becomes of random inputs, without libFuzzer.
+[[bin]]
+name = "tally"
+path = "src/bin/tally.rs"
+test = false
+doc = false
+bench = false
+
+# The validator names smalti-json's and es-regex's published versions
+# (../Cargo.toml); the fuzz targets build on the checkouts beside the
+# repository, as bench/ does.
+[patch.crates-io]
+smalti-json = { path = "../../smalti-json" }
+[patch."https://github.com/quectosecond/es-regex"]
+es-regex = { path = "../../es-regex" }

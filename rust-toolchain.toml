@@ -1,0 +1,5 @@
+# The same compiler smalti-json pins, so the library builds here exactly as it
+# is tested there. Move both together, never by `rustup update`.
+[toolchain]
+channel = "1.98.1"
+components = ["rustfmt", "clippy"]

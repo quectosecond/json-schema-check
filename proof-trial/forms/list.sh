@@ -1,0 +1,21 @@
+# Each printed form of the other keywords, alone: a body using it, then a
+# body that says the same in a form Verus takes. `R` is what the body must
+# be proved to return; sourced by forms.sh.
+f fnptr_table 'fn t(v: u8) -> (r: bool) ensures r == is_one(v)' 'let code: fn(u8) -> bool = one; code(v)' 'one(v)'
+f match_names 'fn t(k: &str) -> (r: u32) ensures r == 0 <==> k@ == "id"@' 'proof { reveal_strlit("id"); } match k { "id" => 0u32, _ => u32::MAX }' 'if k == "id" { 0u32 } else { u32::MAX }'
+f matches_names 'fn t(k: &str) -> (r: bool) ensures r == (k@ == "p"@ || k@ == "q"@)' 'matches!(k, "p" | "q")' 'k == "p" || k == "q"'
+f matches_ints 'fn t(i: i64) -> (r: bool) ensures r == (i == 1 || i == 4)' 'matches!(i, 1 | 4)' ''
+f option_str_eq 'fn t(s: Option<&str>) -> (r: bool) ensures r == (s matches Some(x) && x@ == "x"@)' 's == Some("x")' 'match s { Some(x) => x == "x", None => false }'
+f unwrap_or 'fn t(s: Option<u32>) -> (r: u32) ensures s matches Some(x) ==> r == x' 's.unwrap_or(0)' ''
+f ordering 'fn t(a: i64, b: i64) -> (r: bool) ensures r == (a > b)' 'cmp(a, b).is_gt()' 'match cmp(a, b) { Ordering::Greater => true, _ => false }'
+f div_ceil 'fn t(n: u64) -> (r: bool) requires n < 1000 ensures r == (n > 4)' 'n.div_ceil(4) >= 2' '(n + 3) / 4 >= 2'
+f i128_from 'fn t(i: i64) -> (r: i128) ensures r == i' 'i128::from(i)' 'i as i128'
+f reborrow 'fn t(a: &mut u32) ensures *final(a) == 1' 'set(&mut *a)' 'set(a)'
+f guard 'fn t(s: Option<u32>) -> (r: bool) ensures r == (s matches Some(x) ==> x == 0) && s is Some || r == false' 'match s { None => false, Some(x) if x == 0 => true, Some(x) => false }' ''
+f block_test 'fn t(n: u32) -> (r: bool) ensures r == (n == 3)' 'if { let m = n; !(m == 3) } { return false; } true' ''
+f count 'fn t(xs: &[u8]) -> (r: bool)' 'let mut c = 0u64; for x in xs.iter() { if *x == 1 { c += 1; } } c < 1' 'let mut c = 0u64; for x in xs.iter() { if *x == 1 && c < u64::MAX { c += 1; } } c < 1'
+f index_of_static 'fn t(s: &str) -> bool' 'P[1].is_match(s)' 'pattern1().is_match(s)'
+f static_data 'fn t() -> (r: u32) ensures r == 7' 'N[1]' 'M[1]'
+f enumerate_slice 'fn t(xs: &[u8]) -> bool' 'for (j, x) in xs.iter().enumerate() { if *x == 0 { return false; } } true' 'let mut j = 0; while j < xs.len() decreases xs.len() - j { if xs[j] == 0 { return false; } j += 1; } true'
+f flag 'fn t() -> (r: bool) ensures !r' 'NEAR.with(|n| n.set(true)); false' 'set_near()'
+f flag_cell 'fn t(c: &::std::cell::Cell<bool>) -> (r: bool) ensures !r' 'c.set(true); false' 'set_near()'

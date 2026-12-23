@@ -1,0 +1,17 @@
+{
+  "$id": "https://example.invalid/\u27eaf0\u27eb/\u202emarks\u2069.json",
+  "$comment": "The characters the generator marks names with (U+27EA, U+27EB) and the bidirectional controls rustc refuses in a source file, written as escapes here.",
+  "properties": {
+    "a\u27ea": {"type": "string"},
+    "\u27eaf1\u27eb": {"const": "\u27eaf2\u27eb"},
+    "\u27eav\u27eb": {"enum": ["\u27ea@\u27eb", "\u27eb\u27ea", "x\u27eb"]},
+    "\u202a\u202b": {"enum": ["\u202c", "\u202d\u202e", "y"]},
+    "\u2066\u2067": {"const": "\u2068\u2069"},
+    "p": {"pattern": "^\u27ea+\u202e\u27eb$"},
+    "k": {"const": {"\u27eaNAME\u27eb": ["\u27eaSELF\u27eb", "\u2066"]}},
+    "s": {"type": ["string", "null"], "enum": ["\u27eaf4\u27eb", null]},
+    "t": {"type": ["string", "null"], "enum": ["\u27eaf5\u27eb", null]}
+  },
+  "patternProperties": {"^\u27eb": {"type": "integer"}},
+  "required": ["b\u27eb"]
+}

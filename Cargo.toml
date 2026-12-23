@@ -1,0 +1,47 @@
+[package]
+name = "json-schema-check"
+version = "0.1.0"
+edition = "2021"
+# The oldest std the source can need (`slice::as_chunks`), found by reading
+# and by clippy's `incompatible_msrv`; CI's job on it is what builds it.
+rust-version = "1.88"
+# Published on GitHub first; crates.io later, a decision of its own.
+publish = false
+description = "A JSON Schema validator (drafts 2020-12, 2019-09 and 7) in safe Rust, as a library and a command, and a generator of Rust validators from schemas."
+# The maintainer's own code is MIT OR Apache-2.0; the metaschemas it compiles
+# in (metaschemas/) are BSD-3-Clause, so a package holds both.
+license = "(MIT OR Apache-2.0) AND BSD-3-Clause"
+repository = "https://github.com/quectosecond/json-schema-check"
+# What a package holds: the source, the metaschemas it compiles in with their
+# licence, the licences and notices, and the user documents the README links
+# to. Not the tests, the tools, the benchmark or the working record.
+include = [
+    "/src/**/*.rs",
+    "/metaschemas/**",
+    "/Cargo.toml",
+    "/LICENSE-APACHE",
+    "/LICENSE-MIT",
+    "/LICENSE-UNICODE",
+    "/THIRD-PARTY-NOTICES.md",
+    "/README.md",
+    "/CHANGELOG.md",
+    "/SECURITY.md",
+    "/docs/GENERATED-CODE.md",
+]
+keywords = ["json-schema", "json", "schema", "validation", "validator"]
+categories = ["command-line-utilities", "development-tools::build-utils", "web-programming"]
+
+[dependencies]
+# The JSON reader and writer. No dependencies, no build script, no proc-macro,
+# and no `unsafe` in its default build.
+smalti-json = "0.1.1"
+
+# The ECMA-262 engine behind `pattern` and `patternProperties` (PLAN.md,
+# Decisions, 2026-11-08): no dependencies, no build script, no proc-macro, no
+# `unsafe` in any build plain rustc makes. From its repository until it is on
+# crates.io, at the commit `es-regex.pin` names (Decision 2026-11-16), which
+# tests/pin.rs checks in the lockfiles.
+es-regex = { version = "0.1.0", git = "https://github.com/quectosecond/es-regex", tag = "v0.1.0" }
+
+[profile.release]
+debug = 1

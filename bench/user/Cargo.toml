@@ -1,0 +1,27 @@
+# Generated validators built as a user builds them (CODEGEN.md, "As a user
+# builds it"): the modules of out/jscg/ and the interpreter, side by side, in
+# a crate that depends on json-schema-check, under Cargo's default release
+# profile (no [profile] here) and smalti-json's default build. The unscored
+# user-build column of a goal table; `bench/build.sh <machine> user` builds it.
+[workspace]
+
+[package]
+name = "jsc-user"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+json-schema-check = { path = "../.." }
+# Reads the set lists (../src/cases.rs), at the version bench/Cargo.lock pins
+# and with the feature the harness's is built with, so that every case's bytes
+# are the harness's.
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+# The harness is built on the smalti-json and es-regex checkouts beside this
+# repository, whose commits build.sh records, not on their published
+# versions: so for json-schema-check's own dependencies too.
+[patch.crates-io]
+smalti-json = { path = "../../../smalti-json" }
+[patch."https://github.com/quectosecond/es-regex"]
+es-regex = { path = "../../../es-regex" }

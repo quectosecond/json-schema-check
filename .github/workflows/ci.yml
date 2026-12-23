@@ -1,0 +1,105 @@
+# Continuous integration, on Linux: the tests on the default build and on
+# smalti-json's opt-in build, the generated modules compiled and run, a build
+# on the oldest compiler the manifest names, clippy, rustfmt and rustdoc.
+# The benchmark, the generator's long differential run (tools/cg_diff.sh)
+# and the proof trial are NOT run here: they need a quiet machine, hours, or
+# a pinned Verus.
+#
+# The JSON-Schema-Test-Suite is not in the repository. The test jobs download
+# it with tools/fetch_suite.sh, pinned by commit and SHA-256; without it the
+# tests that need it would print a note and pass. Everything else the build
+# needs is in the repository or named, with its checksum or commit, in
+# Cargo.lock.
+#
+# rust-toolchain.toml pins 1.98.1 for the maintainers' runs. Every job here
+# sets RUSTUP_TOOLCHAIN, which takes precedence over that file.
+name: CI
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  test:
+    name: test (stable)
+    runs-on: ubuntu-latest
+    env:
+      RUSTUP_TOOLCHAIN: stable
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain
+        run: rustup toolchain install stable --profile minimal
+      - run: tools/fetch_suite.sh
+      - run: cargo test --release --locked
+
+  # The build with smalti-json's three proven `unsafe` sections. It needs
+  # nightly features, which RUSTC_BOOTSTRAP allows on the pinned compiler.
+  opt-in:
+    name: test (smalti-json's opt-in build, 1.98.1)
+    runs-on: ubuntu-latest
+    env:
+      RUSTUP_TOOLCHAIN: "1.98.1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain
+        run: rustup toolchain install 1.98.1 --profile minimal
+      - run: tools/fetch_suite.sh
+      - run: cargo test --release --locked
+        env:
+          RUSTC_BOOTSTRAP: "1"
+          RUSTFLAGS: "--cfg smalti_statefn --cfg smalti_unchecked --cfg smalti_unzeroed"
+
+  # codegen-tests/ generates modules, compiles them with every warning an
+  # error, and compares them with the library. On the pinned compiler, since
+  # a newer one can add warnings.
+  generated:
+    name: generated modules (1.98.1)
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      RUSTUP_TOOLCHAIN: "1.98.1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain
+        run: rustup toolchain install 1.98.1 --profile minimal
+      - run: tools/fetch_suite.sh
+      - run: cargo test --release --locked
+        working-directory: codegen-tests
+
+  msrv:
+    name: MSRV build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build with the rust-version from Cargo.toml
+        run: |
+          msrv=$(sed -n 's/^rust-version *= *"\(.*\)"/\1/p' Cargo.toml)
+          echo "MSRV: $msrv"
+          rustup toolchain install "$msrv" --profile minimal
+          RUSTUP_TOOLCHAIN="$msrv" cargo build --release --locked
+
+  # Lints, formatting and rustdoc on the pinned 1.98.1, where the tree is kept
+  # clean (AGENTS.md); a newer clippy or rustfmt can add lints or move code.
+  clippy:
+    name: clippy, rustfmt and rustdoc (1.98.1)
+    runs-on: ubuntu-latest
+    env:
+      RUSTUP_TOOLCHAIN: "1.98.1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain
+        run: rustup toolchain install 1.98.1 --profile minimal --component clippy --component rustfmt
+      - run: cargo clippy --release --all-targets --locked -- -D warnings
+      - run: cargo fmt --check
+      - run: cargo fmt --check
+        working-directory: codegen-tests
+      - run: cargo doc --no-deps --locked
+        env:
+          RUSTDOCFLAGS: "-D warnings"

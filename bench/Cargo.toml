@@ -1,0 +1,59 @@
+# The benchmark harness: json-schema-check against the Rust `jsonschema`
+# crate (PLAN.md, stage 3). A package of its own, not a workspace member and
+# not a dependency of the validator: its own [workspace] table keeps it out of
+# the validator's graph, so `cargo build` and `cargo test` at the
+# repository root never see `jsonschema` or its tree. Built offline from
+# the local registry tools/fetch_bench_deps.sh fills (.cargo/config.toml).
+[workspace]
+# bench/out/ holds scratch crates and worktrees of this repository, each
+# a workspace of its own.
+exclude = ["out"]
+
+[package]
+name = "jsc-bench"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+json-schema-check = { path = ".." }
+smalti-json = { path = "../../smalti-json" }
+# The yardstick, at one pinned version (README.md has the crate list).
+# Default features off: they are `resolve-http` (reqwest and rustls, network
+# code), `tls-aws-lc-rs` (a native C library), `resolve-file` (reads
+# file:// references from disk) and `idna` (used only to assert the
+# `idn-hostname` and `idn-email` formats). None is needed to validate an
+# in-memory draft 2020-12 schema with `format` not asserted.
+jsonschema = { version = "=0.60.2", default-features = false }
+# The document `jsonschema` validates. The version is the one jsonschema's
+# own requirement resolves to; its features are unified with jsonschema's
+# (`float_roundtrip`), so both use the same build of it.
+serde_json = "1"
+
+[features]
+# `jsonschema`'s compile-time validators, the `jsm` side (README.md, "The
+# compile-time validators"): its `macros` feature, a proc-macro that turns
+# a schema known at build time into Rust code. Off by default, so that the
+# `jsc` and `js` binaries build `jsonschema` exactly as the yardstick is
+# approved; bench/build.sh builds it as a binary of its own.
+macros = ["jsonschema/macros"]
+# json-schema-check's generated validators, the `jscg` side (README.md, "The
+# generated validators"): the modules `cg-sets harness` writes into out/jscg/
+# are compiled into the harness. A binary of its own too (bench/build.sh).
+codegen = []
+
+# The same profile for both sides, smalti-json's own release profile.
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = 1
+
+# The harness is built on the smalti-json and es-regex checkouts beside this
+# repository, whose commits build.sh records, not on their published
+# versions: so for json-schema-check's own dependencies too.
+[patch.crates-io]
+smalti-json = { path = "../../smalti-json" }
+[patch."https://github.com/quectosecond/es-regex"]
+es-regex = { path = "../../es-regex" }

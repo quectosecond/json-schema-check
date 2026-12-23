@@ -1,0 +1,69 @@
+#!/usr/bin/env bash
+# The compiler wrapper of the N2's builds (bench/build.sh, N2BUILD;
+# RUSTC_WRAPPER): it makes an aarch64 build of the harness the same bytes
+# whichever machine runs the compiler and wherever the trees lie, so that a
+# binary built on Zen 3 for the N2 is the binary the N2 builds itself
+# (METRICS.md, "Building the N2's binaries on Zen 3"). Three of rustc's
+# inputs depend on the machine or the directory, and none on the code:
+# - cargo's `-C metadata`: cargo hashes the host's `rustc -vV` (its `host:`
+#   line) into every build script and proc-macro, and from them into every
+#   crate that uses one, so the symbols' names differ by host, and with them
+#   the order in which rustc hands LLVM its functions, and some of the code
+#   (METRICS.md);
+# - the trees' and the registry's paths, written into panic locations;
+# - the path of the toolchain's rust-src, which rustc writes into the panic
+#   locations of std code instantiated in these crates in place of std's
+#   own /rustc/<commit> prefix.
+# For a compilation (an invocation with `-C metadata`) this replaces the
+# first with a hash of the arguments that say what is compiled and how
+# (cargo's hashes and the paths that only say where taken out), and maps the
+# paths: those XC_REMAP lists (`from=to`, one a line: bench/build.sh names
+# the three trees), the crate's registry directory, its OUT_DIR and rust-src.
+# The list of the features a crate declares (`--check-cfg`) is among those
+# arguments and compiles nothing; the harness's `codegen`, declared since
+# step 10.6, is left out of it, so that the binaries built without it keep
+# the names, and the bytes, they had before.
+# Any other invocation (cargo's probes) passes through unchanged.
+set -euo pipefail
+rustc=$1; shift
+case " $* " in *" metadata="*) ;; *) exec "$rustc" "$@" ;; esac
+maps=("${rustc%/bin/rustc}/lib/rustlib/src/rust=/rustc/$("$rustc" -vV | sed -n 's/^commit-hash: //p')")
+while IFS= read -r m; do [ -n "$m" ] && maps+=("$m"); done <<< "${XC_REMAP:-}"
+[ -n "${OUT_DIR:-}" ] && maps+=("$OUT_DIR=/out")
+for a in "$@"; do
+  case $a in
+    -*) ;;
+    */registry/src/*/*.rs)
+      r=${a#*/registry/src/}; maps+=("${a%%/registry/src/*}/registry/src/${r%%/*}=/registry") ;;
+  esac
+done
+# the longest prefix last: rustc applies the last mapping that matches
+mapfile -t maps < <(for m in "${maps[@]}"; do printf '%d\t%s\n' "${#m}" "$m"; done | sort -n | cut -f2-)
+norm() { # an argument with its path mapped as rustc maps it
+  local a=$1 i
+  for ((i = ${#maps[@]} - 1; i >= 0; i--)); do
+    case $a in "${maps[i]%%=*}"/*|"${maps[i]%%=*}") echo "${maps[i]#*=}${a#"${maps[i]%%=*}"}"; return ;; esac
+  done
+  echo "$a"
+}
+args=() key=()
+while [ $# -gt 0 ]; do
+  a=$1; shift
+  case $a in
+    -C) v=$1; shift
+        case $v in
+          metadata=*) ;;
+          extra-filename=*|linker=*) args+=(-C "$v") ;;
+          *) args+=(-C "$v"); key+=(-C "$v") ;;
+        esac ;;
+    -Cmetadata=*) ;;
+    -Cextra-filename=*|-Clinker=*) args+=("$a") ;;
+    --extern) v=$1; shift; args+=(--extern "$v"); key+=(--extern "${v%%=*}") ;;
+    --out-dir|-L) v=$1; shift; args+=("$a" "$v") ;;
+    'cfg(feature, values('*'"codegen"'*) args+=("$a"); key+=("${a/\"codegen\", /}") ;;
+    *) args+=("$a"); key+=("$(norm "$a")") ;;
+  esac
+done
+h=$(printf '%s\n' "${key[@]}" | sha256sum | cut -c1-16)
+for m in "${maps[@]}"; do args+=("--remap-path-prefix=$m"); done
+exec "$rustc" "${args[@]}" -C "metadata=$h"

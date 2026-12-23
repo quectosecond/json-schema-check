@@ -1,0 +1,10 @@
+# Cases of the JSON-Schema-Test-Suite (draft 2020-12) that this tool does not
+# pass, each with its reason. Tab-separated: file, group description (or *
+# for every group), test description (or * for every test of the group),
+# reason. tests/suite.rs fails if a listed case passes (unless listed by *)
+# or an entry matches nothing.
+#
+# Draft 7's `dependencies`, which 2020-12 split into dependentRequired and
+# dependentSchemas; the suite tests it as optional backward compatibility.
+# Out of scope (draft 2020-12 only): `dependencies` is an unknown keyword here.
+optional/dependencies-compatibility.json	*	*	draft-07 keyword `dependencies`, not part of 2020-12 (scope: 2020-12 only)

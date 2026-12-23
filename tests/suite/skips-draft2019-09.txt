@@ -1,0 +1,9 @@
+# Cases of the JSON-Schema-Test-Suite (draft 2019-09) that this tool does not
+# pass, each with its reason, in the format of skips.txt (draft 2020-12):
+# file, group description (or * for every group), test description (or *
+# for every test of the group), reason, tab-separated.
+#
+# Draft 7's `dependencies`, which 2019-09 split into dependentRequired and
+# dependentSchemas; the suite tests it as optional backward compatibility.
+# Out of scope, as in 2020-12: `dependencies` is a draft 7 keyword only.
+optional/dependencies-compatibility.json	*	*	draft-07 keyword `dependencies`, not part of 2019-09 (scope: a draft 7 keyword)

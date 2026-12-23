@@ -1,0 +1,14 @@
+# A handful of the held-out set's cases, copied from ../heldout.txt: as tuning.txt here.
+
+case ss/abc-clinical-demand-forecast-1.0.0/valid file
+schema https://json.schemastore.org/abc-clinical-demand-forecast-1.0.0.json schemastore/src/schemas/json/abc-clinical-demand-forecast-1.0.0.json
+instance valid schemastore/src/test/abc-clinical-demand-forecast-1.0.0/abc-clinical-demand-forecast.json
+
+case ss/abc-clinical-demand-forecast-1.0.0/invalid file
+schema https://json.schemastore.org/abc-clinical-demand-forecast-1.0.0.json schemastore/src/schemas/json/abc-clinical-demand-forecast-1.0.0.json
+instance invalid schemastore/src/negative_test/abc-clinical-demand-forecast-1.0.0/abc-clinical-demand-forecast-missing-schema-property.json
+
+case ss/vector/valid file
+schema https://json.schemastore.org/vector.json schemastore/src/schemas/json/vector.json
+instance valid schemastore/src/test/vector/vector.json
+

@@ -1,0 +1,33 @@
+# A handful of the tuning set's cases, copied from ../tuning.txt: SETS=smoke (bench/run.sh),
+# for trying a session's chain. Its numbers are never reported.
+
+case kw/minimum/valid keyword minimum valid
+
+case kw/minimum/invalid keyword minimum invalid
+
+case kw/pattern/valid keyword pattern valid
+
+case kw/pattern/invalid keyword pattern invalid
+
+case err/type_multiple error type_multiple
+
+case oas31/petstore file
+schema https://spec.openapis.org/oas/3.1/schema/2022-10-07 jsonschema/crates/benchmark/data/openapi31.json
+instance valid jsonschema/crates/benchmark/data/petstore31.json
+
+case gen/unevaluated_properties generated unevaluated_properties
+
+case whole/fast/invalid file
+schema https://json-schema-check.invalid/bench/fast_schema.json jsonschema/crates/benchmark/data/fast_schema.json
+instance invalid jsonschema/crates/benchmark/data/fast_invalid.json
+
+case ss/revola/valid file
+schema https://www.schemastore.org/revola.json schemastore/src/schemas/json/revola.json
+instance valid schemastore/src/test/revola/preset.json
+instance valid schemastore/src/test/revola/revola.json
+
+case ss/revola/invalid file
+schema https://www.schemastore.org/revola.json schemastore/src/schemas/json/revola.json
+instance invalid schemastore/src/negative_test/revola/preset.json
+instance invalid schemastore/src/negative_test/revola/revola.json
+
